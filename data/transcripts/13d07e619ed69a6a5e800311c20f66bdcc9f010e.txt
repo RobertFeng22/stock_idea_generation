@@ -1,0 +1,241 @@
+Hey, everyone. So I hope you know that we really do our best to bring you stories of brands and services and companies that you're familiar with, that you've at least seen or know of, you know. It's pretty rare though when I can almost guarantee that you've used a founder's product and not once, but hundreds or even thousands of times, maybe even earlier today. Well, today's episode with Jimmy Wales from 2020 is one of those conversations. So here it is, the story of Wikipedia.
+
+What was the, what's the first Wikipedia entry? The earliest article that anyone has found, was an article on the letter q. And in in those early days, it was very exciting. You could just be the first person to say Africa is a continent and hit save. And while it's not very good, but it's not wrong, and it's a start.
+
+Welcome to How I Built This, a show about innovators, entrepreneurs, idealists, and the stories behind the movements they built. I'm Guy Raz, and on today's show, the story of how Jimmy Wales started an online encyclopedia as a side project and watched it grow into one of the pillars of the Internet. Support for How I Built This comes from Anthropic, the team behind Claude. Millions of businesses count on Stripe to get paid. When Stripe needed to move 10,000 lines of code from one programming language to another, the estimate was ten weeks of engineering time.
+
+With Claude, a team did it in four days. That put Stripe on newer, faster technology and gave its engineers weeks of time back to spend on the systems millions of businesses depend on. That's why Stripe counts on Claude, and now Claude code actually comes preinstalled on the laptops that Stripe gives its engineers. Learn more about why the top companies count on Claude at claud.ai/hibt. Support for the show comes from Stripe.
+
+When you're ready to incorporate your startup, Stripe Atlas is ready for what's next. With Stripe Atlas, nearly all companies are formed in just one day, all the legal documents handled. And with Stripe Treasury, you can manage banking, cards, payouts, and more on day one. A global by default business account helps you manage multiple currencies. From incorporation to running your global finances, Stripe is ready for what's next.
+
+Start at stripe.com/atlas. Stripe treasury includes various distinct Stripe products. See applicable product terms. Stripe is not a bank. Checking accounts are provided exclusively by Fifth Third Bank, National Association, member FDIC.
+
+If your best finance people are doing expense reports, chasing receipts, or spending time on month end close, it's time to get Brex AF, agentic finance that eliminates that work before it starts. Learn more at brex.com/af. Okay. I'm gonna read you the list of the top five most viewed websites in the world. So number one, of course, is Google.
+
+And then comes YouTube, and then Facebook, and then Baidu which is China's biggest search engine. And finally coming in at number five, Wikipedia. So imagine for a moment that you are the founder of one of these big websites. How much are you worth? Well, Forbes puts out annual lists, and here's what we found.
+
+Larry Page, founder of Google, sits on about $50,000,000,000. Mark Zuckerberg edges him out with about 70,000,000,000. Each of the founders of Baidu are worth around 15,000,000,000, and the founders of YouTube walked away with 500,000,000 each when they sold to Google back in 2006. And the founder of Wikipedia, Jimmy Wales, the fifth most visited website in the world, his personal fortune is estimated to be not much more than $1,000,000. He is quite possibly the least rich Internet titan in the world.
+
+But unlike a lot of famous founders or entrepreneurs, Jimmy Wales' legacy is likely to live on for centuries because he is in some ways like a modern day Johannes Gutenberg. And just like Gutenberg's press made it possible to spread knowledge beyond a village or a town, Wikipedia made it possible for every single person on earth with an Internet connection to gain access to probably the biggest collection of knowledge ever assembled. And like a lot of the entrepreneurs we interview on the show, Jimmy Wales' story starts with influential people and important events that happened pretty early in life. He grew up in Huntsville, Alabama, where his uncle owned a shop that sold early personal computers. And his two big hobbies were tinkering with computers and reading, reading just about anything he found interesting.
+
+I read basically anything I could get my hands on, including... I spent a lot of time reading the encyclopedia. You know, you hear about something and you wanna learn more, and you go to the encyclopedia and find the article and read that. And, yeah, it was it was a beloved thing in our house that we had the encyclopedia, and we would all use it. Did you buy it in the store, or did did somebody, like, come to your house and No.
+
+It was... Somebody came to the house door to door. When I was a baby, as the family legend goes, that somebody came to the house and sold it to my mother, and, every year, they would send out an annual update. Yeah. For example, the article on the moon was updated when someone landed on the moon.
+
+And so they... There were all these stickers, and you would take the sticker out, and you would go to look up m moon, and you would find the old article on the moon, and you put in a sticker saying there's an update. My mom and I would do that every year when the stickers came in. My first editing an encyclopedia. Jimmy eventually went to college in his home state of Alabama, and he was really good at complex mathematics.
+
+So good, in fact, that he went on to do a PhD in finance. But around 1992, Jimmy decided that academia really wasn't the place for him, So he left to take a job as an options trader in Chicago. What I was doing is really just trading, like buying and selling every day, arbitrage. So there's a lot of mathematical modeling to relate the prices of different things to each other, to look for opportunities, to find imperfections in in the market in pricing. So while you were in Chicago in the early nineties, this was also around the time the Internet starts to become something that ordinary people are using.
+
+Netscape comes out, and Yeah. People are, like, browsing the Internet. Did you get into that? Yeah. Completely.
+
+Yeah. I was I was really... So even when I was... Before I came to Chicago, I was really getting into the Internet. So what I was doing, I had no life.
+
+I was... I just traded in the day, and then I would go home at night, and I was working on my own web browser. Wait. You were making your own web browser, like, on the side, like, in your apartment? Yeah.
+
+How did you know how to do that? Did you... Were you just, like, sort of self taught? Yeah. Yeah.
+
+I mean, in grad school, obviously, if I'm doing very quantitative data analysis, things like that, I learned to program. I was a bad programmer, but I, you know, I can code. I just remember very clearly the day that Netscape went public and was worth, as I recall, $4,300,000,000 on the first day of trading. Wow. And I had the...
+
+I had been convinced for a few years' time that the Internet was gonna be really big and really important and really kind of fundamentally change the world. And this was the the moment when I felt like, okay. Look. The market is validating that. Like, other people are seeing it, and people are really investing money here.
+
+And so there was a bit of a transition period, but it was really in '90... I'd say about '98 is when I left Chicago, and I moved to San Diego, and that was when I really decided, you know, I'm just gonna... I'm gonna focus full time on my Internet ideas and projects. Once Jimmy settled down in San Diego, he founded a small Internet search company called Bomis. And because this was the late nineteen nineties, during the .com boom, companies were paying top rates to advertise on these new things called websites.
+
+And so for the next few years, those ad dollars made it possible for Jimmy to hire a small staff of programmers, and they had the money to just kind of experiment. So the idea was really at that time... This is pre Google. Remember? The best web directory around was Yahoo, and Yahoo hired, I don't know, hundreds of people to go around and index manually by hand index topics and categories on the web.
+
+Yeah. And then I said, well, look, maybe the community can do that. Maybe other people can help out. And if you could get thousands of people involved, it could be really bigger than than what Yahoo's doing, and that was really the thought. So we allowed people to come in and build an index to any topic that they were interested in, and we called it a web ring.
+
+I remember one of the first community members came in and built a web ring about Jupiter. And so they had gathered a bunch of links about the planet Jupiter, and they put it in, and we're like, okay. That's cool. That's great. Now, of course, we dabbled in all kinds of things.
+
+We had a few blogs, and I remember my business partner at the time was talking about building what... Today, I would say, what he... His idea was sounded a lot like Facebook, but it was really more about people reconnecting with people from their schools and universities. It was a classmates.com kind of idea. But, I mean, keep in mind that this was also where we started Newpedia, the predecessor to Wikipedia.
+
+Yeah. So tell tell me about that. Because while you're at Bomis, this this thing, Newpedia, grows grows out of it. Right? What what what was it?
+
+So, you know, as I said, at at we were always experimenting. We're thinking of new ideas and new possibilities, new things to do. And I was looking at the model of open source software, seeing that that worked. I was also looking at, you know, at Bombas, we had community members who were building indexes to content that they were interested in. So the idea of Nupedia was to basically replicate that to say, well, let's build an encyclopedia and have volunteers contribute to it.
+
+And I just thought, you know, this this seems like a low hanging fruit. Actually, I remember I was in a quite a panic when I had the idea to hurry up and get started because I thought it was so obvious. So when I started Newpedia, I really thought that other competitors were gonna be out there. But after two years, there was still no one really competing with us because it maybe wasn't as obvious as I thought. And the idea was basically to just put a...
+
+Make an online encyclopedia? Yeah. But, of course, at the time, I didn't really understand Wiki, the concept of a website anyone can edit. And also, we had, you know, a seven stage review process to get anything published. So how would it work?
+
+You would you would write an article for Nupedia, and then it went through, like, seven stages before it was published? Seven stages. But, I mean, some of the stages had to do with... First, you had to propose the article. You had to prove your qualifications to write it.
+
+We had hired some staff. So Larry Sanger was the editor in chief, and he would... There was a whole process, whereby you could apply to submit something and so forth, and then there would be copy editing, reviewers, much like an academic review where you send it out to experts in the field for review. And, actually, one of the things that was really a light bulb moment in my mind was one of the first few articles that got through that process and was published, we had it up on the web for just a few days, I would say, and suddenly it came to our attention. Somebody said, hey.
+
+This is really plagiarized. Oh. And we checked into it, and it's like, ouch. So Like, just copied the encyclopedia? No.
+
+It wasn't from another encyclopedia. It was from other sources, but it was it was just... It was not good. And I realized even with all this process we built up to prevent this, there was still plagiarism, and that was a huge problem. In fact, the only thing that revealed it was more people reading it and people seeing it and saying, hey.
+
+This is actually a problem. And that there's an old saying in the open source software world that given enough eyeballs, all bugs are shallow. And what that means is oftentimes when you're programming, there's some kind of bug in your code, and you just cannot find it. And if you get another set of eyes on it or 10 sets of eyes, it becomes very obvious. Somebody will spot it.
+
+Yeah. And so that concept does actually apply in lots of areas of life. If you get a lot of people looking at something, people can say, hey. There's actually a problem here that maybe nobody else noticed, And then sometimes after it's been pointed out, you say, oh, yeah. That's kind of obvious.
+
+So I I read that within a year after launching Nupedia, you... The site produced a sum total of 21 articles, which doesn't sound like it was churning and burning. No. It was not good. And in fact, as we proceeded through that year, and I was very frustrated with the slow pace of progress, I decided to write an entry myself.
+
+I thought I just need to go through this process myself to see what's wrong with it or how can we improve it. And so I decided to write an article about Robert Merton because I'd read all of his professional work on option pricing theory, which was my specialty back in academia. So I was qualified enough to write a basic biography of him, but I found it very intimidating because I knew that they were gonna take my draft and send it out to the most prestigious finance professors they could find to agree to review it, and I was gonna get feedback, and it felt really a lot like grad school. Yeah. And that was really the the moment when I said, okay.
+
+Look. This isn't gonna work. Like, this isn't fun. We really have to make this a lot easier and a lot more open. And so that was a a really crucial moment, the the moment that I tried to get something through the system.
+
+So when you were working on Nupedia and and you were, like, sending these draft articles around, I guess, probably, like, all over the country, were... How were you collaborating with people? Well, I mean, this was the thing. The... One of the problems that Nupedia had is that the only real way to collaborate back then was to email around a Word doc.
+
+And if you emailed around a Word doc, then the typical case is nobody responds. But the worst case is five people respond, and they've all changed the document in different ways. And now you've gotta figure out how to integrate that all. But, you know, the the concept of a Wiki, which is a website anyone can edit, was actually invented by a guy called Ward Cunningham, who's this lovely, programmer. And so the word wiki, it's a Hawaiian word, which means quick, and the idea was quick collaboration.
+
+And so the idea is that there's a document on the web, but anybody can come along and edit it and save it and so forth. We were the first to really say, hey. Let's use that tool to build an encyclopedia. So the idea was you would... You you find out about this Wiki software, and you think Yeah.
+
+Yeah. Let's democratize this process of writing articles, throw it open to everyone, and then the entire community will will kind of cross reference and check it? Well, I mean, it grew a little more organically than that. We had a good sized community of people who were working on Nupedia. And so these people were all very eager, people who loved the concept of a free encyclopedia for everyone in their own language.
+
+That was a a really exciting concept. And so initially, we thought, well, let's start this as a tool for that community. So it'll still be Newpedia, but we're gonna use this, Wiki as a way for that community to begin to work together a little more efficiently. And I made the decision to put it up at the domain name wikipedia.com rather than keep it on Newpedia because we weren't really sure, like, we had a lot of academics and a lot of very serious people on the mailing list, and this seemed a bit of a crazy idea, and we thought they might find it offensive. And so we said, okay.
+
+Let's just set up on a different domain and see what happens. But of course, the history is that Wikipedia very very quickly outstripped Newpedia in terms of the content created and the quality and and everything else. I should know this, Jimmy, but I don't. What was the... What's the first Wikipedia entry?
+
+Unfortunately, there was no history kept of the very early days. The earliest history was lost. So we don't really know. The the earliest article that anyone has found, was an article on the letter q, and I'm sure that was not the first article in Wikipedia. I know the first words in Wikipedia, they were hello world, and I know because I typed them.
+
+And then very quickly, we just started doing lists of things, states, and things like that. So I I guess you launched Wikipedia in January 2001. Newpedia still still exists. Yeah. But was something like...
+
+In, two weeks, you had more articles on Wikipedia than Newpedia had generated in the previous two years. That's right. Yeah. Yeah. Of course, as you mentioned earlier, that was something like 21.
+
+So it was a pretty minor achievement in one sense, but it was it was an eye opener. It was like, wow. We've got this great community, and people just started writing, making articles on various random things and other people editing them. And there's a lot of pent up excitement about let's just get started building this. And the the change from really this huge, very intimidating process that was not very collaborative to being able to say, you know, and in in those early days, it was very exciting.
+
+You could just be the first person to say Africa is a continent and hit save. And while it's not very good, but it's not wrong, and it's a start. And Yeah. That was very addictive, the the idea that you could actually change something. This was all being run out of where?
+
+Like, did you have an office in San Diego, or was it just your apartment, or what? Yeah. Yeah. Yeah. Small office.
+
+We... This was during the Obama's days, so we had a few programmers and sort of cheap office in a warehouse space. This is the period of time when ad revenue was good. So we were able to just hire some people and get started. So I guess you very quickly realized that Wikipedia is gonna be...
+
+Could potentially be huge. Like, did it seem clear, like, within the first months or year? Yeah. It did. It did.
+
+I mean, it... You know, I remember looking at a list of the top websites at the time, and there was an encyclopedia reference kind of site at... Ranked at number 50, and I thought, gee, if we do a really good job, we might be, number 100 or maybe even in the top 50. But there was always this idea of, like, this could be a big thing. If we can figure out how to do it, it could have a huge impact.
+
+In just a minute, when Jimmy Wales was faced with the question of how Wikipedia was gonna make money, he decided that it wasn't. Stay with us. I'm Guy Raz, and you're listening to how I built this. You've been asked to run the company's social channels, but company content plays by its own set of rules. It needs a logo in the first three seconds, but it can't feel like an ad.
+
+It needs subtitles, except when it doesn't. It needs to run at two times speed and deliver a complex message, simply, of course, within nine by 16. Thankfully, your company has Canva, so you can easily edit your video and every version of it. What will you Canva today? As soon as autumn rolls around and you swap your iced lattes for pumpkin spice, that's your signal to start thinking about the holidays, the decor, the gifts, the shopping lists, but more importantly, the holiday treats.
+
+Cheesecakes, cookies, is there anything better? And when the recipe calls for cream cheese, there's only one option, Philadelphia, the original cream cheese made with fresh milk and real cream. This holiday season, whether you're going all out or keeping it simple, make it really Philly good. Find your favorite holiday recipe at creamcheese.com. We all know the Internet can be an annoying place.
+
+But here's the thing. The browser you choose definitely makes a difference. Pop ups, autoplay videos, and other interruptions can make even simple online tasks frustrating. Firefox still supports the powerful ad blockers some other browsers have shut down. And it also protects your privacy while you browse automatically without you having to do a thing or without you having to think about it.
+
+And Firefox is independent and backed by nonprofit Mozilla. Choosing it supports an Internet that puts people first. So come back to Firefox. Visit firefox.com to try it yourself. So in the early days, Chibby Whales was able to get Wikipedia up and running, and he was funding it with money from his first Internet startup, Bomis.
+
+Bomis was running ads, the .com boom was in high gear, but then, of course, came the .com crash. And all that ad money, it dried up pretty fast, and Bomis would eventually have to shut down completely. But at the same time, Wikipedia was growing, and Jimmy had to figure out how to keep it growing without a lot of cash. There was no money really to support Wikipedia, but it didn't cost a lot of money. It was really community driven.
+
+And so, you know, it really was the volunteers. And in fact, one of the reasons that Wikipedia became a huge success, I would say, ironically, is the lack of funding. Because if I had had the money, if I'd gone to Silicon Valley and convinced somebody to give me millions of dollars to start this, then your natural instinct, if you have any problem on the site, is to say, okay. Well, we just need to hire some moderators, and we're gonna make decisions, and we're gonna have staff members who decide things. And instead, we...
+
+There was no money. We couldn't hire anybody. So as a community working together, we had to find our own solutions, and so we had to say, you know, what are the software solutions we need to be able to control for vandalism? And then imagine we have a really, really tough editorial decision we have to make. How do we make those decisions?
+
+All of those things happened because there was no money to hire anyone because it would have been much easier to just hire people, And that would have actually prevented the rise of a more natural set of solutions. And who was managing it? Was it just you and Larry Singer? It was just the two of you? Yeah.
+
+Yeah. I mean, pretty... I mean, we had other employees who were helping out in this and that, of course. But, you know, it's basically... We had to think a lot about how to move the community in the right direction.
+
+You know, there were a lot of really complicated questions around, okay, when do we ban people? When do we block people from editing? When when do we think they've gone too far? And a lot of the editorial policy, you know, you have questions like, to what extent do we allow people to write essays or commentary or put jokes in articles? And we decided, no.
+
+You know, neutral point of view is like our core belief and so on. But all those decisions had to be made, and they were made in discussions with community and and so forth. I mean, you must have known, Jimmy, at this point in 2001, 2002 that Wikipedia was growing super fast, and it was going to be... Could potentially be huge. You decide, I I guess, 2003 to basically create a nonprofit organization to run Wikipedia.
+
+What was the the thinking behind that? Why'd you do that? So there were a few things going on there. So first of all, this was still the depth of the .comcrash. So there was no obvious business model.
+
+The community of volunteers very much wanted it to be in a nonprofit, and I thought that had to be taken into consideration. And then finally, for me, it just made sense. Like, it was aesthetically, it just seemed like the right thing that Wikipedia... My ambitions for Wikipedia to become a really important moment in history and a really important cultural contribution really made a nonprofit a a much more sensible option. And indeed, you know, I think if we had gone in a different route, it would be very different today.
+
+You gave an interview to Slashdot, the website Slashdot, and you you said, imagine a world in which every single person on the planet is given free access to the sum of all human knowledge. That's what we're doing. That's an amazing idea. But I wonder why you could not have done that same thing and still put ads on Wikipedia, like banner ads and stuff. Yeah.
+
+I mean... So here's the thing. If you think about the DNA of any organization, it's very difficult to stop an organization from following the money. So Wikipedia is a nonprofit, and as a nonprofit, we could run ads. No legal prohibition on a nonprofit running ads as a as a means of support.
+
+Sure. Yet, because the organization would tend to follow the money, then suddenly inside the organization, people would start caring a lot more about our traffic in highly developed advertising markets. Yeah. We would begin to care more about which pages you're reading. Because if you're reading about Queen Victoria, there's probably very little to sell to you, and there's probably...
+
+The ad rates are very poor. If you're reading about Tesla cars or vacations in Las Vegas or something like that, I mean, we would have an incentive to start creating content that would drive higher ad revenues, which is really not what we wanna do. We're an encyclopedia. We don't think about adding features that might drive page views for traffic. We just think about how do we make the encyclopedia better, and how do we reach more people, particularly in the developing world.
+
+That's just, like, fundamental to what this is all about. So when you basically said, right, this is a nonprofit. We're not gonna have any advertising. We're gonna... It's gonna be user generated content.
+
+How do you even fund that? How how are you gonna get the money to even fund the the paying the servers and... Yeah. Well, I mean, so what happened was the main reason that we went ahead and set up the nonprofit was exactly thinking of that for the future, but I had no idea whether it was gonna be possible. So we set up the nonprofit in June, and at that time, we were running on two or three servers.
+
+And so then we had this disaster. It was a Christmas day when two of our three servers crashed, and I had to scramble to get the site running on one server, and it was painfully slow and so forth. And it was clearly obvious because the traffic kept doubling that we were gonna have to buy a bunch of servers. And so that was the first time that I decided to do a fundraising campaign Mhmm. To ask people on the site to give money.
+
+And these days, we call it crowdfunding, and it's... You know, everybody knows it, but back then, that was not a normal way of doing things. And I remember very clearly that I had hoped to raise about $20,000 in a month's time, but in about two weeks' time, we had raised nearly 30,000. So the first fundraiser was a huge success. I mean, people really said, hey.
+
+Well, this is great. We really wanna support this. And so a lot of small donors, and that, of course, today is the model for Wikipedia that people who believe in Wikipedia, who think it's useful in their lives, say, hey. I should chip in. When did you...
+
+So so Wikipedia really kind of starts to just blow up in the early two thousands. When did you when do you... When were you first sort of cognizant of that? When did you realize that Wikipedia was becoming really big, like, part of the national conversation? Well, I think there were there were a few moments, but I think one of the most important ones, there's a guy, John Siegenthaler junior, who is a very esteemed journalist.
+
+And he had called me up to complain about his entry. When when was this? 2005. And he said, hey. There's a problem because Wikipedia says that I was briefly suspected of having something to do with the Kennedy assassination.
+
+Now this is a man who was one of the pallbearers at Robert Kennedy's funeral, if I remember the story correctly. So a big friend of the Kennedy family. And the story was absolutely untrue. And once he called, it was... Took about ten minutes to get that fixed and and changed, and we looked into how it had happened and so forth.
+
+And so we thought, okay. Problem resolved. But then he wrote this scathing editorial in USA Today about the site, and it got a lot of traction, that story. So we had this really big thing, and they they dragged me on CNN to yell at me and so forth. And suddenly, we're in all the press everywhere.
+
+Our traffic really exploded because of all the news coverage. So that was the that was the upside, but that's not the way you want your traffic to explode. But in the end, that was actually a moment that was important for us. How come? Why?
+
+Yeah. So this this led in the community to a real reflection on quality, on sourcing. This is when we came up with the biography of living persons policy and really started to say, look, if it's a biography of a person, then anything negative in the article really needs to have a good quality source because that's just not acceptable to have negative things about people that aren't true. And so we became quite vigilant about that, afterwards. And, of course, there's always the possibility of this happening and so forth, and it does happen.
+
+But the community is very, very vigilant about it and really tries hard to keep anything like that out of the site. I mean, it is amazing because Wikipedia... Obviously, on a day to day basis, everyone use it. I use it. Everyone uses it.
+
+Use it. But I remember at that time that John Siegenthaler article just 2005. You know, at NPR, we were not allowed to use Wikipedia as a source, and it wasn't just NPR. It was all news organizations. Like, Wikipedia was not considered a reliable source, and then it just shows you sort of...
+
+Yeah. Well, I mean, I I think that should still be your policy. Right. Wikipedia is quite good. It is definitely not perfect, and what I always say is Wikipedia is the place to go to get the questions, not the answers.
+
+It's the way to get yourself oriented in the context. And I actually always say, go on the talk page of any article and see what are the Wikipedians struggling with. If they're saying, gee, you know, this source says this and these sources say that, and there seems to be a conflict. Hey. That might be the most interesting question you can ask is let's get to the bottom of this.
+
+There's conflicting information out there. And also, you know, if you wanna use Wikipedia as a starting point, then you can always go to the footnotes and go to the actual source, and that's what you should do. So, Jimmy, I just cannot imagine, like, running this volunteer organization with hundreds of thousands, maybe millions of people, today, certainly millions, who were voluntarily editing sites. And did did that ever just, like, get you so wound up that you just didn't wanna do it anymore? No.
+
+Not really. And, you know, the the interesting thing is I remember in the very early days, I would get up at night and check the site because I was convinced that somebody was gonna come in and trash it overnight, which never happened. And then quickly, realized, like, oh, yes. A vandal did show up at 3AM my time last night. But guess what?
+
+Somebody who's a known community member was up in Australia and actually blocked the person and fixed the problem. And so you you... I began to understand, like, communities do inherently scale. Mhmm. And I think that is part of what held me not be overwhelmed by anything.
+
+So we're now in this phase in, like, the history of the Internet. People call it fake news. I don't like that term for obvious reasons, but but so much information that looks real that's not real. This is not new. I mean, this has happened throughout human history.
+
+But now because there is so much information available, it's sometimes difficult for people to discern what's real and what's not. And I and I wonder whether one of the challenges with Wikipedia is reasonable people are disagreeing about basic facts. So how do you reconcile? How does how does Wikipedia deal with that? I mean, a few of the elements.
+
+So one, when we think about the quality of sources, that's a really core thing in Wikipedia, and we have a lot of discussions and debates, and I I think a fairly sophisticated approach to thinking about the quality of sources. And I agree with you. I don't like the term fake news, but the original use of the term was really about clearly, completely made up websites that look like news sites with no concern for the truth, with outrageous headlines, and so on. And those kinds of sites have had almost zero impact at Wikipedia because while, you know, they might do well to share on Facebook something that comes from a publication called the Denver Guardian because it looks like a new site. And Denver...
+
+Everybody knows Denver's a city in America, and Guardian sounds like a newspaper. So it seems plausible enough. The Wikipedians would take one look at it and say, I've never heard of that paper. That stuff doesn't really get into Wikipedia. A broader problem that I am concerned about is right now that the trust in media in The US, but also around the world, but in The US is really at an all time low.
+
+You know? But it's a tough problem, and I think it's a societal problem to say, look, we really do need quality information. Most people are very passionate about wanting to be told the truth. Yeah. You know, the the the best way to prepare people for authoritarian rule is not to indoctrinate them into an authoritarian philosophy, but to make them believe that there's no such thing as truth.
+
+Mhmm. And that's that's a trend that I'm not happy about. As soon as autumn rolls around and you swap your iced lattes for pumpkin spice, that's your signal to start thinking about the holidays, the decor, the gifts, the shopping lists, but more importantly, the holiday treats. Cheesecakes, cookies, is there anything better? And when the recipe calls for cream cheese, there's only one option, Philadelphia, the original cream cheese made with fresh milk and real cream.
+
+This holiday season, whether you're going all out or keeping it simple, make it really Philly good. Find your favorite holiday recipe at creamcheese.com. Life can be messy and complicated, especially during the holidays. One thing that isn't, switching to the Simplicity Plan from Verizon. It's one plan, one price.
+
+Just $30 a line per month for you or the whole family. Make the simple choice this season. Switch to Verizon and shop their best holiday deals today. We're going big during Black Friday at Lowe's. Shop limited time deals while you can.
+
+Save $160 on the Traeger Pro 22 pellet grill, now only $389. Plus, save $230 on a four pack of DEWALT 20 volt max batteries. Now just $129. These are the kind of deals you wait for all season. Black Friday deals are on for a limited time in store and online at Lowe's.
+
+Ballot through twelve two while supplies last. Selection varies by location. How how many... Do do you know how many Wikipedia pages there are today in English, for example? There's just over 5,000,000 In English.
+
+The last I checked. So so total probably in all languages, that'd be... 40,000,000. Wow. Close to 50.
+
+Close to 50. Yeah. Do you know... Do you even know how many people contribute to Wikipedia around the world? It's something around 75,000 people every month who make at least five edits.
+
+It's probably three to 5,000 is the core community of people who are making a 100 or more edits. And so that's quite a lot of people, but it's not as many people as some might think. Now, of course, making five edits in a month, that's not a huge amount of participation, but you're pretty... You know, you're around. Yeah.
+
+And there'll be a lot more people who just make one edit a year. But in terms of the real community, it's probably that 75,000. Jimmy, what motivates 75,000 people or or or a few 100,000 people to donate hundreds of hours of their time every year for free to do this? Yeah. I I think it's two things.
+
+So first, you know, the mission, a free encyclopedia for everyone in the world is meaningful. I mean, you could spend your hobby time playing Grand Theft Auto or doing something else, and the world wouldn't be any better off when you're done. And if you spend a few hours editing Wikipedia, you can go to sleep and think, yeah, I... It was productive. The world is a little bit better than it was, and and someone somewhere will benefit from that, and that's great.
+
+And then also just fun. People... You get to meet people who are interested in the things you're interested in no matter how obscure. The ethos of the community is to say, look, no personal attacks. We're here to discuss the content.
+
+If you go on the discussion page for a controversial topic, you're not there to just debate that topic. You can do that lots of places on the Internet. What you get at Wikipedia is a debate about how do we improve this article. Mhmm. And that's just a refreshing kind of feeling.
+
+And so a lot of people really find it suits their personality. Do you do you know what the revenue is, like annual revenue for Wikipedia from donations? Yeah. Our our revenue... I should know the number exactly off the top of my head, but I don't.
+
+But I think last year was around $85,000,000. Wow. Just from donations? Just from donations. Yeah.
+
+Incredible. Yeah. Primarily from small donors. That's important to understand that when the community gets together to debate something about what they wanna have Wikipedia say or what a policy should be, there's never a question of, well, what will the funders think? Yeah.
+
+And over the years, we've really tried to run the organization in a very financially conservative way. Every year, we try to build our reserves. A lot of our donors, one of the things that they really want from Wikipedia is that Wikipedia be safe. And so that drives us to say, okay. They don't want us to run on a shoestring.
+
+They don't want us to run nearly at breakeven and nearly going broke every year. We need to be stable, and that's been a a real value for many years. When you think about this thing that you built and your role in the history of the Internet, how much of of the success of Wikipedia do you think is because of your brilliance and your hard work, and how much do you think is simply because of luck? A huge amount due to luck. Brilliance and hard work?
+
+Okay. Maybe not so much. I do think a component of the success of Wikipedia is that I'm a very friendly and nice person, and I'm very laid back. And so therefore, I was able to work in a community environment where people basically yell at you, and you just have to kind of roll with it. And you're, in some sense, a leader, but you you can't tell anyone what to do.
+
+They're volunteers, so you have to work with love and reason to kind of move people along in a in a useful way. So I do think that I... I'm not irrelevant to the process, but I also think that, you know, the community is amazing, and the luck of the timing of really hitting that moment when it was possible to build Wikipedia. Jimmy, you've seen the estimates that, you know, that if Wikipedia were a for profit, it could be worth at least $5,000,000,000, maybe more. Yeah.
+
+Does it mean anything to you? No. Not really. I mean, it's you know, people, they love to write about Jimmy Wales is not a billionaire. I think there's...
+
+Actually, there are articles with that headline. Jimmy Wales is not an Internet billionaire. Yeah. Exactly. And and for me, that's all a bit odd because, you know, my life is unbelievably interesting.
+
+I have the ability to meet almost anyone in the world who I wanna meet. Yeah. And usually, I introduce myself, oh, I'm Jimmy Wales, founder of Wikipedia, and they go, oh, wow. Right. Yeah.
+
+And if I say, oh, I'm Jimmy Wales. I own the largest chain of car dealers across the Southern Part of America, people will be like, oh, okay. Whatever. Like, not that interesting. So Yeah.
+
+At least in that regard, I do I do think that no one will remember me in five hundred years, but they'll definitely remember Wikipedia. And that's really... I mean, it's really something. I mean, that's something that you can really hardly even get your mind around. There have been comparisons to the Gutenberg press.
+
+Right? This is the biggest sort of dissemination of knowledge in in modern world history. Well, yeah. But I don't know. It's a bit embarrassing to talk about it that way.
+
+I'm just trying to have fun. Jimmy Wales, founder of Wikipedia. By the way, a few years ago, Jimmy got grief for trying to change his own Wikipedia entry, which is a big no no. His entry showed he was born on 08/08/1966, which is what his birth certificate also says. But it was a mistake because according to his mother, Jimmy was actually born shortly before midnight on August 7.
+
+So he made the change only to be confronted by angry Wikipedia editors who demanded documentary evidence, which, of course, he could not furnish because all he had to go on was his mother's version of when it happened. Thanks so much for listening to the show this week. Please make sure to tap the follow button on your podcast app so you never miss a new episode of the show. Our show is produced by Podcast Pointman. I'm Guy Raz, and you've been listening to How I Built This.

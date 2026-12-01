@@ -1,0 +1,127 @@
+For decades, science fiction has imagined a humanoid robot that handles chores around the house. But what if the path to Rosie the Robot starts much closer to the floor? In this episode of The Method, Sofia Du visits Maddox factory in Mountain View and sits down with co founder and president Mehul Narayawala to see how the company is approaching home robotics from a very different direction. Rather than starting with a general purpose humanoid, Maddock began with a single problem: cleaning floors reliably. Mehul's argument is that no complex machine gets built perfectly in one shot.
+
+A home robot first has to perceive a messy, unpredictable environment, work reliably inside it, and earn enough trust that families are willing to let it do more. They walk through the technology behind that approach, from computer vision and on device AI to the real world data Matic has collected across thousands of homes. Mehul also explains why simulated data can help bootstrap a robot, but real homes are what exposes the edge cases needed to reach much higher reliability. And then there's what comes next. Manic's roadmap moves from perception to manipulation and dexterity, and eventually toward more general home automation.
+
+The bet is that the route to a truly useful home robot won't begin with a humanoid trying to do everything. It will begin with a machine that does one job well enough that you invite the next one in. For decades, sci fi has imagined a world of robotic humanoids. Today, companies are racing to actually build that future in our homes. But one Silicon Valley startup is taking a slightly different approach, starting with our floors.
+
+What's the big plan for Matic? The goal from day one has to mean to go solve Rosie the robot. Rosie. That world looks like a place where you walk in and your home is always clean. Housework.
+
+Nothing but housework. And the reason we started in this space because we realized that on average families spend forty five hours a week doing home chores. So that's a huge time sink. Can we eliminate drudgery of home chores from our lives and give that time back to families? So for us, goal is always to say, let's go salt roses with the robot, we're not gonna stop it until we get there.
+
+I'm Sofia Du, and this is The Method. We're here at Thematic Factory in Mountain View, and I'm about to speak to Mehul, the cofounder, to understand how they're thinking about the future of home robotics. Apparently, they have some really interesting stuff here, and the home robot they're building looks a lot different from what I expected, so I wanna come see it up close. Josh, hello. Hi.
+
+Nice to meet you. So lovely to meet you. I'm so excited to be here. Finally get the tour. I'm so happy to have you.
+
+Welcome to Mavic Productions. So be. Where are we right now? Well, we're right at the start of the production line. So what's happening here?
+
+This is basically just some of our baseplate subassemblies. So this is like the main base of the robot. This contains like the drive wheels, the motherboard enclosure, the battery pack that the robot runs on. So all of that happens here? You assemble that all in Mountain View?
+
+Yeah. I think we wanted to keep it close to home and we wanna be, you know, assembled in The United States. And since, you know, our engineering team is here, our corporate team is here, we wanna keep our factory here as well. You are the head of production supervision. Yes.
+
+And your whole job is to make sure that everything runs a 100% correct. Yeah. Think everything in this building is kind of underneath me right now, is a little no pressure. No. It's good.
+
+I started really, really automatic. I started in early twenty twenty, and when I started, was only nine And so now we've grown to 200 plus and basically have scaled up. Mahul, hello. Hello. Such a pleasure.
+
+I'm so excited to be here. Thank you. I just got a little tour, which was a lot of fun. Josh walked me all around. Saw all the robots getting built.
+
+I That's did indeed. Well, I'm excited to chat with you. I know the last time we talked, it was on MTS. I didn't really know a lot about Matic. And to be completely honest, I thought it was just a vacuum company.
+
+And then when we were talking, you were telling me about the whole story, the big plan. Mhmm. I know today you guys have raised over $60,000,000 It didn't always start out that way. No. What were those early days like?
+
+So 2017 was sort of like we used to joke that it's a perfect storm of a bad startup to build because everyone will tell you don't do hardware, don't do consumer. And then the third thing was, man, you guys are building robot vacuums. Why? Isn't this a solved problem? How many of these do you make a day?
+
+Yeah. So right now, this line can produce, when we're running smoothly, about 200 robots a day. It's coming time for the holidays. I think people are gonna start purchasing robots, and we're gonna really up the demand as we go. So.
+
+Why is everyone who's assembling the robot here also have their computer monitors? This operator, you know, scans the serial number for the main robot, and then we're gonna add a part to it that he's gonna scan in that. And that tracks back to all of our quality control. So we track every single thing. If it passes a test, we know if if a failed part for some reason somehow made it to the line, the software catches that, making sure that doesn't get put into the robot.
+
+Was really fun when I was talking with Josh. He was showing me all of these very specific things around quality control. And to be totally honest, I assumed building a robot that can vacuum your floors would be really easy. Why is it hard? There's a cliche that all of us are familiar that hardware is hard.
+
+If hardware is 10x harder than software, I think robotics is 100x harder. I'll just give you a simple example that if you're standing in front of a robot and it bumps into you, well, why did it bump into you? Did the algorithm fail? Well, maybe algorithm was fine, but camera somehow died. Maybe camera was fine, but it was out of focus.
+
+So there are so many steps in which you have to go through to figure out whether it percolates down to the entire system. So right now we have to have all this quality control because as we scale, every single problem becomes challenging. Is building a robot for the home harder than building a self driving car? It's different hard. Home is the most dynamic, unstructured and chaotic space.
+
+You don't have Google Maps for your home. You don't have a GPS for your home. But then inside home, there is this element that we're not moving fast. We're only moving at 0.3 meters per second. So there is pros and cons on both sides, but I do believe that this is a harder unstructured problem with somewhat easier failure modes versus here you have a structured problem with really hard failure modes.
+
+Do you think you guys are underestimated? I think we are underestimated, but we that's on us, Not necessarily on the outsiders, partly because from day one, we've been wanting to build Rosie the robot. The goal was never to say that let's build a flow robot company. Goal was to build always apple of home robotics. The funny thing about the Jetsons is they're in Orbit City in 2062.
+
+That's not that far away. That's not that far away. It's not that far away. Get there. For a while, I was skeptical.
+
+But now you're It's getting not that far away. Yeah. When I see other people who are trying to make that sci fi future a reality, they're starting with building the full Rosie the Robot humanoid. The reason that's a wrong approach is if you take a step back and think about it in the history of humanity, no one has ever one shotted a complex machine in its existence in the first truck. Early cars were literally horse carried with a motor.
+
+They didn't even have a windshield. In 2017, we saw two ways of building self driving cars that were obvious when we started out. One was to do what Neuro, Waymo, Cruise, all these car companies did, which is build dummy robots and start collecting data. But there was an approach that Tesla took, is build a product, sell a product, make money. Along the way, collect data as ancillary side benefit as you learn from customers, then then do it.
+
+That was the approach we liked a little bit better, that let's get inside home, let's earn families trust, let's build a product they absolutely love, let's build a brand. Once you do that, families will tell you what problem they want to solve next. And that's what the vision was, that let's build step one, which is the floor cleaning robot, where in the context of it we're going solve perception, which we've done. Then step two, solve manipulation and dexterity, which we're working on now. And then step three is the full body automation where we'll do the whole thing.
+
+I still feel that humanoids are a technology. They're not a product yet. They're a platform and productization means that you need to solve a problem. At the same time, whenever I see anyone on a humanoid side do any sort of demos, I don't really know what problem they're solving for me, what they're gonna do inside my home. And that was one of the biggest learning lessons that, hey, you have to start with a problem and work backwards, not with technology.
+
+Why won't people just buy the big humanoid robot, bring it into their home? Well, first, if you think of a world like, let's do this thought experiment, then imagine a world in which BlackBerry was the last smartphone. Then would the smartphones be as ubiquitous in the world today as they are with iPhones? Answer is probably not. Well, it turns out that Roombas and Floorcling Robot remain in their BlackBerry space.
+
+They never got their iPhone. Any guesses how many Roombas iRobot sold in their entire lifetime? It's 55,000,000. Wow. 55,000,000.
+
+55,000,000 in its entire lifetime. That's a gigantic number. So how is there a product that everyone dis recommends, no one really likes, keeps scaling and keeps growing? It's because intensity of a problem is so high. We hate cleaning so much that we're willing to tolerate inferior product.
+
+So in that market, if you can come and deliver the iPhone like experience, there is clearly an opportunity. So in the same exact way, we felt like you have to go inside home, build a personal build device, and get families to trust it as one device. Then maybe there's a second robot. Maybe there's a third robot. If there are three robots that families bought, each with, let's say, 1,500, dollars 2,000, then all of a sudden you come with three in one device, which is this humanoid that does everything.
+
+Even if it's 10,000 or 20,000, you might just consider it. So it was recently Halloween. Mhmm. And I kept seeing these videos of people saying, hey, Matic, trick or treat. And Matic would light up and do a little Hey, Matic.
+
+Trick or treat. Why? It's just a vacuum. Why do all these cool things? Great question.
+
+And we always say that just because it's a robot that cleans your floor and is helpful doesn't mean it should be joyless. But at the same time, I don't know if I met any kid who was not initially afraid of Roombas. They always initially are apprehensive about Or pets. Pets, right? And then I realized that what happens is that we're actually genetically predisposed to be scared of anything that crawls.
+
+If something came crawling towards us, we'll walk away. So in adults, when it comes crawling to us in bumps, we realize that it's harmless and we get over it. Pets and kids never do. So from day one, we had this point of view that whatever robot we build has to be delightful, has to be friendly. It has to belong inside home, and kids and pets has to play nice with it.
+
+Can I grab one? Yeah, definitely. They're very cute. Like, it has eyes. It looks like a little animal.
+
+Yeah. So one cool thing with that too is when you when you purchase a attic, it comes... We we do personal things where we ship it with, like, dogs and cat stickers and googly eyes, and you can decorate them, and there's a bunch of different things that we do. Just as, a good customer experience. And are customers fully treating it like a member of the family?
+
+My kids have grown up with it and we allow you... Everybody can name their robot. So our robot at home is named Steve. So they always tell Steve, like, hey, Steve, come over here sort of thing. So yeah, it's fun.
+
+What are the larger plans here? There's a lot of plans that we have as a company when it comes to home robotics. Like, we want to basically save people time and energy. We need to continue to allow people to, you know, to build trust with the community and build trust with people that they'll, you know, understand that the robots work and that they're gonna actually save them time and time. And once you build trust, what happens then?
+
+We'll find out. I think we're starting to get there. I think people are starting to trust in our product and really starting to love Matic. What's hard about building trust? So trust is about, hey, can I trust this company to make sure that my personal information inside home is not going be on the internet?
+
+Can I trust this company to do what it says it will do? So having a single robot where we say that this robot is going to clean your home, clean your floors, and it's not going to get stuck. If you can just meet that promise, customer will start trusting us. Welcome back to Squawk Box. Roomba's vacuum maker, the iRobot, filing for bankruptcy.
+
+Last December, iRobot went out of business. Correct. What makes you guys different from Roomba? Well, great question. So Roomba and iRobot for 2002 built a great product.
+
+In 2002, there was no such thing as computer vision. So what they did was really amazing for that time. So what's different about Matic is that it's the first actually intelligent robot inside the home that sees the home in full three d, builds a full three d map just the way humans do. So now you can talk to it and tell it what to do. And that's why they failed.
+
+Any legacy space where you don't innovate, you are going to run into issues where someone else will out innovate you and then you do not survive. This is one of the coolest rooms. So this is our camera calibration. Why the vision approach? Why not LiDAR?
+
+Why not the other approaches that typical home robots use? LiDAR comes out, it sees a point, it reflects back, and it tells you what it is. But it doesn't tell you exactly that object is. Right? It knows the exact distance, all these things.
+
+But with the images, we can use computer vision to actually detect, oh, that's a shoe, oh, that's a dog, or that's a, you know, a kid, and it'll stop and not try and run over that. So the the bet was always vision first robotics. The other thing too is five cameras is not that expensive. If we can do it with just five cameras, why do we need all these other sensors? So you're using AI for all of this?
+
+Yeah. But it's all custom done in house. Like, every... All of our software stack is from the ground up custom built. For the last ten years, it's been very, very involved.
+
+So it's pretty wild how how we've gotten to where we are. So... Then is everything just processed locally on this machine? So... Locally.
+
+Yep. No cloud. No anything. It's all done on device. And that's the biggest thing that we have for security purposes.
+
+If we were putting five cameras in users' home from day one, we said we wanna make sure that this is fully secure and nobody can have access to this. Man, so you're pioneering locally AI I am not. Our software team is. I am not. They're amazing.
+
+They've done an amazing job with the robot. The way we started out in 2017 is that, okay, you can have cars that don't bump on the roads, why can't we have a robot that doesn't bump inside our homes? And if we use Roombas, all they do is bump constantly against everything. But then we realized that indoor world is entirely built by humans, for humans, for visual perception system. So that solving that problem, which is done by using this algorithm called simultaneous location mapping or SLAM, was one of the hardest things we had to do because we saw that, you know, just like many other people, that indoor mapping navigation must have been solved, or at least theoretically been solved, it will be easy to get done.
+
+It took us about three and a half years to get to a point where it has a five nines of accuracy. At the moment, we are probably the only company in the world to have such an accurate SLAM algorithm. Everything else is still, I believe, at 80%. A lot of the big humanoid robots or even home robots Mhmm. Are being trained with simulated data.
+
+You guys have real data from being in over 16,000 homes. Correct. Will simulated data be enough or do you always need real data? Simulated data would be enough to do pre training. To close the loop and get it to five nines of accuracy we talked about, you will always need a real world data.
+
+And this is another thing we feel like it's wrong in a humanoid based approach because the more expensive the robot, the less it will get adopted, the less chance you have to actually collect. So in the same way, when the robot is priced at a lower price point, it actually allows you to get inside in more homes, discover more edge cases, and fix all of those edge cases so it just gets better and better for the rest of the fleet. How did you pick your price point? So we realized that is there a ubiquitous consumer electronics device priced higher than $2,000 Only thing consumers buy that's priced higher than $2,000 is cars. And cars after one hundred years of proven utility still remain considered purchase.
+
+And then whether it was $1,000 or $1,500 that was just iteration. Has it grown a lot this year? Yes. It has grown quite a bit. So I think people are starting to buy into the product.
+
+And now we've gotten to the point where we've shipped about 18,000 units. And so there's enough data out there. There's enough people that are kind of raving about it and saying, hey, this thing thing works, and we're really excited about it. And so the people that were maybe hesitant at first are now willing to spend to spend that money. So we're we're hoping for a big push this year.
+
+I wanna ask about Rosie the robot Mhmm. The Jetsons Mhmm. 2062. Yes. How close are we?
+
+Think we should have something that at least starts to do what Rosie the Robots do in about four or five years. To get to a point where it's Rosie might take another five years to a decade. Oh, wanted to thank you for joining us today on The Method. Before we go, what are the next set of robots you're planning? Yeah.
+
+We call them in three buckets. We build Trusted Floor Cleaner. That's number one. Number two, we're calling it Trusted Organizer. And number three, we're calling it trusted housekeeper.
+
+These are the three phases we wanna do. So how can we enable that world where you just come in and use your home and your home self cleans? For us, goal is always to say, let's go solve Rosie the robot, and we're not gonna stop it until we get there. Thank you very much. Appreciate you Thank very much.
+
+Joining Absolutely. I'm Sophia Du, and this is The Method. Thanks for listening to this episode of the a16z Podcast. If you like this episode, be sure to like, comment, subscribe, leave us a rating or a review, and share it with your friends and family. For more episodes, go to YouTube, Apple Podcasts, and Spotify.
+
+Follow us on x at a sixteen z, and subscribe to our Substack at a sixteen z dot substack dot com. Thanks again for listening, and I'll see you in the next episode. This information is for educational purposes only and is not a recommendation to buy, hold, or sell any investment or financial product. This podcast has been produced by a third party and may include paid promotional advertisements, other company references, and individuals unaffiliated with a 16 z. Such advertisements, companies, and individuals are not endorsed by Ah Capital Management LLC, A16Z, or any of its affiliates.
+
+Information is from sources deemed reliable on the date of publication, but A16Z does not guarantee its accuracy.

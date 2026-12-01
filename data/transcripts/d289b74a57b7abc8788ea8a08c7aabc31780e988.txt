@@ -1,0 +1,253 @@
+A mistake that founders make is they assume that at scale they're gonna get magical network effects, and then they spend a ton of money on user acquisition, and users generally can leave. So if they're not staying on your network all the time, then the network effects fail to materialize. What are the primitives somebody should consider when thinking through defensibility? Think about sources of differentiation. What is it about, let's say, Workday that it's doing so much better than its competitors that allows it to win the market?
+
+And is there anything preventing the competitors from doing the same thing? We've passed on so many companies that were great companies because we were worried about defensibility. I have a friend who's a VC, who I remember was very vehemently arguing against Anthropic. He's like, they're dead. To what extent do you believe this stuff is kind of like path dependent versus you can infer it just by looking at the initial condition?
+
+What actually makes a startup defensible? In this episode, A16z's Martin Casado sits down with economist Andre Fratkin to separate useful ideas about moats from the buzzwords that often surround them. They unpack network effects, marketplaces, platforms, data advantages, and switching costs, and ask which of these frameworks founders can actually use. And they get into a harder question. In a new and rapidly growing market, can anyone really predict the finsibility before the market itself exists?
+
+Andre, thanks so much for being with us. So do people call you professor Fratkin? You can call me that. You can call me doctor Dre. Doctor.
+
+You've been better. Well, let's start. So we're gonna be talking about defensibility. The goal for both of us is to try and come up with a working vernacular for people in startups and in companies, which it's a big task because I feel like, you know, economists have lots of discussions on defensibility, and startups have lots of discussion on defensibility, and very rarely do we try to reconcile these things, so that's kind of our goal here. But to start, it'd be great to just kinda get the long form version of your background if you're open to it.
+
+Yeah. For sure. So I'm a trained economist. I got my PhD at Stanford, and I've been in academia since. I'm a business school professor at Boston University, and I'm visiting Stanford at the moment.
+
+And then in addition to my academic work, I've worked with a variety of companies such as Airbnb, Amazon, Meta, and others on research and non research things. And then I also have a podcast, Justified Posteriors. It's really good, by the way. For those that don't know, listen to it. It's very, very good.
+
+Thanks. Yeah. So, yeah. So that's kinda my my high level background and I'm really interested in, I guess, the economics of AI, but also the economics of platforms and network effects. Yeah.
+
+And to what extent do you think about defensibility as part of your actual professional work? It's really important. I think a lot of people in my field, they're motivated oftentimes not by being entrepreneurs themselves, but by helping policymakers and regulators make good decisions about, in particular, antitrust, but also other regulations. And in order to do that well, you have to understand, well, why is this company doing so well? Is it because it has a lot of power and it's abusing it?
+
+Or is it innovating? How do we measure these things in practice? And then how do we kind of bring that evidence to the policy? So I think a good place for us to start is, actually the reason we're here is because you and I were discussing network effects on Twitter, on X, and I actually think it's a good microcosm what we're gonna talk about, which I was bellyaching as I do about there's no kind of consensus for the definition of network effect, and then you very correctly pointed out yes, there is a formal definition, and then I groused that yeah, maybe there is a formal definition but that's not what anybody uses, and now here we are. And so maybe let's start with kind of like trying to discuss what is a network effect and what does it mean?
+
+So what is your definition of a network effect? My definition of network effect is that as there are changes in a number and types of users of a product or service, the value of it changes. So a classic example could be Facebook. Facebook would be useless if you're the only person on Facebook, and Facebook is very useful if all your friends are on Facebook, and same thing with messaging apps. And a version of that is also true with marketplaces for example.
+
+So those are kind of classic network effects type businesses. Let's just dig into the history a little bit because the whole point of this line of inquiry is I actually wanna bring us back to the working definition of it. So the term network effect, as far as I can tell, came from the telcos. People talked a lot about it in the early 1900s but it really came into prominence in the 1970s from an economist at Bell Labs, and at the time it was used to describe things that there was an interaction between nodes of a network, whether that's users or that's cities on a highway or stops on a train station, so there's very specific interactions between users, and even more specifically, the number of pairs of things in the network grows super linear to the number of things on it, and so as a result you kind of had this tendency towards natural monopolies because if I have a bigger network than you, then my value grows faster than yours. Now your definition didn't include any of this, it was kind of much more generic.
+
+So do you view this original description as a network effect not a network effect, a subset of a network effect, or? Yeah. It's a subset of a network effect. And I think the economics definition includes both positive and negative network effect. So a classic negative network effect could be congestion.
+
+Right? If there are too many people on the road Right. It becomes less useful to use it. And we can think of for most of the major networks that we can think about, there are also potentially congestion effects. And so which one of those is bigger really depends on the setting.
+
+So maybe if you and I can just problem solve a little bit. So I will tell you if a founder walks in here and you and I are talking and they say the term network effect, maybe a third of them are referring to your very general, so maybe the first question would be, I don't think anything you've said has anything to do with networks, so I think it's a bad name to begin with. Maybe it's externalities. It's basically a word for how value changes with scale, right? Not just scale, with who else's With users.
+
+On that plat. Right? Oh, so it's just users. Yeah. Yeah.
+
+So with scale, it would mean like if you're just a bigger business, the value increases, but that bigness could come from, let's say, you have more store locations and I could make your business higher utility for the users, but that's not really a network. Are customers users in this case? Yeah. Customers are users, yeah. So, like, if I have more customers, therefore, I have the ability to negotiate my cogs down, is that a network effect in your world?
+
+Because usually not. That Okay. That's usually something about the supply side of the business. Even though it scales with more users? Because you Yes.
+
+Because it's not that your utility is directly a function of those users, it's that those users are a lot, like the scale of the business allows them to negotiate more effectively. I honestly just wanna understand this because I haven't had the opportunity to actually pick your brain on this. So let's say every time I get a new user, they find a bug, and I fix that bug, is that a network effect? Because that clearly increases the I value of the that in the generic sense of a network effect, I think that is a network effect. I think my natural...
+
+My mind naturally just goes to, well, are we gonna eventually gonna exhaust all the important bugs in that case? Not in the software. Well, not yet. Maybe not in the source. So it's a question of...
+
+So the other thing I'm always thinking about is, like, diminishing network effects. So you might get a lot of benefit from catching the five biggest bugs. But now when we're getting to user number a million, the bug that they find might might be so unimportant that it's not that relevant to the decision. I definitely wanna get to the increasing and decreasing. Before that, I wanna pick on this network effect.
+
+So what do you call it when users actually, like the interaction of the users actually changes the value, as opposed to just the addition of a user? What's the word for that? I would say I think social networking can actually have network effects, But if you've already used that term, do we have another? I think there are interaction network effects and then there are like membership network effects. So you might get a benefit just the fact you're all together in this network and then you can also get additional benefit depending on how much you use it, and that's kind of more of an interaction effect.
+
+But I agree with you, they're both network effects, yeah. Okay, okay. And then by the way, don't even care about syntax, I literally think just the concepts, like one thing we just get out of this discussion is what are the concepts that are important for somebody listening to learning, and in my experience it's actually very important to distinguish between something where it scales super linearly, like the interactions between users versus not, is that, and I presume this is a distinction that's very important from the economist side? Yeah, so with one caveat, in that I think you're using the word super linearly and, like, literally the networking sets. Like, the number of connections is increasing super linearly.
+
+Guilty as a as a networking guy. And then economists are gonna say that there's a utility function, and the utility function is a function of those number of interconnections. Right. Yep. But it could be very greatly diminishing.
+
+Yep. And it's not required for there to be, like, market power or a natural monopoly for there to be super linearity at scale. Yeah. Like even if it's a constant scale better than the next best network, it's gonna be able to charge a lot more than the next. Yeah.
+
+For the people that are listening that are either in execs in companies or founding independent of the term network effect, but like within this melee of ideas behind this term, what do you think are the basic concepts they should be thinking at when reasoning through defensibility and ability to have price control, whatever the impact is here to the business. Yeah, so just clarifying, defensibility in general or related Well I think reason interaction to have, most people use the term network effect in practice on the ground because it implies some level of defensibility, which implies some level of price control, some level of protection, etcetera. So I'm just assuming that the reason people use this term is broadly about defensibility, and so my question to you is, we can call it network effect or whatever we want, but what are the key things to consider in this conversation for a founder? By the way, my next question is gonna be, can you actually realistically reason to this stuff, even if you're considering it? Fair enough.
+
+So I think one of the reasons that network effects are very interesting is that they're what we call multiple equilibria. If you just create a website, let's say we go back in time and you're Mark Zuckerberg and you created Facebook and there's no one on it, it's useless. And then you get to some level of scale, and then the question is what what level of scale is required? And all of sudden, it becomes really, really useful. And then as an entrepreneur, you're...
+
+You should be thinking about, like, what what does that mean for the type of business that I'm trying to do at what... At what scale does does it... Does the magic happen, if if that's one way to think about it? And so oftentimes, I think a mistake that founders make is they assume that at scale they're gonna get magical network effects, and then they a ton of money on user acquisition. And then they finally get all those users onboarded, but their...
+
+The network effects are not that big, and user... Users, you know, generally can leave. Right? So... And then if they're not staying on your on your network all the time, then then the network effects fail to materialize.
+
+Clubhouse is a great example. I think that's an interesting investment. Right? Yeah. Yeah.
+
+Yeah. So in many ways... So Clubhouse, for those who don't remember spending too much time on Twitter during COVID, was a kind of a voice... Group voice chat network where people had kinda channels, they could start their own channels, and then a bunch of people would be talking about a particular topic. There'd be topic themes and so on.
+
+And during COVID, was a burst where a lot of people were using it, and then it kinda slowly faded away. Yeah. And that's... And just thinking through that, you would think that this is... Has some of the features of, like, WhatsApp or something.
+
+It's kind of like a communication app, and so we know that those have network effects. Yeah. But Well, know it have network effects in the context of the my definition of network, is interacting people on a communication In both definitions, yeah, yeah. Oh, yeah. Well, but I would say Clubhouse under your definition has a network effect, it's just a negative one.
+
+Yeah. Exactly. So, yeah, that's where I'm gonna get to. Alright. So, you know, so...
+
+But but the format here is now we're gonna have, like, a group voice conversation. So let's say we have a 100 people in this room, we wanna talk about moats. Well, who's who gets to go next? Who's who's turn is it to talk? And what happens if some some of the people in the, you know, in the in the room are just, you know, off kilter and they're saying stuff that's not interesting to the other people?
+
+Oh, everyone's gonna leave. And so this is this is one of these cases where actually the negative network effects, if you will, started outweighing the positive ones. And so as a result, I don't think the network ended up kind of magically coalescing into this really important thing. I just feel so many of these discussions go in the direction this one is going where you kinda do a bunch of forensics and then you kind of post hoc come up with reasons for it and you kind of post hoc use terms like network effects and I'm just kind of wondering like what... I mean, back to my original quote, what are the primitives somebody should consider when thinking through defensibility?
+
+Like, what... Is it... Is this an empirical thing, or can you actually think about the construction of a company? Does that make sense? Do you basically have to start the company then measure something to know if if you're getting your quote unquote network effect or can you actually reason through the construction of a company?
+
+I think you can reason through it. It's not perfect. Like, and and to be clear, that's why we have entrepreneurship. Right? That's the magic of entrepreneurship.
+
+We have a million people trying to start companies, and through this Darwinian process, some of them succeed and others don't. Sure. But I do think reason has helped. Like, let me give you an example of of one thing you can reason through. There was a lot of hype at some point about the so called sharing economy.
+
+Yeah. I remember. Yes. Yeah. And, you know, Airbnb and Uber are kind of the quintessential companies here, but people tried a bunch of others.
+
+Yeah. And one that I often use as a teaching example, I forget what it's called now, but they're trying to have like a sharing economy thing for like tools in your garage. So like power tools and so on. Sounds cool. Yeah.
+
+Sounds cool. And and you, like, think through the reasoning of this. Well, just like with Airbnb, you have unused assets and some people value them. And so if you create a big enough network, there there was a hope that there'll be a lot of demand here because you don't... You...
+
+You're so infrequently using your power tools and your other things in the garage that, you you know, what's the point of owning them, if you will. But, you know, if if you start thinking about it, Exanti, before even any of these companies started, you quickly realize that there is a countervailing force here, which is the friction of having to, like, set up your account on this platform. You're not gonna make that much money on average. You're gonna have to go to this person's house, pick up the tool. Just there's just a lot of frictions, and the value is just not not that high.
+
+And in fact, if you're a type of person that values using power tools, you'll just get some of your own. They're not that expensive. So so this sort of reasoning, you can tell me it's ad hoc, but I think I'm pretty confident that I had this reasoning before I even heard about these companies. So I think you can reason through some stuff. So you do work with a belief that there is a model of companies that you can think about and have some sense on whether things are defensible or not, will work or not.
+
+Yeah, and I think I'm most comfortable with you know, marketplaces, for example. So when I heard about OpenRouter, I was like, this makes a ton of sense. I'm very bullish on this company. I wrote the first paper about OpenRouter. Yeah.
+
+And I think there, some of the economics are are very similar to other marketplaces. You have a lot of differentiated providers of inference. And then on the consumer side, you... It's a pain to kind of consider all of them at once. You don't know how how well they're gonna do, and so you kind of need an intermediary to help you figure out what's the right provider to use, also what the right model to use is, and and you can think of what OpenRider is doing is also building a reputation system.
+
+So that's kind of maybe maybe we haven't talked about data much yet, but we'll talk Yeah, about yeah. Well let me, so okay, so what you're saying actually resonates with my kind of on the ground experience, which is the only thing I feel very confident in saying seems to pretty reliably create defensibility are two sided marketplaces. And this is, I'm a non economist, blue collar VC, So I'm just using words because there's working definitions of words, not because I have some more sophisticated... And by that I mean the supply and demand kind of meet at some place and self reinforce, and I would say you could probably describe Google this way because I just know all the SEO people like tweak their things for the advertisers, so OpenRouter I would say this way, I would say probably Airbnb, and so that for markets I feel that's the case, but there's not, in my world, which is enterprise infrastructure, there's not a lot of markets. True.
+
+So if we put aside the markets part, and we're like random SaaS company, random model company, do you feel like there's still useful concepts to talk about defensibility, or do you think at some point it's like execution and path dependency and growth of market and and and? All these things matter. You know, as a card carrying economist, I will say it depends. The one hand, on the other hand. Mean, SaaS is an interesting example.
+
+You think about a company like Slack. Well, a communication network, man. We actually have a lot of Slacks. We have a lot of GitHubs. I mean, you're right.
+
+And Discord. I mean, there's a... Go ahead. Please. Yeah.
+
+No. No. No. But but I but I think that's... I was just thinking about a company where there's clearly a network y part of it.
+
+That's, I think, one of the reasons it succeeded is that, you know, you want... It's useful kind of for small groups, but then it's also very natural to add in other people from the outside. Exactly. We could... Like, by by the way, I think this conversation is kind of highlighting my, again, my my my very basic experience with this, which is marketplaces really do have defensibility, and it makes sense to turn them into a model and think about it.
+
+Communication networks obviously have this, right, and you've done some great examples, we're big investors in GitHub, so it's incredibly clear that the communications that the users provided, know. But the term gets used broadly for random company exits, none of these things, and I will tell you my experience is it's often kind of wasted gesticulations for, you know, that's just not relevant to defensibility. And so I'm just wondering if you have outside of communication networks and marketplaces, if you think there's other things to reason through. Well, I wanna throw it back at you, so let's, like, give me some SaaS companies that you think are pure SaaS companies that don't have Workday. Workday, alright, great.
+
+Salesforce. Yeah, so you know, I have to admit, I still don't quite understand what Salesforce does. TIBCO, SAP, I don't know, Oracle. Alright. Well, let's let's think about Workday.
+
+Yeah. I... You know, I don't I don't know, like, the details of how Workday got started. It seems to me that there are probably not that many network effects in the... In that company.
+
+So it's probably true that having a very good go to market, being able to sell... Yeah. Selling efficiently into these companies and then kind of embedding yourself in in the company becoming really useful, and also making switching costs high, which could be because you're so useful or because it's too painful to switch. You know? So so so...
+
+So... Okay. So so I I actually find these economist models on marketplaces actually very very intellectually useful on the ground. I actually find when it comes to communication networks, the models from economists to be very useful on the ground. Are there other concepts outside of those two things that you have found to be relevant and useful?
+
+Because I mean the stuff you're talking about is my bread and butter. Go to market execution, product, okay, that I get. But we don't talk about those in terms of defensibility in the same sense. I'm just wondering if there are other models to consider or is it normally the the two that we've discussed? I mean, I think I think the go to model for economists is just to think about sources of differentiation.
+
+What is it about, let's say, Workday that it's doing so much better than its competitors that allows it to win the market, and is there anything preventing the competitors from doing the same thing? And I don't... I just don't know the... That market well enough. For sure.
+
+Yeah. So I'm just trying to make the conversation not a tautology because I just feel sometimes you're like, well, but Yeah. You have four value. Well, yes. No.
+
+Fair enough. Well, clearly. But okay. Good. That's a that's not a systemic that's not a systemic system that we're, like, trying to, like, optimize a thing.
+
+You're like... It's it's almost like the outcome is part of the description, is, like, you're differentiated. Well, so... Okay. So I think there are some useful things from game theory when you start off with that sort of framework Okay.
+
+Great. Awesome. Which you can think about how much market power you have, which is like, what is the difference between the price that you charge and and and your costs? And that depends on understanding the demand for your products for real. Now that's what...
+
+You might say, that's obvious. But I think a lot lot of what modern economics is about is actually trying to measure these things. Right. So so, like, yes, it is obvious, but it really makes a difference whether your elasticity is, you know, two or 10 for for how much, you know, you can charge, how you should think about your business. I I honestly think it would be great if if if you could think about...
+
+I mean, not not now, just like for, like, go forward work. Is like what are the three or four things to really consider and measure? Because I'm telling you the actual conversations in the boardroom are a fucking mess, like nobody knows that. I mean everybody just uses words and this and that, and I just think that maybe a lot of the economic models are too complete to be pragmatic, like the two sided marketplace one is simple, the communication network one is simple, but I don't think there's another one that's in common usage, and actually offering those as tools would be great. I'm gonna turn this into a question very quickly, which is in the limit, I don't know if humans can reason about this stuff, like we're really talking about an adaptive control loop system that's equilibria, that's probably some complex differential equation that you probably can't even really compute, and like, so how do you kind of expect nine people to, like, actually think through these things?
+
+Well, you know, I have to say that my experience working with companies is that you're totally right. They're rarely ever, like, scientifically... Let's say, even scientifically setting prices. Let alone, you know, there's more, like, scientifically, you know, choosing advertising levels for a variety of reasons. But but lots of lots of decisions like that.
+
+And and I I think to your point, it is really complicated. It's really hard to get the optimal sort of data to to make the good decision. And then since things are changing over time, let's say you know what the correct decision is for the next week, it doesn't really help you if the world is changing a year from now. Yeah. Yeah.
+
+Yeah. And so, ultimately, people end up using these heuristics that you're probably seeing all the time in the boardroom. And, you know, I don't I don't think, like, economists wanna claim that, like, we have these answers for how you should do things. Yeah. And I think that's why we like markets so much.
+
+You know? Yeah. Because you... Yeah. You're gonna have these, you know, all these dispersed organizations that are gonna make different decisions.
+
+Some of them are gonna be bad, some of them are gonna be good, the market feedback loop will kind of allow the... Some firms to grow and others not, and hopefully, if if the... If things are working correctly, that those those that are growing are more efficient and providing more value to the customer. But I think this is good, because that actually frames the problem nicely from the perspective of a single founder. Like you as an economist can look at a Darwinistic system of startups, and assuming you've got information, you can say something about it, a but founder doesn't have that information, right, at all, like he doesn't know how the other ones are doing, they can do the best that they can, and because it's adaptive, like every decision kind of impacts the product ecosystem, so it's actually a very tough problem.
+
+And you know, I have noticed, and again I would love to hear your thoughts on this, that often there's things that are bigger than the startup or any independent decision that actually impact stuff like defensibility, and the one that I've noticed to be the strongest is actually the growth of the market the company is in. So let me give you an example. If you're a startup, and you don't know what you're doing, and you have no defensibility in the classic sense, and you're in a super fast growing market, you'll probably do fine. And the reason is is very simple competitive dynamics, which is there's so much white space being created that like it is irrational for two players to compete because there's just new areas to go into, right? On the other hand, if the market is shrinking, doesn't really matter how defensible you are, you're kind of in trouble a lot of the times, and so I'm just wondering how much of your model is not about this kind of zero sum equilibria but the fact that like, you you could be in these great markets versus not great markets.
+
+Yeah, so I mean, I don't I'm sure you guys have a model for everything. Yeah, have a model for everything. Just off the cuff, I think, these... I I don't quite agree with you that necessarily they're not gonna compete with each other. I think about, let's say, like, customer agents.
+
+Yeah. It seems like there's a lot of competition even though it's a growing market. Yeah. But I do think that if you have a very good team, and I think this is something that we we we weren't talking about this yet because I... The reason why, like, my my gut was to, like, kinda...
+
+You know, like, argue against you is that, yeah, like, you maybe are investing in, the best founders in the world at Andreessen, but, like, I know that there are, like, thousands of start ups that are all trying to do the same thing. Yeah. So it's not empirically true that everyone's picking up, you know, a different part of the space, but I think Totally fair. So I think what is the scarce resource? Generally, I think there should be something scarce that's allowing this one company to do well versus the other companies.
+
+Oftentimes, it's the talent of the founders, the network of the founders, plus Well, capital is 10%. Plus capital, which Sure. Know, correlate... Very correlated with that, that allows them to kind of carve out a piece of this growing market versus others. Yeah.
+
+But I wouldn't say that, you know, everyone is like optimally spreading out so that no one is fighting against I each think that's totally fair. I do come from a point where a lot of the discussion assumes that the market is stable, therefore there will be competition, when often there is not. And let me just give you a few examples. People will ask, Why didn't AWS kill all these infrastructure companies? Or they'll ask, Why didn't Anthropic kill all of these companies?
+
+And there's basically almost, like can you think of a single company that AWS has put out of business? I don't Been doing this for a decade, in infrastructure, and I've never seen it happen ever. Even though it's clearly got scale effects, network effects by your definition, it's competing in all of these markets, but it was in such a large market that was growing that people would find ways to differentiate, and I've also found, this is anecdotal, purely anecdotal, but I can't tell you how often we'll invest in companies, and then they think they're competing, and it's a real issue, and chance that they actually end up competing are so rare, because we tend to invest in growth markets, and so they just over time they kind of find their way, so I think everything you said is 100% fair. The only thing I will say is I think that the bias that people tend to have is there's actually more competition than there really is in growing markets, if you invest in growing markets. That's probably true.
+
+I love the AWS example, let me just go back to it first Please, Zach, please, In that it is also a platform, And I think one of the reasons Okay. Great. That That's another one. Okay. Yeah.
+
+Great. Yeah. Keep going. Yeah. That that that it's maybe not killing is that at some point, they decided that they were gonna be a host because of...
+
+To all these other great companies that are offering differentiated services. Yeah. And they're gonna make it easier for their clients to access all this stuff, and that's because this is the classic nature of the firm stuff. Amazon can't do everything themselves. They just have a lot of, you know, organizational and practical constraints that means that they can't clone every single product well, that, you know, they don't have the existing relationships with the clients.
+
+But if they create a platform where, you know, your whatever, snowflakes and whoever else is sitting on top of that, that's really valuable to them. And and as a result, we get this ecosystem where there's a lot of value to pass around. Okay. I'm so glad you brought that up just because... So we've we've identified concepts that I've I've personally found to be very useful, we've talked about it, the marketplaces are, the communication network network effects are, the platform effect is actually incredibly useful, especially for infrastructure founders to think about in defensibility and an ecosystem in running the company.
+
+Is there any, like, canonical reading on this? Or I I would say, like, my my colleague, Andre has a bunch of HBR articles about this topic. I would guess that they're not specifically catered to the Amazon, the AWS setting. But the idea of a platform is over time you evolve to a platform where you benefit by usage on top of it, so you optimize for the usage, which means that those that use it will also have to be successful. Yes.
+
+And so you kind of align incentives that way. Yeah, and Microsoft is maybe the classic Classic example of that. Oracle is another classic example of this where, you know, SAP is another classic example. Good. Can we talk about data?
+
+Yeah, let's talk Okay, about so there's a lot, have you ever heard of the term data network effect? I have. Do you think that's real? In a narrow sense it's real, but yeah, I've never seen it be like the true source of differentiation, yeah. So there's this belief, and I think maybe this goes to kind of the heart of the confusion that let's assume that when you get a new user, that new user brings some data that you didn't have before, and therefore your product is better and more useful to the next user.
+
+Think that's what people mean when they say data network effect. So, okay, maybe in a narrow sense, but that's such a broad definition that it literally includes every company in the world, because how could... So does your definition of Yeah. No. It's fair.
+
+Yeah. But it's not like It's my homage to you. Yeah. No. Fair enough.
+
+Fair enough. No. Go ahead. Sorry. No.
+
+No. I I mean, I I think about, like, how data is oftentimes used, let's say, in in advertising, right, where by collecting a lot of data on a user, you're able to serve targeted advertising. That's kind of the magic of how Meta makes money, let's say. So so I don't wanna knock it as a... As kind of a business model, if that makes sense.
+
+But I agree that most of the time when people use that term, they're not referring to something. But even in that case, do you think the data is actually, is like collecting the data that makes targeting better collecting data, do you think that's actually having an impact on the business as opposed to the fact that you have a two sided marketplace of advertisers and users? Yeah, I think that improvements and the algorithmic targeting by Meta have had a tremendous impact on its business. For defensibility purposes, I would assume it was the fact that you've got advertisers and users, and for maybe unit economics, the targeting improves that, but maybe I'm just wrong. So I'd say the first order thing is getting the users, and I think that's true in a lot of examples we talked about.
+
+If you control... If the users like coming to you first, you can do a lot of great business things on top of that. Yep. I actually think that there's a positive feedback loop between the quality of the advertising and the usage. Right?
+
+So if you have a bunch of crappy ads Yeah. The users don't like it. They're, you know, they they notice it, it reduces their time on the platform, and so it's actually like a pretty strong tax on your network effects. Yeah. Yeah.
+
+Now if you start getting, you know, Instagram people talk about all the time with this, like, where the ads are really relevant, actually people like seeing those ads. Maybe they don't just wanna see those ads, but now you're kind of, instead of getting in the way of your network effect, you're potentially even increasing it to some extent. Yeah, I feel like this kind of, like, I don't know what you call it, like I was gonna, this feedback cycle a lot of people assume a feedback cycle is a network effect, these things are actually synonymous, in this case you actually have a feedback cycle. But it could be the case with data, and I would argue that it normally is that the returns are so marginally Yeah, small 100%. That like just because you have a feedback cycle doesn't mean it's actually impacting the business in a meaningful way relative to other Yeah, So this is...
+
+There's a great paper about competition in the search engine industry between Bing and and Google. And what you can see is the quality of the search results. The difference between the two is very, very tiny. Yeah. And and so so there are the kind of these benefits from the fact that Google is a much bigger platform, has better data, but but they're small from the user's point of view.
+
+So what's going on in terms of why does Google have such an advantage in this market, there also is just very little reason for users to switch Yeah. To Bing. If they did, they're not that much worse off, but they won't. And and therefore, all Google needs here is a little bit of an advantage. And one of the reasons that that kinda works is that this is a market where you get things for free.
+
+Right? In other markets where you can also compete on prices Oh, interesting. That's a great point. These small differences then end up resulting in a very intense competition. Here, there's another term that gets bandied around, and I'm wondering if there's an economist, like, opinion or definition on this one, and that's flywheel.
+
+No, that one's just Is that not a thing? Economists don't Is that a not a thing? Don't know what a flywheel is. It's just a It's network effect. So can I tell you, my understanding of what the term flywheel means, again, for me, there are no true definitions of words, it's like what the working definition is?
+
+And so if you tell somebody, if somebody uses the term flywheel, 50 of the time all they mean is a feedback cycle. Yeah, it's like whatever, there's like a diagram circle thing. But there's actually an interesting concept for the other 50%, for the other 50% it's if you have multiple feedback cycles, you need some way to represent that momentum, because they will spin something. Think about almost like an independent flywheel that has momentum, and so they're spinning that flywheel, and it's a way to aggregate these things and to speak about momentum. It's like dynamics maybe, that's one way to think about it.
+
+Yeah, just imagine you have three things impacting and you need to like abstract into one flywheel that is getting spun, and that will kind of give you the sense. It's kind of like the aggregate effect of a bunch of different network effects. So this is not an economist thing. I assume you guys are to blame. Yeah, yeah.
+
+No, no, this one is someone else's fault. Okay, so don't use the term flywheel. Yes. I'm curious, so I'm curious in terms of defensibility, so you invested in World Labs, what do you think was the defensibility there? Mean, World Labs is a foundation model company, and I think for foundation models, it's to what I said before, which is this is very new technology with a market that's growing incredibly rapidly, and the leaders are able to get, it's kinda funny, it's actually like a capital user flywheel, and so I would argue that you've got the world experts, the talent one that you've said, you've got a growing market, you're able to get something out, because it's so magical you get used pretty quickly, which is able to attract more capital, and that allows you to get the next one out.
+
+And in the case of World Labs, it was a very new mode, and this has actually happened, this happened with Eleven Labs, this happened with OpenAI, you know, of course OpenAI is anthropic, but the market's so large that it can definitely bear two of them, which with these new modalities, first movers tend to be able to aggregate a lot of capital in users, because in a way that AI kinda solves a demand problem. So... But I think that the foundation models is almost a counterpoint to all this discussion on defensibilities, because if you actually stood back and you looked at that, maybe you'd be like, what's defensible about OpenAI? Like, I remember... By the way, just so you know, show how pernicious these discussions get, like, we've passed on so many companies that were great companies because we were worried about defensibility.
+
+Yeah. Like, think about, like, all of the neo clouds, you know, frontier model companies, NeoLabs, I mean, you're always kind of worried about these things, so I will tell you it is also very dangerous to consider these things too early and in growing markets. Yeah. I mean, for sure, yeah. I I have a friend who's a VC, I remember who was very vehemently arguing against Anthropic.
+
+He's like, they're dead. Yeah. You know, it was like a couple years ago. Not defensible. Yeah.
+
+Yeah. What about CoreWeave? Mean, everybody was like, mean, how? GPUs. Like, you know, I mean, is why I think this is probably where being a VC in disruptive tech is a little bit different than kinda like the economist view of the world where if you invest in disruptive net new tech, it always precedes figuring out the business model anyway, right?
+
+I mean, we didn't even know how to monetize the internet. And often it creates markets, so in a way there's nothing to evaluate except for the tech itself, and that's just not an economics problem. That's that's probably true. And and I think, like, we don't... I think we have some intuitions about maybe the long run, but the intermediate run, like, all the stuff that happens in the middle is much harder.
+
+So, like, it might be true, by the way, that, like, a lot of these foundation model companies, you see people making this argument even today, in the end, there's gonna be a shakeout. And that's what we see in lots of historical industries. Like, in the auto we had hundreds Isn't that true for... At least, like, also tautologically true? Like Well, some obviously in the limit.
+
+No. Some some industries support a lot of players, some industries don't, but, like, the auto industry consolidated, for example. I see. Yes. Fair.
+
+And so it could be the case that in the foundation model industry, we're gonna get a lot of consult... A lot more consolidation going forward. I mean, World got acquired by NVIDIA. Right? So AMD.
+
+Oh, sorry. AMD. Sorry. Yeah. It might actually turn out we we we could have this conversation three years and maybe a lot of these foundation model companies that are doing quite well right now are gonna lose lose that edge.
+
+Yeah. What what is it? I mean, listen, I mean, again, you're a card carrying economist. Yeah. You work with these models.
+
+To to what extent do you believe this stuff is kind of like path dependent versus you can infer it just by looking at the initial conditions? Does the question make sense like Yeah yeah yeah, well I mean, I I have friends who are professional investors. I'm not a professional investor. Right? But I...
+
+You know, sometimes I think about investing in companies that I have, and I think it's really hard. It's... I... And and I don't think I have some unique ability to predict which companies are gonna be successful. So, yeah, I mean, I I think I think if if you're an economist and you think that that your models are gonna tell you what companies to invest in I see.
+
+Think you're I think you're an idiot. I think a great No. No. This is actually very, very soon. I think a lot of people believe that this discourse means that you can sit and look at a company and determine the outcome, and what you're saying is it can help you reason about different things or potential paths or probable paths, or maybe how you adjust things, but it's not predictive in the classic sense, because I will tell you, this is the number one mistake in ten years of investing hundreds of deals, the only mistake we have made is like coming up with these basic models and thinking somehow that predicts the future, especially in disruptive tech where like the laws of physics change as the tech gets rolled up.
+
+But surely, and you know, I think most things in the world, most models are imperfectly predictive, right, and when you guys are making decisions about what companies to invest in, presumably you're doing better than Chance, so there might be some signal. So yeah, I'm sure you've missed a lot of good The way to do that is to ignore the models, is what I'm telling you, it's like, I think the mistakes we made are when we take these models built out of kind of economic competition and we apply them too early, because it totally makes sense if you have an active market, but technology changes markets and it creates markets, and the business model evolves over time, and you can't look at an early company and somehow derive a useful model just because it doesn't exist yet. Does that make sense? And I think that one of the big mistakes of the investing community, and I have done this many times myself, is we will look at something like an early core weave, and we somehow like, or whatever it is, and we're like, well, this stuff isn't defensible, and which in the limit maybe that is the case, but the amount of value that creates between now and then just makes it such like a a silly thing to consider to begin with.
+
+For sure. Yeah. Yeah. I I agree with you. I think especially when you have the new general purpose technology, it's like we have no idea, yeah, we have no idea what the final business model's gonna be.
+
+When do you normally get involved with companies? At what stage do they, like, I need an economist to come, you know, help us raise You know, surprising, you know, I think it's interesting, a lot of companies don't call economists, maybe you guys should call us more. I would love it if you could come and help us reason through these things. I'm trying to actually get a sense of when you think is the right time. So I I think for me, from, like, how I think companies should do it is I think once you have substantial user data and if you're kind of...
+
+If you're a company that's, like, a more complicated business model than just producing widgets, like, so if you're a platform of some sort, a marketplace of some sort, I think quite early on can be a lot of value. Yeah. I think a lot of companies bring in economists not to help with the business, but to do PR essentially. And that is something that's very frustrating to me because it ends up, you know, a lot of people who are chief economists have a second hat as politicians, and I think that's very valuable for those companies, but it's a very different type of role than trying to figure out how to make the business work better. Yeah.
+
+Just the last thing I just wanna touch on very quickly, is I do think there's a gap between you and me, and what's happening on the ground, and kind of the economist view, and I think it's something that's very important to Bridge, I think there's a lot of value the economists provide. You know, I would love to know, to what extent is the discourse within the economist community about bridging that gap on the early stage, or is it not? Mean you see it in business schools, but like for classic economists I find it very rare. Yeah. Well, I don't wanna say it.
+
+I sit in a business school. But... Yeah. Yeah. I I I think economists have very different interests, and I think your kinda classic economists in the econ department is very interested in doing very deep intellectual work Yeah.
+
+That substantially advances our knowledge of the economy, whether that's the macro economy, whether that's making policy, but they're they're rarely in a position to even advise companies, and so like most economists don't spend a lot of time thinking about entrepreneurship, if that makes sense. But there's a community of economists to do. Well listen, hopefully I can rope you into working with me to come up with some incredibly basic let's rules. Like a massive embarrassing distillation of like the heady stuff you think about that we can make available to founders because it is very very useful, and thank you so much for showing up. Yeah, thank you, was a lot of fun.
+
+Okay, have four minutes, anything else you wanna cover with this? I thought that was a great discussion. No, that was fun. Super fun. By the way, if we ever did just literally just like wanna go back on a Word doc and come up with like four or five concepts, it will become something people use all the time.
+
+Our platform is so big, and people want this stuff so bad. Yeah. Let's do it. Mean, yeah, I'm curious, like, yeah. So I came in as an economist, and like, what would be helpful?
+
+Well, there's two things. You not coming in as an economist, like it's just basic concepts, people continues to have the conversation. You're coming in as an economist, I mean, we have, all the top companies in the world, all of them have very key questions, mostly empirical of what do I measure to make the decision. And by the way, this is everybody, this is literally ever, in in as much as you're happy to sit down... And they they have, you know, really smart teams of people.
+
+These are huge companies. Of course. Yeah. And you're like, hey. Listen.
+
+Measure these three things. Yeah. Let's answer these questions. Like like in in like a pragmatic empirical applied approach would be super valuable. If it's something you're ever interested in, we'd love to engage.
+
+Like I I mean, I'd love to try it out. So, I mean, I'm curious how it would work. Yeah. Cool. Thanks for listening to this episode of the a 16 z podcast.
+
+If you like this episode, be sure to like, comment, subscribe, leave us a rating or a review, and share it with your friends and family. For more episodes, go to YouTube, Apple Podcasts, and Spotify. Follow us on x@a16z, and subscribe to our Substack at a16z.substack.com. Thanks again for listening, and I'll see you in the next episode. As a reminder, the content here is for informational purposes only, should not be taken as legal business, tax, or investment advice, or be used to evaluate any investment or security, and is not directed at any investors or potential investors in any a sixteen z fund.
+
+Please note that a sixteen z and its affiliates may also maintain investments in the companies discussed in this podcast. For more details, including a link to our investments, please see a16z.com/disclosures.
