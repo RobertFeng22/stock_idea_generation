@@ -1,0 +1,309 @@
+The difference between, like, 95% accuracy versus 99.99 is just so huge. Pangram, we actually got it there. We got it to one in ten thousand false positive rate. How do you think about where it's most necessary to detect AI? What gets lost in things like a YC application if you're using AI to write it?
+
+Founders need to be an outlier in one way or another. Whenever you use AI, you're just gonna produce something that's somewhat medium. There's no real shortcut to thinking deeply about a problem. You have called yourself the Internet Slop Janitor. What counts as slop to you?
+
+To me, slop is not one to one with AI generated content. Think it's this ease combined with, like, the low effort aspect of it that makes it slow. You announce a seed round, announce a series a round, but I know it's just the beginning. What is next for the company? What happens when you can no longer tell whether something online was made by a person or AI?
+
+In this episode, a sixteen z's Olivia Moore sits down with Pangram co founder and CEO, Max Spiro, to discuss how AI detection works and why provenance matters as synthetic content spreads across the Internet. They get into what makes AI writing detectable, why human authorship still matters, where AI turns into slob, and how Pangram is expanding from text into image and video detection. I'm here today with Max, the cofounder and CEO of Pangram, which is an AI detection company. We at a sixteen z are proud to have led Pangram series a and to partner with you on this journey. Thanks for coming on the podcast.
+
+Yeah. Thanks for having me. The first question that I wanted to ask is that before Pangram, you were working on another problem near and dear to my heart as a Waymo enthusiast, which is self driving cars, though at a different company than Waymo. Yeah. How did you end up starting an AI detection company?
+
+ChatGPT had come out and I felt like LLMs were really powerful and interesting technology. They were going to be impactful to society. And so my background was in machine learning, so training models. So I really wanted to work on a problem space where I could use my experience training models to build something that could hopefully be net positive for this future AI forward world. And there were early attempts, I think, at AI detection that had pretty mixed results.
+
+I'm thinking about the declaration of independence being labeled confidently as AI. Mhmm. To me, this is kind of like a product and a category that only really works if the accuracy is near perfect. Yeah. Just because the implications of a false positive or a false negative are pretty serious.
+
+How did that maybe inform how you approached training the first model and measuring accuracy? Yeah. So when we were thinking about starting the company, there were obviously existing AI detectors. We tried a bunch of them. It felt like it was basically random, like it wasn't catching everything.
+
+Think part of the problem is you can build a really simplistic AI detector that can catch the easy cases, but the harder cases, it would just consistently struggle. And so I think this created this image in a lot of people's minds that AI detection's actually just impossible, or at least that the existing ones that they tried didn't work. So they created, I think, actually a lot of distrust in terms of consumer sentiment where people were like, well, why should I try another one when the last one I tried didn't work? But we really just wanted to solve this problem really well. Yeah.
+
+And I think the difference between 95% accuracy versus 99.99 is just so huge. Whereas I think Pangram, we actually got it there. We got it to one in ten thousand false positive rate, which means if Pangram says that something's AI, you could actually have a lot of confidence that it is largely... Is AI generated. Yeah.
+
+And I think that was what really helped us break out on social media and Twitter. Yeah. Totally. It feels like the first maybe most urgent use case here was education in schools just because schools were getting kind of flooded and their entire value proposition was being challenged if all of the work that students were doing was AI generated. And so I feel like they were early buyers here and they cared about quality, but a lot of maybe their early purchases did have problems.
+
+I'm still seeing tweets all the time about Turnitin, which was an issue when I was in high school and still is now. Did you think about education as the first market you wanted to fix this for, or were you thinking kind of more expansively? So we were actually thinking a lot about content moderation at the time. We had seen a lot of AI generated reviews on different review platforms, and we felt like this was gonna be a really big problem. And also our early models, they didn't have the same accuracy that Panorama has today.
+
+So we were actually like really tried to shy away from education. We felt like we don't wanna cause false positives in the classroom. Yeah. So we're not gonna touch this space. And then we spent a while like that until we got our false positive rate down to this one in ten thousand number where we were like, okay.
+
+Actually, educators can be confident in the results. And then I think that was when we started to move in and first saw some real Was there a moment or a technical breakthrough where you and your co founder Bradley were like, okay, we can make this work and we can do it better than anyone else is doing it? The first time that this happened was when we started building a more general AI detection model. So actually our very first model was only trained on college admissions essays that we had scraped from the internet. And then my friend at Yelp was like, hey.
+
+I'm seeing a lot of I generate reviews on Yelp. So then we took this model. We added reviews to our training set, and then we're like, okay. It's actually doing better on Yeah. Both essays and reviews.
+
+So I think that was our first indication that this is a problem space where generalization helps. So understanding the... Better understanding of the broad distribution of how AI generates content helps every single use case. And so from there, that was the breakthrough where we're like, okay, we need to go train on every single type of text that there is on the internet, essentially. And I think that was really what got us to having a really good model.
+
+Yeah. I feel like this is a little bit of a recent shift, but it's probably been the case for at least the last year or two now where AI generated content is now outpacing human generated content on When the you are training the models and even now, probably especially now when you're updating the models, like, do you run Pangram on the content or the writing first to make sure it's not AI before you put it in the training set? Or how do you think about getting a good training set? Today, we're very careful about making sure our labels are really good in our training set. And so the best way to do this is a temporal split.
+
+So we say anything after the release of ChatGPT is a no go. And so we found even late twenty twenty two data sets, they're already contaminated with a little bit of early ChatGPT. So we really have to be pretty strict about this. But at the same time, I think this creates a problem longer term if say five years from now, panic's still only training on pre 2022 data, then obviously language has shifted since then. And so this is an active area of research for us is how do we have really good labels on human content in 2026 where so much of the Internet's AI generated?
+
+Yes. Maybe let's start with that first model. And you mentioned you started seeing hints of contamination of ChadGPT. I feel like we all have a reasonably good sense of if something is completely clot slop. We can probably eyeball it in some cases, but not always.
+
+What... Maybe curious, what were the first few indicators that you really indexed off of to say AI, not AI? And then how has that kind of changed over time? Oh, man. When we first were building our initial models, we were so naive.
+
+We just assumed everything we grab on the Internet is going to be Yeah. Human. And so we created this initial 2,000 example VIP set. So so this is to kind of... Common in machine learning is hand curate, like, really strong dataset.
+
+And then we run evals, we're like, no matter how much we improve the model, there's these five or six examples that it always says is AI. And then I found the original review, and then I go to the reviewer's profile, and I go, okay. Actually, everything's AI here. Yeah. It's not a false positive.
+
+It was actually an error in our dataset. Yeah. And then I think we realized we had to be really careful with Yeah. With our curation from there. I was like a big Emdash user pre AI, and so I have been a victim of that.
+
+Now being a homeowner I know. Know. I have to actually learn how to use commas now. But were there other phrases? What were the most interesting early indicators that you guys stumbled upon?
+
+So I think the early AI models, they really had overreliance on a few, like, phrases or words Yeah. At the word level. So it would overuse delve Delve. Intricate, tapestry, landscape, like these kinds of words where there were words that are used at a thousand times the prevalence of human text in AI text, like Delve and landscape. But what we saw over time is these features have gotten, It kind of gets stamped out and smoothed out.
+
+The researchers realize, hey, people find it really annoying that ChatGee always says, let's delve into this. And so they work on training sets to reduce this back down to normal frequency. But then what we started seeing is instead this phrase level patterns. So like, it's not just X, it's Y. I was gonna say that one.
+
+Yep. Exactly. Or like, there is no like X or Y that is overly used, but it's like this broader pattern. Yes. And I think as well, ChatGeepty really liked these short staccato sentences when it's writing fiction.
+
+Then Claude kind of just writes in these rambling long paragraphs. So I felt like over time, the features have gotten kind of longer. The scale is larger. So I think today it's really hard to say there's any individual smoking gun for AI techs. And maybe we'll find one because yeah, the the other, like, recent ones from Claude were, like, honestly, load bearing.
+
+I think Load bearing. Yeah. I actually heard someone say that in a meeting for the first time, like, two weeks ago, and I was like, woah. Woah. This is either, like, a really advanced human or I'm actually talking to an astronaut.
+
+A little whispering ear and telling them what she's saying. Cloud is now influencing us, training on us. But but, yeah, I think what Pangram tends to look at now is, like, these really low level signals that on an individual basis, it's not a smoking gun. Yeah. But if you aggregate these weak signals across an entire text, you could actually have a pretty strong prediction.
+
+Interesting. We'll get to the image and video stuff later. But I do still feel like with a lot of visual stuff, especially I'm thinking of, like, slide decks or websites, we are still in that early word era where it's pretty easy to eyeball. Like, I'm thinking about, like, headline, subhead that's weirdly above it in all caps, and then, like, three boxes. Yeah.
+
+And then, like, the the slide numbering. Yeah. Exactly. O two out of o eight. Yeah.
+
+And I'm sure that'll evolve over time as well. But it's it's also fascinating, like, how many people are still willing to produce and publish this content that, like, has all of the hallmarks of something that's nearly a 100% AI. Well, it's it's really interesting because when this is an unreleased model, like, Anthropic is working on it, like, it feels really amazing. Like, oh, this can create a beautiful slide deck. Yes.
+
+Unlike kind of anything you see normally. And then because these models, there's, first of all, so few of them that are great. And then also they're just so widely used that we very quickly adapt and then start noticing like this just looks like a Claude slide deck or this looks like a ChatGePete website, which like, I think... Like, I can look at two websites and tell you which one ChatGePete made and which one Claude made. Yeah.
+
+Because they're they're very distinctive and they're trained in a way that it is supposed to look beautiful, but I think has a lot of hallmarks. Yeah. It reminds me of the, like, proliferation of nano banana or GBT images, posters, you know, marketing assets. And I'm torn sometimes on those. I saw like a TikTok recently of a parent that was like wanting to protest their child's elementary school because the teacher was using AI for the like calendar of the year or something.
+
+And part of me is like, okay. Like, somewhat valid, but also, like, teachers have no time. And same with, like, small business owners. It's like in some cases, using AI a 100% is like a very, very good option. Well, yeah.
+
+I mean, think part of it is like the degree of input that you put into the AI model can... Is going to change how varied the output can be. So if I say like, write me a sign for my burger restaurant and I give no other input, then it's going to be generic and it's going to look like slop. But if I take even just iPhone pictures of all of my menu items and then feed that in as well, then I might get something that's a lot better because it's personalized to my restaurant and and has something Yes. A little bit more special.
+
+Yes. We'll talk more about restaurant photos and AI later because that has been a recent topic of hot debate. We've talked about this as we were kind of spending time together early in the company, but like there's one version of Pangram where as the models improve and we can talk about like what improve means. But let's say as labs train new models, it gets harder to detect what's AI writing or AI image or AI video versus not. Or maybe there's a version of this where the model's improving is not the same as the model's being less detectable.
+
+What have you guys seen there so far? How do you think about that? So I found definitely in text, the models are improving in capabilities, but not in a way that makes them less distinctive. They're getting more distinctive as RL and post training kind of shapes their preferences in a very distinctive way where they prefer correctness, but they also prefer their own aesthetic preference. Like for example, the slide decks and the websites where rather than build something generic, AI models, have a specific preference.
+
+And so I think similar in writing where even though they're very, very smart and they can imitate style as well, they still have enough preferences that they're very detectable. Yeah. Yeah. It's interesting. I I feel like there's a lot of conversation right now about, you know, you don't need a frontier model necessarily for every task.
+
+It's like I could see the labs or some of the labs deciding that like, okay, this writing is good enough in terms of humanness and then, you know, focusing on other ways to improve the models that that don't necessarily make it less detectable. Exactly. Yeah. Yeah. And I mean, I could see a world where we have like a variety of LoRa models that have different design aesthetics and writing aesthetics in a way that hopefully we're going to get more diverse AI outputs.
+
+Yeah. That would be awesome. You had shared a post about founders using AI on YC applications Mhmm. Which you didn't write, but someone else had kinda called it out. Mhmm.
+
+And I think the concern was that their own voice would get lost. And and maybe that's to call back to, you know, college admissions essays. I've seen a lot of, you know, fear or worry about students outsourcing their thinking or their work on something like that to AI. How do you think about, like, where it's most necessary to detect AI? What gets lost in things like a YC application if you're using AI to write it?
+
+Well, especially in something like a YC application, like founders need to be an outlier in one way or another. Yeah. And whenever you use AI, you're just not going to produce outliers, especially for writing or describing your own thinking. You're just going to produce something that's somewhat media and that sounds like the other applications. Even if it is good by some pre AI quality standards, it doesn't stand out in the same way.
+
+And so this post spent a long time on talking about this where it's really not so important to be perfectly polished, it's really more important to let your personality shine through. And so I think this is obviously incredibly important for applications. But also it's just important for personal communication and life in general. I write emails to friends and family and colleagues, and I never let AI write for me because I think it's just like a very personal thing. Yeah.
+
+And my personality shines through in how I write. Even if Claude could polish it and make it better by some like objective quality standard, that's not what I want. I want... My goal of communication is to connect with the other person. Yeah.
+
+That makes sense. It makes me think about like, you know, going back to when I was in elementary school and learning how to like read and write and everything. The process of physically writing does, I think, develop your thinking quite a bit and your style. Oh, absolutely. Yeah.
+
+And I think that's the other thing with this, the whole applications and writing, even writing design docs. The process of writing is the process of thinking. And the more you write, the more you refine and the more you think through it. And AI can save you a lot of time, but of course you're spending less time thinking about it if you're spending less time in general. So there's no real shortcut to thinking deeply about a problem.
+
+Yes. I have... I agree. I've always thought that kind of like very clear writing is often simple because it's usually downstream of very clear thinking. Mhmm.
+
+And I found often if I try to kind of one shot, you know, anything more complicated than a brief email with Chatuchi or Claude, there will be things in there that sound good or read fine on the first read. And then you kind of think about it and you might even ask the model, like, does this actually mean? And they'll be like, oh, yeah. Sorry. It doesn't really mean anything.
+
+Like, let's let's redo that. If you ever ask AI to write an essay in the style of Paul Graham Yeah. Who's famously a very clear and concise writer, the difference is so stark. Yeah. Where the AI output is still full of fluff.
+
+It still has things that clearly have not really been condensed down to this... The most concise version of of what it could say. Whereas Paul Graham, it's... You really can't condense his essays any more than they are. Totally.
+
+Okay. Maybe on the opposite end of the spectrum, I have to confess. I ran an experiment, you know, about this, where I made a completely AI sorority girl on TikTok. So, like, video generated, audio generated, doing dances. And people, you know, actually got really into it.
+
+I think part of it is because it was detectable and I played into the joke a little bit, but they were like there for the story, not necessarily for the fact that they thought this girl was a human. Mhmm. Do you see cases where people are like happier consuming AI generated content? Or where do you think like the line is in terms of disclosure? I mean, it's very clear that there is a subset of the population that either doesn't care, they eat it up.
+
+There's Fruit Love Island. Fruit Love Island. There's these AI micro drama, apps that are making billions of dollars. Blowing up. Blowing up.
+
+Huge market. Insane. Yes. And so clearly, there's a ton of demand for this. And something that AI video enables is just you can throw a bunch of shit at the wall.
+
+Yes. And you you don't need to be too tied to, like, you know, producing a great script or or production because, you know, whatever blows up, blows up. So you let the algorithm kind of take over. And so I think this... I understand why it works from an algorithmic perspective.
+
+Yeah. I personally like there's something that doesn't appeal to me about it because I feel like there's so much great media in the world that I already don't have time to watch award winning shows and movies. So I'm not sure why I would spend my time watching something that is kind of didn't have much care put into it. But I mean, something interesting about your influencer experiment was that you did put a lot of care into it. You spent a lot of time on this.
+
+This wasn't just like slop factor. Too much time, many might say. Yeah. So, like, how were you producing the script? Like, you were consuming a lot of content.
+
+Right? Some of my learning was... It it was about Alabama Sorority Rush, which I won't rehash at length for for the full audience. But I had been watching that real content for like five years for again too many hours in every beginning of August. And so I had like...
+
+I went in with a sense of like, this is the kind of narrative I wanna shape. This is how I want my character to look. This is how she's different from the other girls, similar from the other girls. These are like the in jokes of Alabama Rush that I'm gonna include in my scripts. This is like the thing that the story is gonna lead up to this final kind of like cinematic reveal.
+
+It made me... It didn't make me think that I... That like AI content that is created with real care and thought and effort where the viewer is watching it like for the entertainment or for the event, I think is very different than, like, content that people are watching feeling like they're connecting to another real human. Yeah. And that was a side of it that, like, I would sometimes have, you know, older women who weren't as good as at immediately detecting message me and be like, don't give up, sweetie.
+
+Like, you're you're doing so great. And I would, like... Had, like, pangs every time. I was feeling so guilty, but I would feel great when, like, I was kind of nodding to the fact that she was AI and people were enjoying it. Kinda like an in joke.
+
+Yeah. And so I think there is a real line of, like, just no one likes to be tricked, and no one likes to feel like they're connecting with a human and then learn that they aren't. And so I think that's kind of a... I don't know. For me, that's an interesting boundary that I think about when I'm making AI content.
+
+Yeah. I I do think kinda regardless of the value you place on AI content, there's also a lot of value in knowing what's AI generated and what's not. Yes. And, and like, I, I think there's also, this also just speaks to the power of like a narrative and like craft kind of in any media, regardless of the medium itself. Yes, totally.
+
+It makes me think too about like, you know, live shopping is another consumer trend that's blown up a ton. Oh, yeah. Like, if you go to... Well, Whatnot obviously was a really kind of early leader here in The US. But if you go to eBay's homepage now, which I did recently, it is not static images anymore.
+
+It's like six live shows. Like, at the very top of eBay. EBay in a long time, I guess. Yeah. No.
+
+I hadn't either. And I think that the learning there is, like, people like to consume things from other people where they're experiencing them, like, talking about what they like or don't like about the product and, like, selling such a connection. There's, a human connection element to almost everything in, entertainment and commerce that I think people are leaning into even more in a world that has more generative content. So Well, how long until somebody makes, like, AI generated live shopping? I heard a pitch about that.
+
+There... It's it's coming. It's coming. And I will watch those too. They'll be entertaining in their own way.
+
+Okay. So you have called yourself the Internet Slop Janitor, which is an amazing title and distinction to hold. What counts as slop to you? And why do you think that the word slop has become so kind of culturally charged? Yeah.
+
+So, I mean, to me, slop is not one to one with AI generated content. There's so much AI content that has value in different But part of the problem with AI is because it's such a powerful tool, it enables people to kind of externalize their costs onto others. Yes. It can... I can just create a 15 page design doc and then send it to my colleagues and be like, hey, can you please review this?
+
+And if I didn't put a ton of care into it, then I'm externalizing my costs onto my colleagues. And so I think this is where the term slop and kind of the ire comes from is when people are kind of just polluting the commons with something AI generated because it's so easy to produce. And so it's... I think it's this ease combined with the low effort aspect of it that makes it slop. Yeah.
+
+The externalizing is a really good way to put it. Think I was telling you about... There was a founder I work with who had kinda like somehow rebuilt Slack, but it would try to detect AI and then like summarize it for him instead. Oh, cool. Because he was busy and he was like, everyone is just like, you know, posting slop or having Claude write, you know, their updates.
+
+And it really is like you're putting more effort on someone else to decode and understand something that you make with AI if you make it in a way where there's no clarity of thought. Yeah. Yeah. One of my pet peeves is when people use AI to expand their thoughts. So if I'm producing like five bullet points that I put into Claude and say, write me an essay about this, then that's like an expansive prompt where it's honestly just gonna be a lot of filler.
+
+Like nobody really cares what Claude thinks about your five bullet points. People wanna know what you think that's why they're reading you. Whereas if I was doing this differently where I... Maybe I wrote 15 pages and I'm like, I really need to get this into a one pager. I think AI is actually very good at doing these summarization tasks and doing it in a way where the output doesn't feel like slop.
+
+Yeah. That's interesting. It's like long form to short form versus short form to long form. I think there's a big difference. Mhmm.
+
+I've had the same where I've tried to... If I want to write anything longer than a page or so with AI, I have to be extremely detailed and prescriptive in the prompt. And honestly, lot of the time I still find myself, if it's something important, going back and rewriting a lot of it because it can't follow, like, every hop I was gonna take in my thinking or every example that was somewhere in the back of my brain that I wanted to put in. Yeah. And I still do sometimes see value here where like, oh, AI will make an assumption, and then you can see that and be like, oh, that's not the assumption I would've made.
+
+And then you can go and correct that. But, yeah, I think the issue is, like, with these, like, expansive prompts where, you know, the person doesn't even read it, and then they're just sending it out. Totally. Okay. On...
+
+I wanna talk about Substack. So... Because you guys have a partnership with Substack, which is very cool, which kind of natively labels content. Yeah. If I'm paying for someone's Substack, I probably want that person's point of view.
+
+Mhmm. Which you could have differing beliefs of like, is that just their original idea? Is that them executing all the way from zero to one, the full piece. What are you learning through the work with Substack on how writers are using AI, what readers care about when it comes to authorship? So, I mean, I think Chris Best had a really good post about it.
+
+It was against clod fishing where basically... Like, there's certainly AI or sub stack columns that are assisted or generated by AI that provide value to people. But the thing that he found really frustrating was when somebody was pretending that these words were their own and these experiences were their own when it was really just something AI generated. And so I think this is really where the value of Pangram comes in, is by helping people understand and make their own value judgments without getting tricked. Because AI is constantly changing and getting better.
+
+A lot of us don't have a great internal detector for what is AI generated. Maybe you and I do because we work so much with the LLMs. But like your average, like my mom, like she has no idea if what she's reading is in the gender or and so I think it's just really valuable to like, yeah. Help, help people understand where the content they're reading comes from. Yeah.
+
+And then direct their dollars and their attention appropriately. Yeah. This gets back to the externalities, but like one way of thinking about it is understanding how much of the content is AI can, in many cases, not all cases, help you as the consumer of the content decide how much time you wanna spend on it. Like the same thing, like, I want to wade through this? Does this represent like this person's actual thought and work and I need to understand?
+
+Or was it kind of one shotted? Yeah. Yeah. And sometimes when I'm reading AI content, which I do, I don't just skip all AI content. Yeah.
+
+But if I know that it's AI generated, I'm gonna read it with a different perspective. I'm going to be making sure that, like, I'm double checking things and trying to understand, like, which perspectives are from the original person who created this and not the AI model. Yeah. Totally. This is a little bit of maybe an extreme view, but we'll talk about the the MCP as our team has been thinking about kind of using Pangram even more in our day to day work.
+
+There are cases where maybe no AI usage is bad because there are some, you know, sets of tasks that maybe eventually it makes sense to not have humans fully do. And so I think it's interesting that... Or it will be an interesting kind of balance to continue when you think about Pangram, I don't think is saying that a 100% AI is bad and a 100% human is good, but it's kind of like a spectrum. Yeah. And it ends really...
+
+And there's always value in knowing. Yes. I'm kind of expecting to see this sort of like shift, especially in like in the world, in the general job markets where more white collar work gets automated and maybe service work becomes a bigger part of our economy, at least the part that humans are operating within. But I think similarly, there's a lot of times where people are paying for something because they're paying for the human, not the actual output. So sometimes we see this with art commissions.
+
+Like you can have AI generate a great commission for pennies, but people still commission artists because they find value in supporting the arts and supporting their friends. Yes. And I think same thing maybe knowledge work. If I'm working with maybe a consultant and they're gonna produce a report for me, I probably want to know, is this just like one shotted? Or or like...
+
+Or did you actually put a lot of time into it? Like like, how much how much did we actually get from from these consultants? Yeah. Totally. It makes me think about how, at least in my experience, like if I buy something at, like, a farmer's market or craft fair and I like meet the person who made it and like they tell me about the process, I just attach value differently maybe to that.
+
+I talked about this in the blog post about my AI influencer, but it's like, I would be super happy to buy, like, a Picasso reprint or something knowing that it was a reprint. I would be super mad to get a Picasso reprint if I thought I was buying the original. And so I think it's to your point of, like, just knowing Both things can be valuable and valuable in different ways. But, like, knowing Knowing and, like, the story and the narrative behind it is as important as the final output. Yeah.
+
+Definitely. Okay. So recently, you guys put out a call for researchers to test panogram on newer models in writing that might mix human and AI work. Mhmm. What are you most interested in kind of learning that you don't know yet or that the existing benchmarks don't tell you?
+
+So we've always been really transparent in our research. We we publish a ton of benchmarks by ourselves, and we have benchmarks both on mixed text, the binary problem, and also just false positive rates on scales of millions of documents. But what we don't have is really great third party benchmarks that are recent. Problem is things are always changing. So our last one was a year ago.
+
+And back then, we were on Pangram three. And the latest models were GPT, like 4.0, 4.1. Like like, we we were not... Like like, the world has changed a lot in twelve months. Certainly since 4.0.
+
+Yeah. Yeah. So so obviously you look at these third party benchmarks and they're not representative of the way people use AI today. And so what I really want to see is more difficult benchmarks that can help differentiate between PanGram. And there's other AI detectors out there with varying degrees of accuracy.
+
+But also, think it's valuable to enable researchers to help uncover flaws and blind spots that we might have missed. And so we have this research collaboration program where any academic researcher can come in and request up to $5,000 of API credits. And basically, no questions asked. As long as they plan to publish, we grant it, which I think is pretty cool. Yes.
+
+And this is part of our, like, push for transparency as well. Yeah. No. Think it's it's very smart. I think the way that you've leaned into transparency and into the academic community and the research community, I think both means your models get tested much more rigorously and they gain a lot of credibility when they're, you know, mentioned in papers and kind of tested in that way, especially with educational institutions, I'm sure.
+
+Yeah. Maybe we can talk a little bit more about kind of usage and outcomes. And on a topic related to schools, I'm sure you think a lot about false positives and we've all seen cases where I think sometimes it's still unclear if it's a false positive or not, or maybe someone gets a trouble... In trouble at school for an essay that is labeled AI or there's been a few cases of authors having book contracts pulled. How do you think about, like, educating users on where Pangram can get it wrong?
+
+And how do you deal with cases where the writer or the creator claims that Pangram is off? Kind of like a couple things to unpack here. Because first off, PanGram does have false positives. Our one in ten thousand false positive rate, it's very well studied. This holds across millions of documents.
+
+And I think having this number at hand is helpful to contextualize for people when hundreds of thousands of student essays are scanned. Pangram shouldn't be the final decision maker. And so really what ends up happening is in these educational contexts, Pangram is typically like a first step for investigating where then it leads into a conversation around, okay, well, what was your AI process? Or what was your writing process? What tools were you using?
+
+And then how can we help diagnose this? And sometimes somebody doubles down. And I think this is the really interesting thing we see in publishing is that there are careers at stake. Are million dollar book deals at stake. And we've seen people lose book deals over not just Pangram, but over undisclosed AI use, which is part of the problem.
+
+So something we do to educate users is we really try to press like, oh, Param is much more accurate on longer documents. By the time we're looking at books or manuscripts, what a false positive would look like is, For example, we had this in A Tale of Two Cities where one paragraph in the entire book Param said was AI generated. Obviously that's a false positive. The Tale of Two Cities is way older than AI. Could be time travel.
+
+Never know. You never know. I mean, it was one paragraph. So it was like still like 99.8% human written. Whereas there's some books that are coming out today that are like 70% or 90% AI generated according to Pangram.
+
+This is not what a false positive looks like. These are largely AI generated books. And I think it's really important to press that distinction where if we're looking at 50 or 200 words, there could be a false positive. By the time we're looking at 20,000 or 50,000, it's no longer the case that this is just a false positive. Totally.
+
+Yeah. I think too then kind of just awareness for the consumer is important. I think about, for example, like, I believe the best selling book category for ebooks at least is like romance novels. And those are authors that might produce like two, three, four, five books a year. And people are reading it more for like the story or the entertainment than they are for like the creative authorship.
+
+And so in that case, like, maybe it's fine if it's AI versus romance. Yeah. It's it's a huge category for AI books. Yes. And, you know, maybe Yes.
+
+One hand, maybe you don't care. Yeah. On the other hand, this does take away from real writers. Yep. That's There's a limited market here.
+
+Yes. And then real writers are struggling to compete with AI generated workflows, which can produce a higher volume of books faster. Yeah. And they can kind of like the short form video where they can just throw a lot more at the wall and see what sticks and see what goes viral. Yeah.
+
+So much to say on that topic. But I do think it's interesting that right now a lot of AI content is... Like, I haven't seen many platforms that are solely AI content. Like, there's no Instagram for AI or TikTok for AI. And so right now I've seen a number of startups.
+
+I'm sure you've seen a bunch Not of at scale. Right? Yeah. And so I think right now, a lot of it no one succeeded yet. Exactly.
+
+I think a lot of AI content, when I think about Fruit Love Island as a good example, Fruit Love Island to get popular or the Italian Brain Rock characters, and you you can say that's good or bad for the world, but it had to compete against a bunch of human content. But if now everyone is making AI content and it just kind of floods floods these channels, then it might get a little bit trickier. Yeah. I mean, why do you think Sora failed? Yeah.
+
+We have so many theories and reasons for that one, but I think honestly, what a lot of people... And and we've we've seen other efforts in this and things like Can of Soup, which was a fantastic app that was like early AI photos of yourself. Oh, cool. As as a feed. And it was so fun to use to make content of yourself.
+
+And I think the learning was it's not as entertaining to watch content of real people that you know is not actually them. Yeah. Like, just a feed of, like, full AI where you know that the real human is not behind it is like the value prop is not there. The emotional value prop is not there in the same way. Yeah.
+
+When I was trying Sora, I found it really engaging and fun to make videos of myself and my friends. And yeah, I didn't find it at all fun to scroll at the feed. So clearly there's some mismatch here. I think we see the same thing with AI content production in general. It's really fun to, I can produce my manifesto with AI and it's going to be really fun to work with Claude and get something cool.
+
+But people don't really want to read it if- Totally. Fully yes. Like- Even like a... I worked... Even if I worked with AI to produce the manifesto, people are less inclined to read it.
+
+That's interesting. I do think a lot of the AI produced content as it stands now is, like, most entertaining to small audiences. Like, I think about Suno, which is a fantastic, really big, fast growing company. And a lot of the songs that people are creating on Suno are, like, deeply personal to, like, their family or their friend group or someone's birthday or something like that. And so a feed of that is not necessarily entertaining even if, like, the individual song or photo or video is, like, super entertaining to a smaller group.
+
+Absolutely. Yeah. And that's one of the promises of AI, I guess, is you have this personalization. Yeah. This does make me think I would love to find like the Pangram final boss, like the guy out there whose natural style of writing sounds closest to AI, who's using the word Dell before all of the rest of us.
+
+I bet you'll have interesting data over time on on who gets closest to that line. Oh, really interesting. Yeah. I mean, I don't know. It would be really funny if there was some person who was just like Yeah.
+
+They they embodied the, like, AI voice. Or AI photography or video creation. Oh, yeah. It'd be fascinating. I've seen...
+
+Because I've seen some... There's... Yes. Did you see... There was a picture of, like, somebody had noodles that they put into their bowl Yes.
+
+That looked exactly like an AI photo, but it wasn't. This was... Yes. Like, I see sometimes people kind of blow up on TikTok that are real humans. But if they kind of rise to fame really quickly, a lot of people will be looking at their content, really inspecting it, and making the claims that this is AI.
+
+Well, I think people's trust have been broken with, like, Jean Phil and the, like, field AI influencers. Like like, you can't really trust somebody who just blows up. Totally. Yeah. And it used to be industry plan.
+
+Used to be the term that people would throw, and now it's AI. It's fascinating. Okay. What is your maybe broader use user base look like now? Like you have this self serve product and then you sell to enterprise, you sell to schools, you have an API.
+
+Like, curious where you're seeing the most demand and what are the most interesting things people are doing? So I think one of the biggest and fastest growing use cases is people who are using Pangram to help them navigate this Internet full of AI. So we have this Chrome extension, which will scan everything on Twitter, LinkedIn, Reddit, Substack Yeah. And tell you what is AI generated. Yeah.
+
+And recently, we also added the ability to turn on automatic scans for images as well. So we'll now tell you that this image is real. This image is real. And if you're on Pinterest, like, this image is AI generated. Yes.
+
+And so I think people find it very helpful just just to understand and then let that influence how they interact with things. Totally. There was a period of time where our family group chat was basically just my parents sending us photos and videos that they'd seen on, like, Twitter or Facebook and being like, is this AI or not? Yeah. And, like, my twin sister, Justine, who also works here, and I, like, our job was to be Pangram for them.
+
+And now that they can just... I sent them this morning the Chrome extension. They can install and figure it out for themselves. Oh, amazing. So that's big news for me.
+
+Oh, that's great. Maybe that relates to how you think about platforms using Pangram via API. Mhmm. Like, I had a case recently where I ran Pangram. This was before, you know, the Chrome extension had images, but I ran it against the homepage of Etsy where a bunch of goods were labeled as handmade, and it was, like, eight out of 10 were AI photos.
+
+Or another example would be the Just Eat scandal recently where they had AI generate the food pictures. And for, like, jacket potato, it was like a puffer jacket with, like, potatoes printed on it. I think that one was malicious compliance. Yeah. There's some engineer that was really upset.
+
+That's an AI engine. Get them a lot of press. Yeah. It was successful. Yeah.
+
+What... Like, are... Do you have things that you're especially excited to explore in terms of existing platforms integrating Pangram? I think every platform should integrate Pangram. And not just because we would make money, but also, like, when I go on Reddit, I just see Yes.
+
+Like, engagement based engagement posts that are AI generated. Then the comments that also seem like, you know, it's some like comment farm that's AI generated. And it's it's getting increasingly difficult to navigate, at least for me, because, Reddit profiles for new accounts are by default private. Yeah. Or if somebody is a bad actor, then they're definitely gonna make their history private.
+
+And then you can't really tell how is this person actually legit or not? It's really difficult. And so I think we're just gonna see this, like, increasingly big epidemic on, like, the bots. And Yeah. It's it's really difficult to rely on the platforms to properly detect the bots.
+
+Absolutely. I agree. I'm even thinking about TikTok, for example. From what I know, their algorithm prioritizes new accounts and the first video to get them to like stay on the platform and make more. So a lot of times actually when I meet founders who are using TikTok for consumer acquisition, they just hire a bunch of creators who make like a fresh account for every video basically Gotcha.
+
+With the hope that it'll go viral. And that was my experience, I think, when I ran my AI influencer was I made, I don't know, 28 videos and there was, like, low single digit number of videos that the platform detected as AI, which is kind of crazy because ByteDance makes what what are arguably the best video models Mhmm. On earth right now with, like, Cdance. And so, like, hypothetically, they should be able to detect and label that pretty well. But But but your video models was not Cdance.
+
+I used a mix of things. Like, if I use only Cdance, it was better at detecting it. Yeah. But you would think that, like, less sophisticated models, if they really wanted to, they'd possibly be able to detect and label. And maybe it's coming, but also in some cases, it's in their interest to have more content and regardless of how it's made.
+
+And so maybe that's the version where, like, the consumer is using Panagram. Yeah. I mean, I think that's part of the problem is the incentives are not fully aligned. The platform's incentivized to not necessarily solve the problem to the strongest degree, but mostly just get people off their backs. Be like, we're dealing with it.
+
+Stop annoying us. But I see this even on Amazon reviews. Amazon obviously has had the biggest fake review problem of all time because there's so much financial incentive. So even though they put a lot of resources towards it, they also have issues where the AI generated reviews get bubbled up to the front because they look descriptive and detailed. Yes.
+
+It looks legit, and people engage with it positively compared to like a... Like, oh, I hated the product sucked or whatever. Yes. Yes. Yeah.
+
+I think the product... AI product photo to what you actually get in real life Yeah. Is a really tricky problem. Well, Pangram can help with that. Exactly.
+
+Yes. A a related problem is I've heard from a lot of people in kind of like aesthetic services like hair or nails or things like even dress design. Like, consumers are coming to them with like an inspo pick, and it's just impossible to actually physically make because it is AI. And so I think a lot of people might be somewhat relieved when there's a way to kinda filter those things better. I think culturally, we'll have like a little bit...
+
+We'll build up some more immunity over time. Yeah. People realize like, oh, just because AI could make it doesn't The mean it's one thing that kind of freaks me out online, see people who ask AI, If I got plastic surgery, could I look more beautiful or handsome? That freaks me out because this is just like, we're building the face dysmorphia, body dysmorphia machine. Yeah.
+
+It's face app on steroids. Yeah. And it's it's kind of like not... It's just not realistic. Not...
+
+Yeah. Yeah. You yourself are very active online. Mhmm. And also Pangram, the bot gets a lot of kind of engagement and usage on X.
+
+Mhmm. How, like, how do you think about what you want Pangram to represent in the cultural discourse? And it's interesting too because once you release something like that, anyone can use it for anything and then post the results. Like, how do you kind of think about what that's looked like and and what you'd like to see? Well, I love Twitter.
+
+It's my... Or x. Same. It's my my favorite website. Same.
+
+But I I mean, think what I love about it is that it's so authentic and you get a lot of people who are sharing their their real experiences on it. And then I think the the Pangram bot on Twitter has also just been really great for us because people... It's a way for people to get access to Pangram and kind of like dip their toes in before they decide, actually, I just want this everywhere. Yeah. And it's naturally shared.
+
+Like, people... You you can discover Pangram through someone else tagging Pangram in one of your posts or tagging in another post or reading. Yeah. Then other people see it and they're like, oh, hey, this is cool. It would have been nice to see this before I Totally.
+
+Read through this whole, like, AI Slotbox article. Yeah. It's been a huge year for Pangram in a lot of ways. You announced a seed round, announced a series a round, have grown a lot. But I know it's just the beginning.
+
+What is next for the company? Yeah. So we recently announced our, like, image and video detections. And so image detection is proactive in the Chrome extension, but I really want video as well. We just need to...
+
+Like every video that you see needs to be identified as AI generating or not. I think beyond this, we're thinking about just improving our existing models. I know there's a few more modalities out there. There's speech, there's music. But really what I'm thinking about is getting this image and video to the same degrees of accuracy as text.
+
+And then also with text, really want to continue to improve our performance on mixed text and really truly understand the degree of AI assistance because I think that's gonna be increasingly important as in the future, more and more text is mixed. But I still want to know how much input did this individual put into, this final output that may have been AI assisted. Yeah. Amazing. I'm excited to keep using all of the current models and everything to come too.
+
+Yeah. I mean, it... Yeah. It's it's been really fun. And, you know, we've...
+
+Going from Pingram three at the start of the year to Pingram four in July, I think, was a huge step change. Yes. And I think we have some really interesting big step changes coming up as well. Awesome. Can't wait for it, and thanks again for coming on the podcast.
+
+Yeah. Thanks so much, Olivia. Thanks for listening to this episode of the a 16 z podcast. If you like this episode, be sure to like, comment, subscribe, leave us a rating or a review, and share it with your friends and family. For more episodes, go to YouTube, Apple Podcasts, and Spotify.
+
+Follow us on x at a sixteen z, and subscribe to our Substack at a16z.substack.com. Thanks again for listening, and I'll see you in the next episode. As a reminder, the content here is for informational purposes only, should not be taken as legal business, tax, or investment advice, or be used to evaluate any investment or security and is not directed at any investors or potential investors in any a sixteen z fund. Please note that a sixteen z and its affiliates may also maintain investments in the companies discussed in this podcast. For more details, including a link to our investments, please see a16z.com/disclosures.

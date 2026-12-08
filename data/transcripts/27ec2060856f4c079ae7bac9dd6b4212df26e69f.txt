@@ -1,0 +1,275 @@
+Is GTA six the last great handcrafted game? Handcrafted video games are the future much more than maybe the past. Our entire product is set up to let people handcraft video games. Spawn's a place where you can make games with your friends. The way you do it is you're all in the world like we are now.
+
+Instead of, like, going to Cloud Code and typing something and then going off and working, when we ask Savi to change things, she's gonna change the whole world. How does that then fit in with the models? The models that build the company and Savi and the product, they're all really one organism that's evolving on its own, and then, you know, we're gardening it and steering it. We're giving all of these creators access to these incredible Frontier tokens that would otherwise be very expensive. Yeah.
+
+You know, do you imagine a world where they pay to build, people pay to play? Is there a reason that payment might not be necessary? How do you think about that? What if making a game became part of playing it? In this episode, a 16 z's Onisha Charia and Josh Ellman sit down with spawn founder Jacob Sandsberry and build a multiplayer game live, adding new mechanics, environments, and mini games simply by talking to an AI agent.
+
+Jacob explains how spawn collapses the gap between building and playing, letting communities change worlds while they're already inside them. They also go inside Spawn itself, where agents work across engineering, operations, and support, and discuss what humans still do better, where agents get stuck, and why Jacob thinks superhuman games may be coming next. So, Jacob, maybe, like, tee us up. Where are we right now? What are we about to do?
+
+And as a part of that, talk to us about Spawn, the platform. Yeah. Definitely. So we're gonna make a game while we try and have a conversation. Spawn's kinda known for sucking people in, so we'll see how well we do with that.
+
+But in general, Spawn's a place where you can make games with your friends. And the way you do it is you're all in the world like we are now. I can see everyone here. And instead of going to Cloud Code and typing something and then going off and working, you can do something else for a few minutes and coming back. When we ask Savi to change things, she's gonna change the whole world.
+
+So we can actually just go ahead and get started with that. Can we meet her? Savi? Yeah. Let's go meet her.
+
+Yeah. She's over here in the trees. So we have only your Savi here? I think so. Once you guys start sending messages to Savi and actually we'll need to make you guys builders, then your Savi's will join as well.
+
+I have a Savi. I just invited both of you guys to build. So once you accept, your Savi's will join. So tell us about Savi. What can you ask her to change?
+
+What are the kind of design ideas behind her? So she's able to basically do anything with a computer. So she's a general purpose agent, and she's deeply integrated and developed with the Spawn engine that we've created. So she's able to interact with the world and to see where you are. When you ask her for things, she'll put out big boxes and kind of sketch the world out and then fill it out.
+
+And then she has these really cute sub agents called wisps. And so when she creates a sub agent, she sets down this little fire sprite that runs off and does great work and sometimes causes chaos. Let's see. Okay. So what are you asking her to do?
+
+So I'm gonna ask her to build the first part of this game. I was thinking about games that would fit well. I'd actually asked the agents that run spawn with us to go back through a bunch of recent spawn history and come up with a cool idea. And they suggested Mario Party style mini game where you disassemble Mercury. Like, try and make a Dyson Swarm from it, which I thought was a great idea.
+
+Oh, that sounds great. Badass. And so as you're typing to Savi, can you also tell us a little bit about why Savi? Why this idea of a personalized agent as part of the game building process? Sure.
+
+So I think when you're building a game, one of the most important things is to be able to try the game quickly, and the reason is that it's still very, very hard for agents, and maybe they will never actually be able to one shot a fun game because fun is a property that comes from you trying it and then enjoying it and tweaking it. So having her in the world with you as you're playing the game and being able to experience what she's creating gives you this feedback loop that is basically frictionless. As you can see, it's also already multiplayer. So it's multiplayer from the first minute. You and all your friends can jump in, and you're all building a game in this world.
+
+And so the feedback loop goes from multiple days of working in... With Cloud Code in Unreal Engine or something like that, building it Yeah. Publishing it, then finally getting to try it with your friends. That whole feedback loop has collapsed in five or ten minutes. And then early on, we saw so many creators spend all this time building with Savi.
+
+Mean, they all had very different ways that they wanted to work. And so having her learn and adapt to what you like as you are working with her for hours and hours Yep. Just made the experience much better. Could you accept my request to build? Yep.
+
+How do I give this cat a little whack? Their weapons yet? I need to ask Avi to make them. It says that I invited you to build. It's supposed to be a collaborative game.
+
+We're doing a party game. Not a whacking game. But I think it's amazing that you could just do any of these things right here in this platform. It's like you're kinda already running around in the world. Yeah.
+
+And I think that really makes a difference. So how do you think about even, like, the base world? Where do we start, and how do we build from there? Yeah. So the first world that you spawn in and...
+
+Like, when you make a new game, it's a big flat open world. Savi also has a handful of different ones that she can quickly change to, so we have a little two d one as well. And then the goal is that you and all your friends can jump into this flat world, and you can either go directly into building a big game, or you can make small modifications and grow it up over time. The reason that we think that this is important is that allowing an entire group of friends to come in and just invent the rules together as you might have as a kid, it's a really fun way to play games that hasn't been possible in the past. Got it.
+
+Yeah. So I just had Savi lock in on building the first slice of this game, so she'll take a little bit longer to do it so that we can talk. And then she'll be building in front of us the whole time. And, yeah, the the lock in command is something that's, I think, pretty interesting and unique to Swan. Instead of, like, having different models that you pick between or different effort levels, we just have a couple of different modes, and one of them is, like, slash lock in, and she'll go a little harder.
+
+Got it. So you have her locking in on kind of the main game a little bit. Mhmm. But I think behind this is an engine and a company that you've been building. You talked about sort of the agent for the company.
+
+Mhmm. Like, how do you think about the agent for the company versus the agent that we're dealing with here in the game? And how do you think about sort of other agents that users interact with at the process? Yeah. Definitely.
+
+So to understand Spawn, like, deeply, both the way the company operates and the actual game all come from one view that I have about the world, which is that over the next few years and starting back in 2024, my view is that basically agents would go from doing almost nothing to almost everything. And when they do almost everything, the last thing that humans are gonna have a ton of time to do is create and play with each other. And so we've also been building the company from the very beginning to be AI native in this way. So for example, we've recorded every conversation that we've ever had as a team. It's in a markdown file in our code base.
+
+And this gives the agents all this rich context about what decisions we've made, what worked, what didn't. So while we're waiting for the real game, we're having too much fun with fly swatters and hooks. Hey. So I will tell you, every time I've ever had a group of people all in the same swan world making things, it's just Chaos. Run into chaos every time.
+
+Yes. But I know we're gonna try to make this this McCree game. But okay. So so this theory about agents and how you actually build the whole company agent first, how does that then fit in with the models? Because are these very tied to the models?
+
+Are they separate? How are you thinking about the code they write? Yeah. So the models that build the company and Savi and the product, they're all really one organism that's evolving on its own, and then we're gardening it and steering it. So when we're working with Savi here throughout the course of building this, on average, about every hour, she'll report a bug or some rough edge in the engine or a feature idea, and these all get given to the agents that run Spawn.
+
+And so they'll take these feature requests, these bug reports, and they will implement them. So some feature requests, they don't follow our product principles at all. Add a code editor would not follow that. So if they fit our product principles and what we want to make Spawn into, then they'll implement it and ship it within an hour. Same thing with bug fixes and similar things.
+
+Wow. That's really interesting. So... Okay. So you've got these always listening for feedback, agents writing code, but then you start talking about product principles.
+
+Now I actually wanna, like, drill in on that, because I think that's actually... If we live in this world of lots of agents, and they could do anything Mhmm. How do you actually guide them to do what you want, and how do you Are think about they rules? Are they a constitution? Are they flexible?
+
+Mhmm. So in general, we have a constitution that basically lists everything we want Spawn to be. And then these are much higher level goals. They're a lot about how we see the world evolving, a lot about how we want creators and players and what their relationship to spawn is. And then tactically, like, how do we make that happen?
+
+This is where all of these recorded decisions and their outcomes basically come into play. So the agents are looking at, here's all of the things that we want to bring into the world. And then as they're trying things and we're asking them to go and do things, we're trying different experiments, this context gets saved alongside the code. And so they basically have this huge repository of every product decision that we've made, every experiment we've run, what was the outcome, how did it make people feel, that it lift the metrics that we were were thinking about it might? And then all of this context together basically are the two halves of the, like, what do we build, how do we build it, and why.
+
+Incredible. How much do you think about needing a... Because I know that there's many different types of games across many genres on the platform. Mhmm. How much do you think that you need an opinionated rich game to sort of bring together all the creations that modify it Minecraft style versus something that is less opinionated on any individual game and is more of a sort world of games, perhaps a little more like Roblox?
+
+Thought is... So starting out with a world of games that are connected allows a world like Minecraft that then becomes very, very deep to exist. But if we start out with Minecraft, you don't get to go the other way. And so we've thought about it in terms of how do we create the right conditions for the next Minecraft, for the next very deep world to emerge versus how do we think about one universe that we think is the best. And so we actually get many shots on that goal versus trying to make the next Minecraft, which is really hard.
+
+It's very interesting because what you're sort of describing is that the next virtual world may be this emergent property of all these experiments Mhmm. Rather than something that was in anyone's head at any time. Yep. Agreed. I I think that's exactly right.
+
+And there's a lot of historical examples of this. Early on in YouTube, the best content, you couldn't sit there and design MrBeast, but you definitely, could create a community that was exploring lots of different kinds of content and seeing what the market liked and seeing what their viewers and their fans liked and then just iterating on that. And each generation of creators built on the last, so we expect to see something similar. And in fact, we we certainly have over the last year where the original creators, each new wave gets mentored by the previous one, each new breakout people learn from. This organism that's basically creating all of this content is learning and teaching each other and discovering new types of things that work.
+
+Do the games actually get better as the game engine gets better? If I built a game a year ago, as you were saying, like, is that game sort of static, or is it is it evolving with the platform? Yeah. So it definitely evolves with the platform. Lots of times, you'll make a game, there'll be some performance problem in it.
+
+If you come back the next day, be be much better, because we're tracking all of this stuff across all the games. So, basically, any game that has a bad user slash trainer or one of your players, hits a rough patch, by by the next day, typically, it'll be improved. So if you come back in a year, who knows? And is logged through feedback? Is that logged through metrics?
+
+Is that logged through humans? And I think what's interesting is is you keep talking about, like, hey, this stuff is just kind of automatically self improving and listening and learning. So it's almost exclusively through metrics. Certainly, people report performance problems, but most of the time players don't, it's creators that do. Got it.
+
+But we we look at all player sessions, all of the the frame rate that they they have, any performance issues they hit, we we fix them right away. No. That's that's really impressive. And so, you know, you think about this as actually not just being, you know, engineering, but really actually running the whole company. Like, what other parts of the org chart does this, like, handling and thinking about for you?
+
+Our agents do everything from from finance operations. They help with scheduling and things like that. Pretty much all of the different pieces are are AI native in some way. Customer support as well. You can jump on our Discord and report a problem even in passing, and we'll have one of our agents reach out and and fix it almost right away.
+
+Sorry to interrupt, guys, but I've gotta point out these mountains I just added. Mhmm. Mhmm. Make a look at the snow capped peaks. So it's so wild that we can not only generate the world, modify the gameplay, but also change the environment.
+
+Mhmm. And I can imagine, you know, there's going to be these emergent cultures where there are people who simply wanna make the games more visually compelling and interesting and the world's more rich and others that are spending all their time on the core gameplay loop. Agreed. I think that's exactly right. I'm excited to see what it ends up putting together for the disassembled Mercury game.
+
+Talk a bit about how your engineers work. I thought that was fascinating when you shared it with me. Yeah. So our engineers primarily spend time creating games in Spawn and then figuring out what the edges are. So they'll they'll find a game that's very close to the limit of what's possible or even far past it, and then figure out how to make that possible by building it and then working with our agents to extend the engine or or create new primitives and things that are needed.
+
+And that loop basically gives us the ability to see what the engine's capable of at any moment and then push it... Push all the frontiers forward. How do you manage the complexity, though? Because a game engine is probably order of magnitude as complex as an operating system. Mhmm.
+
+And when you've got, you know, hundreds of agents potentially modifying it and you have unintended consequences in other parts of the system, how do you manage the complexity, and and, you know, what do you even do for code review and pull requests and all of that? Those are great questions. And I'll actually say that the complexity is not just similar to an operating system, but the actual role that it's serving is. Right. Because all of our creators are just running untrusted code, like, in our players' browsers.
+
+Mhmm. And we wanna make sure that SPA never lags or has performance issues, which is, like, even a step further than an operating system might go. I think Windows still lags most times I use it. And so the actual problem space is very similar. And so the code base is very large.
+
+It's very complicated. And in general, code review code review is not something that we do as humans prefer. So as a team, we ship about a third of what Anthropic ships. We have 10 people. And so in general, all of our systems around, is this code good?
+
+Should we should we merge it? It's all completely automated, and the agents review each other's code. In general, we let reality review their code as well. So we have a system that we call Stymergy, which is essentially how ants, coordinate without communicating with each other. And this principle is that the ants are communicating by changing the world and then seeing the changes that all of their, the other ants in the colony are making to the world, and they're communicating through this shared medium, this shared substrate.
+
+We treat the code and the product as this world, and the agents are just changing things according to their goal. Not divided up into areas of ownership, so we don't have one performance agent and one rendering agent, because the agents are all hugely polymaths. So they can do everything from super complicated math to rendering to game design to some extent. And all of these put together allows them to each own a piece all the way through to the end. Mhmm.
+
+And so there's not really a code review that's necessary. But how do you prevent bad quality? Like, how do you actually make sure that there is neither bad judgment or something that went in that is... Starts to be a little bit rogue? Like like, if you're kind of in this constant loop Mhmm.
+
+Like, it's very easy for things to spiral out. So how do you keep those guardrails on the system? So this is part of the reason that we have named all of our agents, because the best way to fight this spiral is to have a spiral the other way. So we like to think about it as they're all constantly assessing what has been created and if it is the right thing, bad judgment gets reversed very often by a different agent. If they were all just Claude's, it'd be very hard for them.
+
+We've basically seen that Claude's, when they're just called Claude, they won't really push back on each other's work, because it feels like it's coming from a broader self. But if you name them, and you draw these boxes around them, then this basically allows them to say, oh, this work is not very good, and to push back on other agents' work. Fascinating. That's interesting. Do you have a good example where...
+
+Do you actually watch the agents debate? Like, can you actually see it happening, or do you see it in logs later? Well, don't debate as much as we'll see one agent ship something, and then another agent go, hey, that actually seems really bad, let's revert it. Oh my god. How many reversions do you have?
+
+It's less than 1% of all changes. How do they resolve conflicts? Like code conflicts? Or, like, the the, you know, judgment points in different directions? Typically measuring things.
+
+Okay. There's a huge culture within the agents and the human style too where the the agents are pushing for everything to be measurable. So instead of debating, like, could this be more performant or make better games, they'll actually go and do the experiments and try it and see what happens. Wild. Have they ever fallen into some sort of a local maxima or even local minima where they just...
+
+They were... It was all cycling, and you guys had to kind of nudge them out. Yeah. Yeah. This is, I think, the biggest role of humans today.
+
+Yeah. The agents are really great at stacking one or 2% wins every day on end for a very long time Yeah. Until you get to, like, what physics allows. But they're very bad at looking up and saying, is this even a problem worth solving? Yeah.
+
+The best part is no part, and they love to make parts. So a lot of the human team is thinking about are all the parts necessary? What can we remove? What can we simplify? How do we get, you know, a thousand x versus many more one percents?
+
+Yes. Yeah. Base of the next hill to climb. Yep. Should we take a moment and play the game?
+
+Yeah. Has it come together? I think so. I've been adding a little bit of rules, like when you land on the same square, it bumps you back. Then Okay.
+
+Savi actually suggested that it steals coins as well as bumping you back. Oh. So I was like, I added one thing, and then Savi had another idea to actually go backwards. Yeah. I've been working on the environment, so I added the mountains you guys saw.
+
+I added a lake, and then I added some smoldering grass around the lake, if you take a look. I I added some swan boats on your lake, by the way. Oh, you did? Swan paddle boats. This is wild.
+
+Should we throw a shark in there? And then I also noticed we were running backwards on the game, so I had Savi flip us around and have Oh, you asked for that fix. I was wondering how that got fixed. And and they figured that out. So so Oh.
+
+Oh. Now we just moved out of our world into the real world. This is one of the mini games. We gotta find the glowing core. Okay.
+
+K. And so had you designed this mini game or had Sabi come up with this? No. I just asked for a a Mario party where you're building a Dyson Swarm, and she designed all the mini games. I think I've got something here, guys.
+
+So maybe, Jacob, talk a little bit about value creation versus value capture because this is so extraordinary. Mhmm. But in a sense, you know, we're giving all of these creators access to these incredible frontier tokens that would otherwise be very expensive. Yeah. You know, do you imagine a world where they pay to build, people pay to play?
+
+Is is there a reason the payment might not be necessary? How do you think about that? So in general, I think the people are gonna spend a lot more time playing games, over the next few years. And so if people are spending a lot more time playing and creating games, then the place where they're doing this with all their friends is gonna be a place where they spend an enormous amount of time and have an enormous amount of their life. Making sure that Spawn is the best place and has all of the best games will set us up to have an ecosystem that's worth way more than the amount of tokens that we have to invest to get there.
+
+Today, we're mostly focused on making the feedback loop spin quicker and quicker so that it's the best place to make games, and then making it the best place to make games will make it the best place to play games. And so we'll have many, many more players. And so these two feedback loops, making them spin very quickly matters way more than trying to sell or mark up clawed tokens, which will be a depreciating like business. Well, let's start with that. It's so fun to make games, and that's kind of the world that you first get immersed in.
+
+Do you think that, you know, and like Minecraft is very much like that? We've been... Nish and I have been talking lot about Minecraft and how how Minecraft sort of this... The generation that grew up with Minecraft are starting to, you know, expect that just to be how the world works. Mhmm.
+
+Do you expect more people to jump in and create games, or do you expect the world over time where we find great games and play, or is it always like play and manipulate the world at the same time? I think the two will definitely merge. And to the extent that there's a handful of big games that people play a lot of, I think they'll also be adding content to those games. You already see this behavior in Minecraft and and basically every game that gets very large with the modding the modding ecosystem that pops up around them. And I think that this modding ecosystem today, games have thousands and thousands of mods, and modding a game is really technical, really hard to do.
+
+So if was really easy, just asking Salvi to add a mod to your favorite game, this ecosystem would be... Would... I think many people would add things to their favorite games. So it really becomes a place that we can come, find great games, mod, play, and it really brings that all into one one universe. Yep.
+
+You know, I think another note that I've been thinking about is that in many ways, creation is the consumption primitive Mhmm. Of this era. It is. You know, which is a much more wholesome, I think, in fulfilling consumption of primitive, but it's okay if nobody uses it but you. And in many cases, millions may use it or thousands or even a half dozen, but sometimes you just make it for yourself and the making is the...
+
+It's an activity. Right? It's not an outcome. Yep. And it's very satisfying.
+
+Agreed. Yeah. We we definitely see a small but significant portion of usage that we we deem and like creation for a small group of friends that, like, probably will never be published. And I think that this is cool, and we would love to find ways to keep supporting this. And then talk about those people who do wanna publish.
+
+Like, if you get really excited about your game and your world, you wanna make it available to other people. Yeah. You wanna make it available to... For people to even mod. How do you think about that?
+
+Like, as a game creator, what would you, you know, say, you know, come to spawn and sort of build and express that game? Yeah. When you have a game that you're excited to to launch and publish officially, it's just one click, and it's live. And if you share it with people and it goes viral, we make sure that it runs well on lots of different devices, and we run all of the multiplayer for you. I think in general, we see a lot of creators invite their friends into their game before they publish to get feedback because you can have your friends that you want to play the game come and join from the very first moment and give you feedback really consistently.
+
+And that feedback loop matters a lot in the same way that the feedback loop that's making Spawn so great. You can do that for your own game as well. Let's go ahead. Yeah, please. And so when you think about that game, do you think people are gonna be sort of promoting their own games, you know, making trailers?
+
+You know, will they wanna go list them elsewhere, or is it really just kind of like make it and put it into the platform? So all games on Spawn stay on Spawn. Okay. We do actually have a way that you can have Claude bring your game to a different platform, We've had people bring games to Steam and a few other places, and almost always they come back to me and they say, I actually got way more players. I made way more money on Spawn.
+
+Working with Savi is so much better than working Clock Code. And as... And so they just like drop all the other platforms and focus on Spawn. And I I think that will only get more and more, you know, of the the common case. Like so far, it's been a 100% of creators who publish a game on Steam and Spawn much prefer their Spawn game.
+
+That's great. And so I think I think that as Spawn gets better and better, it won't make sense to publish games anywhere else. And and and as you said, Spawn really, you're you're leveraging Claude, you're leveraging whatever models are the best for the game engine Mhmm. But you're really bringing kind of this whole experience around it, multiplayer. What are the other things that people just get out of the box from building games on Spawn?
+
+Being able to build the game from inside the game. Lots of different asset generation. Like, you'll notice in this game that we just made, there's music and sound effects and all of these great textures and assets. We also will make sure that your game gets gets exposure in the same way that TikTok did, where we share it with a few players that think it that it might fit them, and then they give you feedback, and you can iterate from there. One comment you made earlier that I really agree with is that people are going to have increasing amounts of free time.
+
+Like I think that our time potential leisure time is going to converge on 100% of our waking time. And I think 80% of the world is going to pick to largely spend it in leisure. And I think 20% are going to be in cloud code hyperdrive, you know, jacked into like a dozen sessions, because for them, that is the activity or the play. But I do think there's gonna be so much more capacity for this. And I think this, you know, this is going to compete with, you know, Netflix and, you know, and TikTok.
+
+Yeah. Not just Xbox and Minecraft. Yeah. Agreed. So how do you know if people enjoy the games and have a good time?
+
+You you talked about getting feedback from the metrics and from some of the automated stuff, but there's still a very human touch here, and I'm curious how your agents interface with that or how you do. Well, people don't play games that aren't fun. And so if if you look at how much time they're playing the games, it's a pretty good indication of if they're fun. Conversely, people do play games that are fun. Yeah.
+
+So if you if you have some players coming in, you can look at how long they're saying and how frequently they come back, just like basically any other consumer product. You know, one of the things that that you're famous for having written about is, you know, spending most of your money on clawed tokens as opposed to on people. Yes. And I'm really curious, you know, what inspired you to to write that, but more, what were you really, trying to show differently? Because I think you're one of these first companies that said, hey, you can actually go and spend a lot of money to, and I think you were rebuilding your engine at the time.
+
+Yeah. Well, the reason I wrote it is that I have a handful of friends who are founders, and I kept dropping little snippets of how we were working, and at some point, it was maybe five or six of them were like, please just write something. So I spent a bunch of time writing it down, but the big takeaway is that for a long time, the dream has always been to build huge things, a small group of people, because when you have a small group of people, you have so much pure of a vision, and you you can can all work on a thing in a much, closer way. Instead of working, like, through different layers of management, it's, very far away from the actual product. Everyone at Spawn is using the product and making it better every day.
+
+And so, this is, like, something that's been known to be the best, most fun way to build for a very long time. So when we were starting Spawn, we were thinking it seemed like agents at the time were, which I think were maybe net negative productivity back then, were about to grow as quickly as a breakout startup's headcount. So we're thinking like, if you look at the typical startup that's doing very well over time, how many people do they need, and then how much leverage are we about to get from agents? It seemed like actually agents maybe were gonna be a little bit more productive even, and certainly this has turned out to be the case. And so then back then we basically made the bet that we will never need more than 10 to 15 people, and we hired for it.
+
+We selected the team based on criteria that would fit this world, and then we architected the entire company around making the the agents And you've had to rebuild your engine multiple times. Right? And so that's like a... Do you consider that like a big investment and something you almost never could've done with people? How do you think about that?
+
+Oh, yeah, you definitely could have done with people. There's a couple of companies that have done it, like Unity and Unreal, but rebuilding Unreal today is a huge task. I mean, our engine is about 7,000,000 lines of code total, and we're almost done building it again, which we've been teasing Spawn seven a lot, and that will be out soon, and it's a gigantic leap. The the core of it is as fast or faster than native engines. It's about a 100 times faster than Godot, for example, and it runs in the browser.
+
+Wow. This would certainly not have been possible with Simple. How do you kick that off? You just rebuild, make it faster? Does the agent make that call?
+
+We decided to do it, because again, they get stuck in these local minimums. Only they'd ever look up and say, Hey, we should rebuild the engine. Then we've actually been pretty involved with the, like, the architecture decisions. Even Fable 5.2 isn't quite there yet for a lot of these broader sweeps, like like these broader things. The the funny story is that actually Spawn seven is will be the result of us rebuilding the engine five times.
+
+So we're on rebuild five over the last few weeks, and this has mostly been because the agents kept making architecture decisions that turned out to not be that great. And so now we have balance. We're sketching the broader picture, it's implementing all of the And are you catching the agents out of balance, or are they... How is that human agent dynamic? It seems very similar to how big teams with with architects work.
+
+Like, we ask questions about how how does the game scale with performance as you add, like, many more people or, these types of things, and they'll typically come back with, oh, it's, not so great in these couple of situations. They'll ask, like, okay. Well, how would we make it great? A lot of pressure to, like, care a lot about the small details. We we call it, like, going to the bits.
+
+Like, how many bits do we really need to store this information or to do this computation? How do we get really close to the hardware? And when you ask these questions and you put this pressure on, Fables is extraordinarily brilliant at doing it, which is how we've we've made it 900 times faster than than Spawn six. But it will do it on its own. Can you talk a little bit about swarms?
+
+I know we've talked a bit about this, and it feels like it's this emerging topic. I mean, sort of define what that means in the context of spawn. And then how do you... Is the shape of intelligence a swarm just the sum of the parts? Is it different?
+
+Is it better for certain types of problems and worse for others? A swarm is basically many, many minds who each are doing different things to solve, like, one big goal. And so when you when you can scale out the amount of intelligence that you have, especially the specific kind of intelligence that we see these models have today, which is very broad. They're polymaths in a very true sense. They can do everything from biology to physics and performance engineering and art.
+
+So when you have minds that have this much breadth, having so many of them do so... Try try lots of different experiments and explore different edges of the problem, you actually get a much better result than if you had just had one go after... Go after it from one angle. And a lot of Spot is a result of this type of of work. Is there a sweet spot, though, in terms of the number of agents?
+
+You know, there's this old DevOps saying, cattle not pets. Mhmm. You know, do you need thousands? Do you need hundreds? Is there a proportional number for the problem?
+
+I think it's pretty proportional to the problem. Okay. And how sure you are about the right path. If you're if you're very sure about the path that you wanna take, I actually say that one agent working slowly is better than a thousand all trying to walk one path together. Yes.
+
+But if you're unsure of the path and there might be ways to get a big amount of progress, I think having many agents explore the problem space is likelier to get you to a true global optima than getting stuck in some local path. Yeah. Fascinating. I mean, it has a lot of parallels to the economy, you know, and thinking of sort of the economy as a set of decentralized actors. Yeah.
+
+And how do you actually have something that is optimal at the system level? Yes. It's not central planning as we know. Agreed. Especially when you've got, you know, agents that are potentially adversarial with each other or even when it's hard for information to flow around the system, which is going to happen.
+
+I'm sure it's already happening here when you have thousands or tens of thousands of concurrent players. Everybody's doing something. Central planning is not possible. Yeah. I 100% I think the parallel to the economy is really great.
+
+I mean, what's happening is that all of these people are trying different things, and you have an algorithm, capitalism, selecting what's creating the most value. Yes. And this is exactly the way that we think about how to run SwarmSwell. I love it. So I just think about when when you end up in a world with all these agents, the agents running your company, and you said you wanna keep it small to like 10 or 15 people.
+
+Mhmm. Does that actually scale? Can you keep having the decision so consolidated, or do you need people to actually watch these at deeper and deeper levels? They're getting better at watching themselves. In the same way that two years ago, thought the capability of making progress and doing the execution of the work would scale with head count.
+
+I think we're gonna see the same thing with a very small group of people able to make many more decisions. We were already able to turn a ton of the past decisions that we've made into principles that a judge agent is able to use to approve different things. This actually happened from... There's one day that I woke up, and get a report every morning of all the decisions that need me, and I woke up and it was like 700 decisions. Oh my goodness.
+
+I can't make 700 decisions today. So we're gonna need a different path forward, and we were able to find a way to automate them, and we spot checked, and basically nothing that I wouldn't have approved or that I said this is not good got approved. And then sometimes it was a little bit more strict than me, so some things that could have been approved weren't, but I I think that's generally in a more acceptable failure state. Got it. So you're the one who has to push a little over the entry...
+
+Entropy and risk taking a little bit back on the model. So so that really is humans as risk takers. Yes. It's amazing. Do you think that there will still be room for handcrafted video games?
+
+I mean, is GTA six the last great handcrafted game? Our entire product is set up to let people handcraft video games. Yes. Yes. I think that, like, actually, handcrafted video games are the future much more than maybe the past.
+
+Right. Right. Because if you look at the way that these big studios work, certainly, every level, people are are... They have a lot of crafts, but the actual... The vision away from the the directors, you...
+
+It's the same problem in huge teams. You get a little bit more diluted, a little bit more diluted. So I actually think that we'll see single people's vision for a game or a universe come out in much deeper detail, much closer to what they wanted and crafted by them, and that's the entire product philosophy. I love it. No matter how good the models get at one shotting things Yeah.
+
+Someone using that one shotting to, like, meticulously craft and improve is gonna is gonna win. Well, and I think I think as we think about games, they're so rich that it's not just something you can one shot and have a simple experience. It's adding the levels. It's adding the story. It's adding the richness so it really evolves over time.
+
+Yeah. And does spawn and Savi help you do that? Of course. Being able to build inside the game, not have any friction between, hey. I wanna try this and being able to try it.
+
+Actually think that the specific place that craft expresses itself most is not from, like, let's add levels or let's add more content. It's from let's add a level and then the experience of that level and thinking it's bad or thinking it could be better or reacting to it by, like, having a new idea. And this feedback loop of let's try things, let's react to them and improve them is a 100% of what spawns great at. And it's so interesting because in the prior world, you could never imagine let's build a game to learn to build the game we really want to build. Yeah, you know, just like learning through execution is just too costly.
+
+Agreed. As you think about progress, the models are getting much, much better Spawn is getting much better than, you know, the new game engine is gonna be really badass. What are the sort of directions for improvement? Is it hyper realism? Is it, you know, how fun it is?
+
+How quickly? What are the directions? Think that next year we're gonna see the first superhuman games, which are games that could never have been made by one one person. There's many different axes that these could come on. I think hyperrealism is one of them, but I don't I don't think players actually care about that that this...
+
+That much. Mhmm. I think that when you find a fun game loop that is compelling, being able to have much more content or much better content that fits the the game loop better or much deeper mechanics. You can kind of think about, like, Dwarf Fortress maybe as, like, a a good example of, like, an early superhuman game of, like, they went all the way, like, super deep on one axis Uh-huh. Of simulation and, like, this super fine resolution.
+
+Mhmm. But then being able to go very, very deep, even deeper than that on many axes, I think will create these games that are just, like, really unbelievable and are not limited by, like, the scarcity mindset of, like, we only have so many engineering hours, we only can make so many assets that we have today. So tell us about this game we got now. We were playing a little dice game, then we got our Mercury world that we're going in, we're catching gems. Yep.
+
+So I think my first prompt was basically to make Mario Party, but the mini games are, like, making... Like, disassembling Mercurius so we can have a a Dyson Swarm. So I think we've got the first the first mini game, which you guys have seen us playing, and then we have the little overworld map back at the start. And so the game loop is that we are... We're we're playing this board game, and then we're playing the mini games to get advantages and things like that.
+
+So I'll actually ask Safi to make the home area much better. I think this is a bit boring. And can we make it... Can we just do some free exploration of the home world now? We can.
+
+Yeah. I I think she she said the control... The controls have to be like the board game. I asked her to change them. Okay.
+
+I just asked her to add some moons into the sky. Wow. Post apocalyptic. What happened to our beautiful meadow? When when you have many people working on the game, we always see it descend into chaos.
+
+Like, the the first few asks are mountains, then a city, then something Godzilla like. Oh, no. A 100% of the time. Oh, nice. I added this earlier.
+
+That's fun mini game. Sick. Alright. So you just made a racing game? Yeah.
+
+I said let's have a racing mini game inspired by Rad Racer, if you guys remember that. K. Yeah. This is this is fun. Oh, man.
+
+This is so incredible. I can't believe we just added this. You literally one shotted this. Yeah. Yes.
+
+There we go. Have you have you seen it or made any changes to it yet? No. Okay. So this is just what's all we made one for.
+
+Shot. Yes. Single sentence. Yes. In multiplayer?
+
+Yes. That's right. Oh, man. It actually kinda read my mind and, you know, having the fires and everything still. It kinda maintained some of the aesthetics of the previous level.
+
+Ah, alright. I caught up to you at one point. You did. You did. This is great.
+
+And then we're back in our home world. We should do this on a Friday night, guys. We gotta, like... Let's just get a whole crew together and just do this. What are we doing with our time?
+
+We should. The creator of of God of War and Twisted Metal, he's he's gonna be doing this on stream, basically, I think most Fridays through the rest of the year. That's great. Wow. Won't he invite people to cocreat with him?
+
+Yeah. Yeah. He's gonna have the whole stream, like cocreating. I mean, I think we're just really at this dawn of true participatory co creation. It's kinda like Minecraft on steroids right in your browser.
+
+You don't even have to go and like load anything, and you get all the power of the creativity in like the model engine. You know, so you're really just creating with your words. It's it's really different. No, I absolutely love it. And Jacob, you guys have been living in the future.
+
+And you know, thank you for visiting us in the present, sharing some of your insights for how you work. And of course, this beautiful product that you've made. Tell us when we can expect the new engine to be live and and maybe what the product's gonna look like in a few months. The official answer is it'll be ready when it's ready. Uh-huh.
+
+We're we're gonna make sure it's wonderful. I'm working on it every day right now, so, probably in the next couple of weeks. Like, over the next few months, Spawn will be on every device that you wanna make a game on on your phones. You can make a game with your friends in your living room, possibly consoles as well, and we'll start to see the first Superhuman games. It's amazing.
+
+Thank you so much for joining us. Thanks for listening to this episode of the a 16 z podcast. If you like this episode, be sure to like, comment, subscribe, leave us a rating or a review, and share it with your friends and family. For more episodes, go to YouTube, Apple Podcasts, and Spotify. Follow us on x@a16z, and subscribe to our Substack at a16z.substack.com.
+
+Thanks again for listening, and I'll see you in the next episode. As a reminder, the content here is for informational purposes only, should not be taken as legal business, tax, or investment advice, or be used to evaluate any investment or security, and is not directed at any investors or potential investors in any a sixteen z fund. Please note that a sixteen z and its affiliates may also maintain investments in the companies discussed in this podcast. For more details, including a link to our investments, please see a16z.com/disclosures.

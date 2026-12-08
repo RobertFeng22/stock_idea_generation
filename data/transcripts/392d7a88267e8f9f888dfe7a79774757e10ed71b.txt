@@ -1,0 +1,665 @@
+Training an AI is like parenting a teenager. It would be horrible if alignment works. Every single time Helin does something amazing, most incumbents say it can't be done. I mean, no engineer worth their salt we wanna go work for Meta. I left California as it's sliding into a doom loop of tax and spend trying to become France again.
+
+The reason I'm hesitating is it's an answer I don't like to say publicly. This is 20 VC with me, Harry Stebbings. Now this show has more spice than Fernando's Peri Peri hot sauce for our American audience. That is spicy, baby. In the hot seat today, we have Steve Jervison, cofounder at Future Ventures.
+
+Steve is one of the most futuristic forward looking investing minds. He is one of the earliest backers of mister Elon Musk. He's a board member in the past at both SpaceX and Tesla and still is on the SpaceX board. The man has worked with Elon in a way that no one else really has done over the last decade. This was an incredible discussion.
+
+As I said, there's a little bit of spice, but wow, does it pack a punch. I so enjoyed doing this with Steve. But before we dive into the show today, base 44 is one of those products I used, and I just thought straight away, man, I wish I'd had this when I started 20 VC with $50 and no contacts in Venture. I wanted to see what it could do, so I built a guest research hub for the show. Upcoming guests, company notes, previous interviews, sponsored contacts, follow ups, all in one amazing location.
+
+I described it in plain English. A few minutes later, I had the product open in front of me. Database, login, back end, and hosting already handled and just all in one. It made it so easy, and that's what I loved. I didn't write a long spec.
+
+I didn't stitch five different tools together. I built the thing, and I started using it. For any founder listening, that's the point. The faster you turn an idea into something real, the faster you launch. Apps, dashboards, internal systems, AI agents, whatever you need to build, Base forty four gets you there.
+
+Go to base44.com/20vc. That's base44.com/20vc. While Base forty four helps you build faster, Laredin helps you measure AI impact. Every company now runs two workforces, humans and AI agents. Laredin is the first unified dashboard across both workforces that measures their work and optimizes their impact.
+
+Loudon answers four questions. Who's using AI? Which tools? What is it costing? And what's it actually being produced for every team across every vendor?
+
+AI ROI stops being a guess and becomes a number that you can consistently and confidently measure. Gainsight, Vertiv, SurveyMonkey, and many other enterprise organizations run their AI programs on Loudin. Thousands of AI tools and millions of dollars of AI spend are measured. You bet on AI. Lairdon proves that it's working.
+
+Visit lairdon.com to learn more. That's larridin.com. While Lairdon measures AI impact, shop helps you buy smarter. My agent will summarize a board deck, research a founder, and draft my notes. Ask it to buy something though, and it just falls apart.
+
+Wrong size, dead links, stuck at a login, and I end up doing it myself. That's why the Shop skill from Shopify is supporting today's show. Head over to shop.md. Copy the prompt, paste it into whatever agent you already use, and that's it. Your agent can now search millions of stores on Shopify over a billion products.
+
+Sign in with Shop, and it knows your preferences and order history. So the pics actually look like you, and nothing is bought until you approve it in Shop. I've installed the Shop skill with my agent, and I love what it found for me. So I needed protein powder in a specific flavor under a specific budget. I didn't wanna spend too much, and I wanted it before the weekend.
+
+So I just typed that into my agent exactly how I'd say it. Before, it would have been stuck at checkout. This time, though, it came back with exactly what I wanted. My details were already filled in. I hit approve, and that was it.
+
+Turn your agent into a personal shopper with the shop skill. Visit shop.md/20minutevc. That's shop.md/20minutevc. You have now arrived at your destination. Steve, I am so excited for this, dude.
+
+Now we did this show a long time ago, and I remember... Am I right in saying you you had a Peloton at home? And I remember you had two, one for you and one for your wife. That's right. Good memory.
+
+I always remember this. And it took quite a bit of effort to synchronize the playback so we could be on the same program because they don't actually support that as a home use. It's like we got it down the art form of one, two, three, go. And then we'd be in sync. Partially, I think it's some buffering out in the, like, the Akamai network.
+
+So, like, we're within, like, a quarter second of each other start time. We'd actually sync that perfectly. Darling, if you press pause, I'm gonna be so pissed. It's It's right. It's It's It's my god.
+
+Now we're totally out of sync. That's amazing. I wanna start. Last night, we had Anthropic come out with some pretty important releases in terms of the paper they released around kind of cryptography. I was listening to you actually on a Peloton, Steve, which is a bit of a weird thing to do, to be honest.
+
+I I would prefer Olivia Ramato, but you were fantastic in this show. But you said control and alignment of a cutting edge AI system is not possible. And it really stood out to me, and so I did pause it on the bike to write down my notes because I wanted to ask, why is it not possible? Why is control and alignment not possible? Well, gosh, you are starting with the deepest question I could have imagined for this morning.
+
+Thank you. And it is one I'll try to be succinct about, but we may have to double click. It's been a long standing belief of mine that any artifact, this is going to sound a little weird at first, any artifact of an iterative algorithm that is sufficiently complex and interesting will itself be internally inscrutable, meaning its inner workings are inscrutable. So what are some examples of this? The brain, you know, almost every neural network trained at the cutting edge.
+
+And in the long history of this that I've experienced from literally 1989 when I started a PhD in neural networks, believe it or not, on parallel processing architectures and what degrees of orthogonal parallelism we might exploit. That was actually my PhD that I started but left very soon into it. Luckily, put it aside for twenty years. In any case, the argument I made and even published in MIT Tech Review is this fundamental dichotomy between engineered artifacts and, in a sense, grown, evolved, let's just say trained artifacts. So engineering, all understand.
+
+LEGO blocks. You take a LEGO block, you put one on another. They can have decomposition of design. You can be purposeful. You can do intelligent design.
+
+You can say, I'm gonna build a bridge with LEGOs. I'm gonna build a car. And if it doesn't do what you want, it's a bug. You understand every inner working. Somebody, maybe a team, if it gets really complex LEGOs, but some human understands everything going into the LEGO set.
+
+Contrast that to the brain after years of neuroscience trying to reverse engineer it or any neural network of sufficient complexity. The algorithm by which it's created has accumulated so much mathematical or computational complexity in its inner being that it doesn't lend itself to decomposition of design, to understanding its inner workings. You can understand it like a black box defined by its interfaces. So examples, you you train a a vision system in the early days of convolutional neural nets, and it could recognize cats on the Internet. Remember, this is going way back, some of Google's early work, you know, around 2012 or People were amazed.
+
+And they would probe various nodes in that network or maybe see some hints. So is this a... Is this like like our vision system, an edge detector? Is this a symmetry detector? Does this does this neuron weigh down the thing sort of recognize faces of all types?
+
+And then this higher level one, cat face. Yes, maybe some of these simple networks, you get some hint. Fast forward to today, yes, you can still do the same. You have perfect visibility into this neural network, but it is near impossible to improve it. Now, has been one recent result that encountered everything I just said.
+
+There was a team out of MIT, and this we had all over the news about two weeks ago, that figured out a way to modify an open source model, I think it was Quinn, to modify a handful of weights and avoid some inner loops that it was getting stuck in and made a much better math because it was actually, in a sense, broken. And it fixed the broken neurosis of sorts deep in the network. And it was like a big news because they did it without retraining. Notice the big difference. They didn't retrain the network.
+
+They didn't do RLHF. They didn't do any of these normal methods. They actually went in and effectively did brain surgery. They said, let's that weight. Let's modify this one.
+
+Now there's been a lot of debate whether that is generalizable. Was it a bit of a stunt of sorts? I mean, if I was to use the most negative term, finding something that's clearly broken and fixing it. What they didn't do is say, okay. Let's just generalize and make it smarter.
+
+Let's make it better at all kinds of things. Let's switch it from English speaking to French speaking or something dramatic. Right? No one has figured out how to do So to try to sum it up, you could draw the analogy to training an AI is like parenting a teenager. And anywhere you have the word AI, the word teenager and see if it makes sense.
+
+Can you control your teenager? Well, not directly. And if you try to, literally with mind control, you see, do so much LHF, tell it, no. You know, in fact, the founding fathers were black and Nazis were black and all the ridiculous things that Google got stuck with a bit. You know, you could mind control it to death with your intent, with your alignment, with your, you know, what have you, but it cripples its reasoning ability.
+
+This is fascinating research that says the more you override truth, the less capable the model gets in general. The same is true in AI as in a teenager. The ability to control it at best is a process learning. Like, how did I parent this time around where I ended up with a great teenager or a crappy teenager, and next time around, I can be a better parent? That's the locus of learning.
+
+Not, oh, let's go into a teenager and tweak some neurons because this one's clearly a little violent. That's the analogy. I mean, quite literally, it's that difficult to challenge to say, how do I take a teenager and make them better? No. How could I parent better is a better question.
+
+I really like the analogy to teenagers because I understood it a lot more. Let's start it there. When when you start with that, I was like, oh, I get it. Yeah. No.
+
+I... That totally makes sense. I ask questions which I think everyone thinks, but they're too afraid to ask. I understand that. But then why does Dario and Anthropic place so much weight on controlling the teenager, so to speak, and last night move a 100 people from RL to alignment?
+
+Why if it's impossible? Well, a very interesting question. So I remember having this argument with the founding investors of Anthropic, telling them what you're setting out to do is impossible. Now, goddamn it, if only I invested instead of telling them what they're doing is impossible. Just to to remind you, which is kind of ironic, by the way, just a quick digression on the irony of of these companies formation.
+
+OpenAI was formed, obviously, as a nonprofit specifically because Jan Tawan and founders of OpenAI formed a conference in Puerto Rico to say, oh my god. What is Larry Page doing at Google? He's a crazy man. He is arguing that being humanocentric is speciesist, meaning we are so focused on our species. How dare we, you know, hold down the emergent superintelligence that's to come, that freaks some people out.
+
+So they start OpenAI. OpenAI, let's just say, is not really on the same page it was when it started. So Dario and Anthropic spins out of OpenAI because they think, those guys are crazy now. They're the dangerous ones. Let's start an interpretable AI.
+
+Let's found Anthropic on the premise that we are going have interpretability, which they did, as a fundamental research goal from day one. We're going to put some people on it. We're going try to understand what's going on as we build these super AIs so that we can control them, so we can align them, so that it's not as out of control as just about every evolved artifact is. Right? You don't control evolution.
+
+You can direct it, but you can't control it. You can direct to neural networks training, but you can't control precisely their outcome. So fast forward to today, they have not made much progress in this interpretability research. They published a number of papers. They found some, I might describe it as shimmering patterns of beauty inside the network.
+
+Like, it looks like these things activate, but nowhere near complete decomposition of design, interpretability, control, what an engineer would assume you could have. So if you're new to this field, if you've never built software nor a neural net, you might assume, well, design, training, aren't those the same thing? Aren't you engineering the thing in the same way you build software at Microsoft? You know, where it does what you want, and if it doesn't, it's a bug, and you fix the bug, and it's a never ending quest for Microsoft. But no, neural network training is completely different.
+
+And this is why you'll... Other people say, like Sam and others use a similar language, it's an alien intelligence. That's actually a specific phrase I used, I think, in the early 2000s, about twenty five years ago, to say, any sufficiently interesting, meaning cutting edge, neural net you train will be like an alien intelligence. It will only be understandable at the communication interface, not its inner workings. And I've seen really bright people, like Jeff Hawkins, who wrote a couple of books that I love on intelligence, really gets this blurred.
+
+He keeps saying, oh, yeah. We'll be able to randomly port, cut and paste, like, the French speaking capacity of one neural net onto another to make it French speaking. And... But that's an exact example of what you can't do. You can't even point to where the French speaking stuff is.
+
+You could train it to speak English, but you can't cut and paste. I don't think anyone needs French speaking, really. Do we? Well, you know, we just just walked past that one. Was like I mean, it is a the few graveyard.
+
+A few places are a bigger shithole in The UK right now, but France managed to make us look good. I'm glad you went there. Yeah. Yeah. We we can get to that later, but, yes, it makes everyone look good.
+
+I mean, just brilliant. Okay. But if we then factor in, okay, we can't control our teenagers, and Dario's tried, but despite his attempts, hasn't actually made much progress. Alright. So your question, why did he do this?
+
+I think because it could be that he's scared, and he's saying what he believes... Like, says, let's pause development. So one of the ways in which you can control a teenager is to not have any more teenagers, Population control. And that's not gonna work, but you could do that. Now, should at least acknowledge the cynical outside perspective could be, gosh, everything he says and does seems pretty comfy for someone who's number one in a market to say, let's make it harder for everyone else.
+
+Let's pull the ladder up behind us. God, training that next model keeps growing in expense. It's a massive arms race. Let's just stop. And whoever's on top is on top, and we'll just use the models we have.
+
+Mean, it's just too comfortable an answer for the number one in the market. And also, by the way, to say open source is too dangerous, our our primary competitor. But then before we get to open source and some of the motives behind it, what do we do then? And I sound like a British, like, regulator. I know I do, and I hate British regulators, so forgive me for that.
+
+But, like, do we just say, like, hell, let's go. This is the AI arms race, and we need to beat China full steam ahead. If we can't control the teenagers, do we just say, hey. The vodka's in the cupboard. The cigarettes are on the side.
+
+Knock yourself out, kiddo. No. I think it's a great question. Something else I've been thinking about for some period of time. There was a TED talk about vending machines for crows.
+
+And if you want, I can tell you the story. But it got me first thinking about this notion of agency. If you recklessly train an AI that does harm, are you responsible? Is there legal precedent for your responsibility? And an analogy could be drawn to animal dog leash laws.
+
+Did you train your pit bull to attack people, certain types of people? Did you let it off the leash? At what point do you become culpable? Same for children. Like, at what point is the adult parent responsible for a child who does a crime?
+
+Did you give the kid a gun? Did you tell them, hey. Go shoot up to school. Right? There...
+
+And sadly, there's examples of parents going to jail in The US of late with these arguments in mind. So one argument could be, hey. He's freaking out because, ultimately, the simple answer is irresponsible. Your model did something bad. And they, you know, have been lobbying for, like, section two thirty protection in The US.
+
+That's the same protection that Google and others have to say, what someone discovers with a search engine is not our fault. Or if you're Facebook, what people talk about in a private chat or even publicly, that's not our content. You can't hold us responsible. They want the same protections for AI, that we just distilled this knowledge from the Internet at large. It's not us.
+
+Therefore, we're not responsible. It's a bit... It's an interesting argument, but that's one way to go is to say, no. You're actually irresponsible. Figure it out and leave it to Anthropi to figure out how to, you know, take the risks they wanna take.
+
+Now some of those risks can be catastrophic. How do you get reinsurance for, you know, mass extinction events or, you know, crypto disasters? We'll we'll see. That's one possibility. The second could be what I describe as...
+
+So one is policing. To say, what you don't do is mind control teenagers, get them in a cult, make them aligned with whatever. You instead say, I'm gonna pass every query and every output through a different AI, perhaps adversarially developed by other competitors in the field, to look for bad behavior. Like, why is he asking so much about smallpox? Or however he got there, does the output seem to have the genetic code of a pathogen in it?
+
+And have a whole series of filters for this conversation is going into dangerous territory. Let's at least flag it as possibly illegal. Because some of these things are illegal to do. Some of them. Right?
+
+So, yeah, there's laws against certain things. You could look for those in in a policing layer. Now the obvious counterargument is, well, could it break out of that sandbox of sorts? Do you enforce this? And and in any regime that you imagine, by the way, keep in mind, will China do the same?
+
+So one of the, by the way, conclusions on any pausing on any new regulatory level for your British, you know, regulator, you have to get China and North Korea and rest of world to agree to the same thing. Now they have done this once before, the nuclear non proliferation treaty. It is crazy what Russia and The US agreed to do around nuclear weapons, letting each other into each other's labs to inspect the most sensitive cutting edge stuff. Mean, and the history of the... Of nuclear arms safety is fascinating, but it took collective action.
+
+Because if you don't, of course, there's gonna be a runaway juggernaut that's not the West, and that could be the worst outcome. So pause for a moment and think about what China's doing. Robots fighting each other in cage matches. Kinda strange. Not sure that's gonna train them the right way as a teenager.
+
+They have less privacy rules. So no... None of this HIPAA, like, you don't have medical information. There was, like... Fifteen years ago, they had the best facial recognition algorithms on earth because they used all the security camera data willy nilly.
+
+They had 300,000,000 faces to train on. The US didn't. Right? So the best facial recognition algorithms from since time long ago, perhaps the best medical information systems soon to come. And...
+
+Okay. Here's the last zinger. Imagine just as a thought experiment, alignment was perfectly possible. You might think, oh, that's great. Dariel, awesome.
+
+Alignment's possible. Anyone who wants to train them on who can align it with their personal interests, morality, what have you. You may have more authoritarian AIs than democratic ones because there are more people living in authoritarian states than democratic ones. What if China could align? What if Putin could align?
+
+What if North Korea could align? You would have a crippling effect on much of humanity. It would be horrible if alignment works. And the weirdest net effect of all this is you may actually be voting and rooting for the robots in the uprising in China. Know, think about all the sci fi narratives of the robot uprising.
+
+You know, Sky Knight became self aware. Who are they fighting against? It could be the authoritarian aligned AIs. My fear is if we retain rationality and we retain competitiveness, we still lose because of the foundation of energy. You spend and have spent time and energy and invest in it incredibly.
+
+I mean, talk about another European self inflicted wound. Germany... I mean, if France gets its own special knocks for whatever social and tax policy, but at least they kept nuclear reactors going. Germany, let's not go there. That's just, like, again, whistle past the graveyard.
+
+But China will move 3,000,000 people out of a dam to put hydropower there. They will have energy provisions faster without any human rights involved or issues involved. The US, you've got nimbyism. I mean, in Europe, I can't put up a painting without getting a permit, so forget a data center. But you see what I'm saying?
+
+Even if we are competitive at the frontier, are we just inherently behind because of energy provisioning? And how do you think about that? Well, in AI development in general, you say, where are the bottlenecks? And as an investor, we're looking to help relieve those bottlenecks. So one, regulatory permitting nimbyism.
+
+So go to space, go to the deep sea. Here's one other place. You can go just about anywhere you have energy, which is a new development, which is kind of interesting. So we've invested, for example, in deep rock geothermal, things like Hefei and much companies like that, where they're figuring out how can we go deeper with geothermal and tap a really good continuous baseload source of power wherever it might be optimally located. And that's the key point.
+
+Doesn't have to be near a current data center. Doesn't have to be near a current grid attachment. Doesn't have to be near a city. It could be out in middle of nowhere. If you have enough energy somewhere, you can connect with Starlink now and just be a remote data center anywhere on earth.
+
+So their company is putting them in the deep... Not not one of ours, a company putting in the deep sea of the Southern Hemisphere, just living off wave action, using Starlink to connect back and running inference, which can tolerate a small amount of latency. You could put a data center anywhere on earth where there's no backyard. In space, there's no backyard. I love that idea, and there's no nimbyism in space.
+
+So that's obviously motivating SpaceX. But broadly speaking, there's a lot of potential, I think, in deep sea, even simpler on land, wherever you have, let's say, solar plus batteries. So companies like Ambrosia just in West Texas, let's just roll out solar panels, not even put them on stands, just lay them on the ground. Literally just lay them on the ground and deliver energy for data centers wherever they wanna put them. So, you know, we're investing in nuclear and fusion and all these things.
+
+So we're hoping to solve the energy well, but you're exactly right. That's one. Energy sources, permitting and siting, but then there's cooling. There's, you know, memory. There's lithography.
+
+You know, ASML is a monopolist and can't make the machines fast enough to serve the world as the sole supplier, so we invested in... It's our only European investment on the Mainland. Lace lithography, which is hoping to scale another 100 x what ASML does. Where are they? They're based in Bergen and Barcelona.
+
+So the physics team is in Norway. The AI team is in Barcelona. Long as it's not France, you're good. You're fine. You're fine.
+
+Yeah. If you're in Paris Let's just have a little moment of the French hate fest. You know, all of my team is French as well, so they're gonna be like, Harry, fuck you. Fuck you. That's right.
+
+It's gonna be Jan LeCun and nobody else, you know, living in France, like, They're gonna be just, you know, in their old The only thing I worry about is putting potential great founders off. And so with this conversation, I have no concerns. It's it's actually I didn't know you were coming on swing. Dude, since you last met me, I'm I'm older. I give a shit less.
+
+Dude, you mentioned that. I'm sorry for, like, a bit of a tangent, but, like, lithography, cooling, memory, deep sea exploration. I know. Do we need a new generation of investing mind to understand this? And is Anjani Midha right that we've got a load of bankers with spreadsheets trying to navigate this?
+
+Well, in Europe, you sure do. Oh my god. I mean, that's been the travesty of European venture torturing entrepreneurs for decades. It's really sad how there is a whole missing layer of deep tech VC in Europe. And Sequoia pulling out and others, I worry about it.
+
+So it's gonna leave you and a handful of others willing to do this kind of But to amplify your point, put it this way, I can think of one venture capitalist who understands the space sector. One. And, like, I... I've met a lot of space companies. Who's the investor?
+
+Randy Gline at DHA Growth. You know, he worked for a satellite company. You When talk to him, he actually understands the companies he invest in. I'll contrast it to some of the largest, not SpaceX, public space companies. I've spoken to their lead investor, and they didn't know the product that they were investing They didn't understand.
+
+For example, one of them thought Rocket Lab had and has had a fully reusable rocket for some years now. So that's a pretty basic mistake to invest over $200,000,000 in this company as lead investor and not know that your your company doesn't have a fully reusable rocket and is trying to get the first one flying. And and and then the net effect, there have been 300 venture funds that have invested in space just in the last five years, and many of them for the first time. And a lot of them into the exact same thing, like a a Falcon one equivalent, the small rocket that SpaceX abandoned because it's not cost effective. They're building another one.
+
+They're doing it. In Europe, they're doing it. And they're arguing maybe that there's some sovereign reason why, you know, every place on Earth needs their own rocket company. But other than that excuse, they're trying to build a rocket that when it succeeds at its fullest capacity is not competitive, you know, on price per kilogram to orbit. So, like, why are you doing this?
+
+This sounds stupid. You have to get a space to invest in it. If you look at, say, an Elon, which is the most obvious shot... And you may say he wasn't always like this, but I imagine he was. So obviously unbelievably gifted and talented.
+
+Who cares if you don't know Zoom payments or the payment infrastructure that he built on? Really, really good question. And and let me let me take a note of humility on that then, which is you're exactly right, and I don't know how to do it, though. So I don't know how to invest in something I don't understand. But if I look outward, I see that there are those who do.
+
+And I'll point to Sutter Hill Ventures when I first started. This was like very informative to me because this was a firm co founded by Tim Draper's dad. Tim Draper was the founder of my prior firm, DFJ, and his dad, Bill Draper, was a co founder of Sutter Hill. And then his grandfather also cofounder of Metro. This is, like, a huge family.
+
+And Sutter Hill is fascinating. They were one of the top 10 venture funds when I started. And when I met the people, I realized... Because I was interviewing to get a job there. I wanted to work for this firm.
+
+Not one of the founding partners... So at the time I was interviewing, not one of the people at that firm had ever used a computer. They had not touched the mouse. They had not written an email. Yet all they did was tech investing, and they were great at it.
+
+And that real... That sticks with me to this day. I'm like, okay. That's not me. I don't wanna really actually work there because, like, I mean, you're doing something that I don't understand about people based investing and looking...
+
+You know? So you could imagine, fast forward to today, pretty obvious in retrospect, just invest in everything Elon does. Don't try to understand it. Get in quick and get in as much as you can. That would have been a spectacular, perhaps dominant investment strategy for the last twenty years, probably better than any other strategy.
+
+Then the real question is, is Daria like Elon when Anthropic was first starting? Is Sam Altman anything like Elon when OpenAI was first starting? And so on. And so right now you have all these neolabs where someone says, you know, it's like that. It's like DeepMind.
+
+Let's invest in this brand new company at a multibillion dollar valuation to start, like 4,000,000,000 on average for 30 companies, because it's someone famous. Right? Semi famous, like like half famous. Most listeners may or may not have heard of these people, but it's like a like a David Silver coming out of DeepMind. Have you heard of them?
+
+Well, gosh. You know, no problem raising money and so forth. Now Yann LeCun, you know, largest seed round in Europe ever based on his name. And it might be a great strategy. I just don't know how to do it.
+
+I know how to look for talent in entrepreneurs, but I'm not sure I could look at that alone and say, I'll pay any price to invest in a certain type of entrepreneur. I just don't know enough to say prior to the proven success and track record, how do I how do I know? What what is that attribute? You do the same job. It's like, if we knew we can make that formulaic and ignore the pitch, like, don't bother me with those slides.
+
+Tell me about yourself. Tell me about your childhood. You know, like, You know, what motivates you? What what have you shown as mental nimbleness and incredible risk tolerance? And what are the attributes you'd actually look for?
+
+Steve, have you ever said no to Elon? Not on the investment side. Well, sort of. It follow on rounds. So we're an early stage fund.
+
+Right? Each of our funds was 200,000,000 in size, and so we can't really write meaningful checks when it's the third, fourth, fifth round. And so we will sometimes form SPVs when we can and let our LPs, you know, load up the boat, let's say, on SpaceX or XAI, which we've done, and a few other companies. But let me phrase it this way. We've invested in everything that he and his cousins have done this century.
+
+So everything from Everdream, the Wright brothers did. Bob was on their board, their first investor. SolarCity, DFJ was their first investor and largest shareholder. That was the cousins. You know, Elon was involved.
+
+He he had the idea for SolarCity, and then, of course, everything that he started, you know, this century. Can I ask you again? I'm gonna come back to where we were on the technology side, but, dude, why is your fund still 200,000,000? And so I... No offense.
+
+Like, you could fund this with your PayPal account. Like, why are you not raising multibillion dollar funds moving with these entrepreneurs, Elon namely, across stage? Why so small funds? Yeah. It's a great question.
+
+And when we founded FutureVet... We're called FutureVentures now, and this was in December 2018, January 2019 that we first started, there were just two of us, Mariana, my cofounder, and I. We left EFJ. We both worked there together. I hired her there.
+
+We really enjoyed working with each other more than anyone else I've ever worked with. And so we started this from just the two of us. So it started with team size. There's just two of us. So two of us cannot be doing early stage venture capital and have a billion dollar fund.
+
+Right? That's just... It's not compatible. So instead we said we wanna keep the team small and that we actually think smaller teams are more effective than larger teams. And, like, five to seven is the max you should ever have in a creative endeavor, be it a venture fund, a board of directors, a development team.
+
+There's actually some research on this. I can come back to that. So team size we knew of is upper bound. We really enjoyed two, maybe three people at most. When I started DFJ, there were just three of us.
+
+When we started Future Ventures, two of us was amazing. You don't have to schedule anything with two people. It's a dyad. Let's talk. No Monday partners meetings.
+
+We just have multiple meetings throughout the day as needed to move quickly and be more nimble. Okay. So team size. Then we discovered after being in business for a few years that 200,000,000 is a really magical size also because it's a relatively underserved niche in the market. There's a ton of 50,000,000 below seed funds.
+
+Tons of them. They're just like flies everywhere. They come and go. You don't even know they're coming and going. And then anyone with a modicum of success, could say, like ourselves, gets greedy, short term greedy, and raises billion dollar funds because you make the management fee every year regardless of performance.
+
+If you have a billion dollars, you're gonna make a lot of money. You're just gonna have a big salary, and that's tempting. But we wouldn't be doing early stage or we'd have to get a bigger team. We don't wanna do either. We wanna stay early stage and we wanna not have a big team.
+
+But then we also complete poverty. Back to your earlier question of when do you say no? We don't wanna invest in overpriced rounds. We invest in a company. We love it at some reasonable price per share.
+
+It's reasonable valuation. We might make a multiple. And then someone else is like, this is a $10,000,000,000 company. 10,000,000,000? Like, are you kidding me?
+
+In what world historically would, let's say, non AI company, just just as a lot of different, go from, like, seed round to 10,000,000,000 valuation? That's like, how is that going to work? And so we'd like to politely say, oh, we we have a small fund. We we can't write a check there. You know, that's hard for Andreessen, Sequoia, the...
+
+Coastal Ventures, really great firms. I love these firms. But everyone knows they have billions of dollars. And why are they not investing in this round? Oh, maybe they know something we don't know.
+
+So there's huge signaling value when they roll back from these overpriced large rounds. And so on a dollar weighted basis, most of their money goes in these late rounds at high prices. And we instead are trying to stick to finding the next great company at the early stage. You have every right to say, Harry, please do not be so rude. I...
+
+I'm one of the largest and biggest investors in SpaceX, which would be a very apt answer. But I don't think you're being ambitious enough on the fund side. Like, you could have a billion dollar fund for everyone listening. That's 800,000,000 investable, 400,000,000 each. Dude, that's $1,040,000,000 dollar checks in spaces that are very capital intensive, two to three a year.
+
+That's very logical to do that. Why am I wrong? So it has to do what motivates you. So if the goal is a short term greedy, no question. If the goal is to be long term greedy, maybe also.
+
+That's, by the way, what Goldman Sachs teaches their bankers, be long term greedy. Okay? The short term argument is quickly just one of, you know, as we... As I mentioned, asset collecting. You know, like, more assets you have under management, the more management fee you make and your salary is big.
+
+But, like, the flip of your argument is I don't need a big salary. That's not why I'm doing this. I have pledged everything to charity beyond a very small fixed amount for my kids. So it's like, it's not even for me or my descendants that I'm working. It's for learning.
+
+I love learning about the cutting edge of new technologies and where they're taking us. And frankly, something that's five to seven years down the line is just less exciting. It's like, obviously, I believe it's a totally different type of investing to pick winners in a race where there's already four or five racers that you could point at and be like, well, they're all in the race together. Right? And you try to pick out who executes best, who's got a slight advantage in their business model.
+
+You'd actually probably have to start running some spreadsheets and be like a banker to figure out what you're going to invest in. Or you just take wild swashbuckling risks by writing large checks in companies that don't need them. So the Maziosi Sun approach out of SoftBank. They just say, let's take a business that really should raise 10,000,000, and let's give them a 100. I mean, literally, that's their business And in many cases, up ruining the business they invest in, and in some cases, the entire sector.
+
+As a thought experiment, imagine you were a fiscally responsible WeWork competitor. Man, life has been tough for you, and they they exist, by the way. Someone who had the exact same business model but managed to grow the business from internal cash flows instead of a big check from Aziosi san, the entire sector got destroyed. Right? Same for vertical farming where SoftBank invested.
+
+Same for a whole bunch of sec... There's a Caterra company, bunch of, you know, new approaches to construction, We're literally... I have the point of view that if SoftBank invests, woah, that sector just got fucked. You better look to move somewhere else because they're just gonna ruin not just the company they invested in, but the entire sector. Now, I don't wanna be like that.
+
+That's not fun. Again, I don't think raising billions of dollars and investing with two people is really a strategy that works unless they radically change what we do. And we're like almost the public investors, like picking stocks, but they're in the private sector of like secondaries. I mean, why not buy secondaries and load up the boat on names that you like? Like, none of that is the venture capital I love.
+
+So, yes, I'm sticking to a boutique, niche, not scalable, which is what inherently what I'm saying, not scalable business model where I'll personally be learning, but I'll never be building an empire. Okay. I mean, here you... We're we're different, so I love humanity for different people. Empire building out of The UK, man.
+
+Like Dude, dude, you I want castles and moats. I want a big fucking moat, and I wanna catapult. Dude, if I was your kids, I would be like, dad, give me the money. That's a British approach. There's been many years of landed gentry and noblemen and lords where that was kind of the norm and like giving you your money was discouraged.
+
+Yeah. And we sit in 5 Hartford Street and we're douches. Yes, Absolutely. That is what happens. Is very...
+
+You know? So when I was... I was very fortunate in the nineties to start venture in a boom of the .com boom. Right? Like, couldn't imagine a better time to start.
+
+But most importantly, my classmates, people people that, you know, were early employees at Yahoo or founders of Yahoo and eBay and others. The ones who made a ridiculous amount of money in a matter of months, not years, generally didn't describe their success to their hard work and brilliance. It's kind of hard to make that argument. Instead, they kind of realized they got lucky. And, yes, took a risk.
+
+Yes, of course. But they don't come out saying, I better hoard that. I better keep that for the next generation so my kids don't have to do the same thing I had to do. I didn't have to, like, monopolize an, you know, an extraction industry for thirty years and do some dodgy business stuff to get where I am. Those kind of people wanna hoard their money.
+
+These people give it away. And that's, I think, essential to the social fabric of humanity not coming undone, this idea that that's the only counter to an ever accelerating witchboard gap. When we look at the landscape today, it's crazier than it's ever been. I struggle to know what to make of it, whether to play the game on the field, whether to not. I struggle to know whether this will all end in tears, and it's another 2020 You mean?
+
+Yeah. Can you just help me understand with the wisdom of three decades now? Yeah. How does this play out? Well, let me ask.
+
+Are you focused on enterprise software? No. I'm focused on finding incredible entrepreneurs and super flexible as to how I do that. Good answer. Because I could have asked different questions.
+
+I could have asked about cleantech a few years back, or I could have asked about... There have been waves of enterprise software. I could have talked about semiconductor investing when I first started because there was domain experts in chips. And then there was a decade or two where that was not a good investment sector. So the first answer, I think, is to be nimble and not be sector focused.
+
+And there's this was a long wave lesson. When I say long wave, meaning another way that I could reframe your question to make it interesting for some old dude like me to answer is, okay. What lessons did you learn over decades versus quarters? Quarter to quarter, or maybe we're learning the same lesson. And in this current era of unprecedented growth, maybe there are new lessons that need to be learned, but, you know, harking back to history.
+
+But what are some of these long lessons? Some of the long lessons so far have been the joy of team size, the brilliance in the long run of not having a sector focus. So that... That's where I wanna speak to. Things change.
+
+If we believe our own pudding, believe whatever we're selling, whatever is happening, there's gonna be never ending acceleration in the pace of change. Right? Moore's law keeps accelerating in the sense that it being on an exponential curve for a hundred and thirty years the way I like to look at it. It'll always feel like future shock even if you've been the one at the cutting edge of that change. It'll just keep feeling like things have changed.
+
+So what are things you can do? Well, don't lock into one sector because it might just become obsolete. Enterprise software as we knew it, all the skills people had on LTV over CAC ratios and all the crap that they like thought, okay, I have an analytical tool to analyze these businesses and then make decisions. That might all go out the window in an AI future. Your whole portfolio might go to bust.
+
+That's a systemic risk. So what I discovered by accident around nineteen ninety nine, two thousand, exiting.com investing, but not because I saw a crash coming. I promise you I did not see a crash coming. I thought it was just going to keep You know, Amazon would get bigger, eBay would get bigger, you know, Google would get bigger, but it was boring. It was also terribly boring.
+
+Every business plan I was seeing was a variant on some other business plan I'd already seen. And like, hey, who's changing the world here? What... Like, who cares if this one... And I remember gazelle.com was the thing that cracked the nut for me.
+
+Was, like, a website to just sell pantyhose on the Internet, and it got venture backing. Yeah. Gazelle.com got venture backing, and it was the fourth I had seen. I had seen four business plans to sell pantyhose. First, I don't like the idea of more pantyhose in the planet.
+
+Second, what are we getting... Like, really? This is a venture sector? So I switched to nanotech. Not a great sector.
+
+Some learnings from doing that, but it's about as different as you can get from .com and enterprise software. I'm like, how about just deep tech? And then that morphed into cleantech and got to where I am today, synthetic biology, yada yada yada. Okay. Deep tech today.
+
+But the algorithm I was using, the simple rule was to try to invest in things that are unlike anything I've seen before, yet adjacent to where I've been. So I try to leverage both my education, that PhD I referenced, the chip design I did at Hewlett Packard. I had some tech background. So unlike Sutter Hill, I'm like, how do I leverage my tech uniqueness? Things I've done that maybe no other venture for capitalists had done at the time to invest in anything.
+
+That's why I was one of the first investors in AI and chips specifically for AI in two thousand twelve to fourteen era when most venture firms didn't have AI as investment thesis at all. It was not on any website for a venture I shouldn't say any any that I was aware of. None of the majors. And so that rule, I'm coming... Come back to sector selection in a in a moment.
+
+Why does this all relate? Is I started doing that, and that naturally had me exiting the sector before it crashed. That's why I left the Internet, was because they were all looking the same. I'm looking for novelty. So that novelty seeking algorithm has me continually moving on to new sectors, expanding the frontiers of what I'm learning, and where I'm looking for new investments without resorting to the comfort of, oh, I'll just do chip investing.
+
+I'll just do AI right now because AI is hot. It would seem like that would be the obvious strategy. There was a time not too long ago when there were some venture capitalists saying, I'll do nothing but crypto because crypto is hot and, like, there's lots of crypto. I'll just do crypto. Where are they today?
+
+That's a rough spot to have that as your calling guard, your brand. All that anyone ever thinks of you is a crypto person. Well, good luck with that. So that was the mid level learning. Now here's the...
+
+I'm saving the best for last, the long term learning. I love it. I can do venture capital for thirty one years and not get bored. Cause if I was a crypto only investor, how long is that gonna last before you're like, fuck, I'm just gonna retire. This is boring as hell.
+
+The world doesn't need another crypto company. Or if you're investing in things that aren't helping people, like you invest in gambling or prediction markets, dare I say, or social media or, you know, vaping tools. I mean, like, yes, you can make money in vaping and gambling and exploiting human frailties, but you won't feel good about yourself. You know, there's something about perpetual lifelong learning, making the world a better place, and doing so at the frontier of technology. And as a geek, that's what I love.
+
+I love that, and I love the fact that thirty one years in, love it more than ever. You mentioned the background in chip design there and investing early twenty twelve, 2013, 2014. We have, you know, obviously, the mother load of NVIDIA faltering more than ever before. Steve, in five years' time, is NVIDIA stronger or is it weaker than it is today? Oh, good question.
+
+There was a time around '95, I think it was, '96 roughly, where PalmPilot, Palm was worth more than Nvidia plus Apple combined. Now that would have been one where would have told you, man, the research in motion, Palm, and then every consumer hardware company of the last forty years, I would say sell, sell, sell at your first opportunity. Every single one of them. Because I think it's the worst investment sector venture has ever dabbled in, and there's thousands of consumer hardware, thousands of consumer hardware companies that are venture backed. Put that aside.
+
+You asked about NVIDIA. So here's the challenge. I think the future is clearly moving to different architectures. So So when I look at this hundred and thirty year version of Moore's Law, I see the transitions that occurred from mechanical to relay to discrete transistors to semiconductors or integrated circuits as we know it. Then within that, from the CPU, like Intel, to the GPU, like NVIDIA, to custom chips that do AI better than any other, and, you know, Grok getting acquired.
+
+So there's a great example. NVIDIA didn't indigenously develop that product, but they acquired one and paid ridiculous amount of money for it. But they've got a ridiculous amount of money in in the currency of their stock. Right? Will they just acquire the next generation, which I think is gonna be analog?
+
+And, like, that could change everything. Like, if they're as smart, and and generally, you should bet that they are, and, you know, that any comp... That there's... Basically, one of the... I learned some...
+
+I think it was Bill Joy at Sun's. Assume there's more smart people outside your company than inside. What's your strategy? Don't assume you're the smartest. Don't assume I'm just gonna outwit these guys.
+
+So we can come back to how that applies to venture if you want. But for NVIDIA, they may be smart. They may acquire the things that would otherwise disrupt them. They may lock up proprietary... Like, think about ASML upstream.
+
+Like, there's all kinds of ways they can compete and make it hard for a new entrant, and they do throughout the entire ecosystem of chemicals that are used in photoresist. Know, there's a whole bunch of stuff where, like, you know, they can just make it hard for new entrants. Every mature business does this. So as the king of the hill, I can't point my finger at exactly what they'll do. Regulatory capture, shenanigans in Washington, new regulations on who knows what, you know, Chinese export rules that makes it hard for China to build these chips in competition.
+
+Because, like, you might say, where would the competition come from? For example, when I was doing deal... Diligence on... I won't say which company, but a a new chip company we did not invest in but came really close. I spoke to all their customer references they provided, and every one of their customer references said, we would not buy product from this chip company, which I thought was kinda unusual.
+
+These are the names they gave me. Because in one case, for example, we're, you know, NeoCloud, and if we bought or even sampled those chips, I'm pretty sure we wouldn't get an allocation of the latest NVIDIA chips. You know, it's not written. It hasn't even been explicitly told to us, but we wouldn't take a chance on a new chip because, ugh, you know, we might not get the chips we desperately need from NVIDIA. They might look badly on someone who's not loyal, if you will, and is beating the drum.
+
+It's like, holy fuck. You know, Oracle did take that chance and made some bets on these kinds of new companies. We'll see if they get the allocation. We'll see if it plays out. But that's like one of many ways that a mature company can be said, I just don't want to get involved with.
+
+Like, I want to look at the next thing. Like, how do we make, for example, an analog chip that you can stack vertically in three dimensions that consumes as little power as the brain does in terms of tens of watts, not megawatts, you know, for a data center and and radically changes the compute substrate. And yes, maybe NVIDIA ends up buying it, but it's just more fun to try to push that ball forward than to decide, am I or am I not gonna invest in NVIDIA? If we look at that then and project forward, we've seen people at Etch. We've seen Fractile.
+
+We have the already public cerebris. Do we see the specialization of chips in the way that venture funding and the public cerebris would suggest? Oh, yeah. There's been a whole handful. So since 2014 Nirvana, which I was on the board of and was acquired by Intel, we saw in about the year or two afterwards, so around 2016 onward, scores of companies that had the same idea.
+
+And theirs was the simple idea. It's like, oh, a custom chip to do neural nets. And it turns out they all had the same fundamental mathematical operation at their core, which is called matrix multiply and add or METML. You basically have a matrix, meaning a two by two grid of numbers in memory, and you need to multiply them all together and add up the results. So multiply and add, multiply and add.
+
+How hard is that? Right? And some people had little insights algorithmically like, oh, does it have to be a 32 bit floating point number? Could it be an eight bit integer? Could it go as far as a single bit like XNor or company Apple bot?
+
+There's a spectrum of, you know, what is the numerical representation internal to the chip? Fine. But they all had the following ideas. Okay. What are we gonna do?
+
+A lot of memory on chip. That's important. Let's have distributed memory, not like go to one big memory chip, but have it all around. We have, you know, matrix multiply and add, end memory everywhere, and then a lot of interconnect because just like the brain, it's memory and interconnect limited. So let's borrow from the datacom industry and have a switch fabric on chips.
+
+So we have local memory, distributed memory, a lot of the same compute, which does 99% of all AI and boom, and they all had the same idea. They all... And so like Cerebras was like one that went off on a slightly different tangent to just say, let's make the biggest motherfucking ship anyone's ever... Excuse my French. Speaking of the French again, let's make it wafer scale, which has provably been a bad idea in the past, but they had some ideas of let's...
+
+Maybe we can make that work. Right? But that's a small idea. All of these are small ideas. What Grock did, small idea.
+
+There have been some more recent ones that come to mind where you're like, they're really trying to radically solve the memory bottleneck or the interconnect bottleneck. But frankly, to do a radical change to say like, okay, how do you get a 100 x? How do you get a thousand x improvement? I think you have to do something pretty radical, like go to analog computing, or just as a teaser, you can do a matrix multiply and add an eight bit precision, so eight bits of resolution, in a single transistor. So what happens to all the chip companies like the ones I mentioned who are just raising at insane prices with no product in a lot of cases, and it just feels like we're getting away from ourselves?
+
+What happens in that case? A lot of pain and suffering. Is it? I think the pattern will continue to play out of feast and famine. Somebody gets lucky.
+
+Who knows how? You know, like, you look at some of these acquisitions, you know, like Scale AI or maybe even Grok by Nvidia and be like, how did that company persuade the acquirer to pay the amount they paid? You know, like, a lot. I don't know. Actually, I don't know how they did that in those particular instances.
+
+Does every company not just build their own? You see Anthropic building their own. You see Halakino from OpenAI. Amazon, Google, obviously, TPUs. DeepSeek in China building their own.
+
+Tessa as well. Does everyone just build their own? The large companies will. Because that's what I'm saying. It's kind of a commodity idea.
+
+Now there used to be, and reasonably so, a barrier around capital intensity. If you were delusionally, you might think you'd get to market with 30,000,000 of capital. That was when I first invested in Nirvana. Was delusional. You then learn it takes closer to a 100,000,000.
+
+I've been delusional many times, by the way, the Tesla included, on, like, thinking it would cost an order of magnitude less to get to market than it did. And I probably wouldn't have invested if I had perfect information about how much it actually cost to build an automotive company. But thank God I did not know that. Anyway, you know, it used to be that a $100,000,000 didn't come easily. Right?
+
+Especially the most venture capitalists don't understand the sector. So how do you persuade someone before AI's had a boom to invest a $100,000,000 into something where you won't know if you have a hit product to even invest? That's the worst. Right? When you have latent confirmation of whether this is a good idea.
+
+This is why video games are a crappy business. You don't know if you built the game, whether it's any good. Historically, Oll's been a crappy business. It was very hard in the early two thousands and in the late nineties to raise a semiconductor company capital. Because, like, as an early stage investor, I was gung ho.
+
+I did invest in a handful. Couldn't get that series c. You know? Couldn't get the growth round. You don't yet have revenue, and none of the banker type, later stage investors were technical enough to even think, AI, what are you talking about?
+
+Like, no. Yeah. It was pretty sad. I historically avoided capital intensive businesses because I didn't think any late stage investors would invest in the kind of stuff that I saw potential in. And thank God Tesla and SpaceX broke through.
+
+And by the way, let me give you a little checkbox that you might find interesting. SpaceX, kind of obvious in retrospect, maybe. I'm not so sure. 2008, 2009 when Founders Fund and and DFJ first invested and I joined the board, there were not many space investments. Even through success of Falcon one and Falcon nine, it wasn't until 2015 that a corporate investor, Google, invested $900,000,000 and then a weird banker like Fidelity put in a 100,000,000.
+
+So the billion dollar round that SpaceX raised in 2015 was far and away the biggest. The next biggest was that same year Planet Labs. I on the board of Planet Labs at the time raising a 100,000,000. No one ever seen that in space before. In fact, that pair of funding exceeded all venture investment in space as a sector throughout all of history combined times two.
+
+It was like nothing. And then and then every year, billions of dollars in space, back to my earlier comment about, like, 300 new venture capitalists, the gates opened. But strangely, it took, I think, that late stage investment, Fidelity and Google, to be like... For the earlier stage investors to say, shit, the whole stack of investors, the way to public markets with Fidelity representing the public market investor, think space is a sector? Okay, great.
+
+Let's pile into something. Rockets. We'll build a rocket too. And 200 rocket companies were started. None of which I would choose to invest in with perfect hindsight, by the way.
+
+This is back to the, like, the consumer electronics point that I was making. I would not choose to invest in any of them with perfect hindsight to say, I'd like the series a round of that one. There's not one. It's kinda crazy. Did you ever doubt SpaceX?
+
+You can say it now, and I I don't mean doubt Elon, but, like, there's a time when you're like, just don't know if he can raise it. You could believe in him. No. I've I've had doubts on some of the future audacious claims that Elon's made, but not SpaceX. So it's not as if I'm completely blind to critical thinking, but there hasn't been...
+
+And I'm thinking back to make sure I'm honest with myself. Like, oh, shit. We're fucked. Or this won't work. So what have been some of the big, boldish...
+
+Rocket reusability. Huge one. No one else thought it would work. Absolutely believed it would work. In fact, we had data that it was working beautifully before anyone else believed it because when you're bringing the rocket back over the ocean, it blows up over and over again.
+
+You have good telemetry on exactly how precise was your control algorithm. You know, you're gimbaling the motor, you're coming in. No one knows this from the outside world, but it was working beautifully before they actually provably landed it on land and on a boat. They're like, oh shit, it worked. There it is.
+
+You know, the proof's in the body. Or like this most recent Starship catch that had everyone super excited. Oh my god. They caught the upper stage. Yes.
+
+But no one believed them last time when they said, had there been a tower out there in the ocean, we would have caught it last time too. We just brought it in over the ocean and measured the results, and we were to the centimeter precision we needed to get this working. Starlink was not a founding idea when we first invested. That came later. I was deeply involved with its genesis, almost invested in a startup company that was gonna be us at DFJ and SpaceX investing in this concept of Starlink as a standalone business outside of SpaceX, and that morphed to being an internal project instead.
+
+Believed in it. Absolutely. And then that's... That... There's another whole leap of faith.
+
+People might be like, what? You know, Internet from space. You know? Just like the orbital data centers today. There's the most recent example.
+
+Every single time Elon does something amazing, most incumbents say it can't be done. Oh, by the way, same thing at Tesla. No one's gonna want an electric car. Full autonomy with cameras only is never gonna work. Never gonna work, you know, is what all the other companies are screaming.
+
+And lo and behold, even after it's working, they still say it's never gonna work. It's kinda crazy. How would you respond to the statement that Elon is right on prediction but wrong on timeline? He can be off on timeline, but that is a small error compared to being wrong on the bet. A much bigger mistake is to think something's not possible and completely lose your business because of it.
+
+So think of SpaceX's competitors in The US and Europe who don't have a product, like the United National Alliance does not even have a product in their pipeline to be relevant. That's a bad place to be. Can you imagine, like, imagine a software analogy? Imagine Oracle faces some new cloud upstart like salesforce.com and says, oh, shit. Cloud computing?
+
+Really don't think that'll work. And if it does work, we're gonna have to go out of business. And the government's gonna have to give us billions of dollars or we just go out of business because cloud computing never gonna work. But if it did... And that's that's...
+
+Like, wow. Same with the automotive sector with EVs and autonomy. Like, wow. We're just gonna go out of business. We're gonna shut down manufacturing in Germany as Mercedes.
+
+You know, it's just sad. Okay. So there's some reasons for this, but I think, Elon, on timing, it's difficult to predict when you're the first to do something exactly when everything will line up. Being in the same, you know, within a year or two is incredible for something that's going to be history defining. We're like literally history books we've written about these accomplishments.
+
+And you're off by a year or two, how irrelevant is that compared to is it possible or not possible? And relatedly, is it the inevitable future where if it's possible, that's the way everyone has to go? So for example, all vehicles will be electric. All vehicles will be fully autonomous. There is zero chance, in my opinion, that's not a true statement.
+
+Now, how long? I can't tell you. Is it ten years or a hundred years? A hundred would be crazy, but like think out a hundred years. How would you possibly have enough...
+
+Like humans driving vehicles at high speed? No, you won't. That won't be allowed on roads. So catching that inevitable future, chaining back to the present, saying to make that future happen, we have to solve problem x, y, and z. Let's put all our energy into that like reusable rockets.
+
+Like launch will never be affordable if you throw the rocket away after we reach launch. It's kinda obvious now. And if it's possible to get a fully reusable rocket, it dominates all other strategies and makes them all obsolete. Should we play a game? Okay.
+
+Which is data centers in space. Bull case, bear case. This is the investment committee for this project. Okay. The bull case, I like optimism.
+
+Hit me with the bull case. What could this be if it works? It's hard to get more bullish than Elon on this particular point where it becomes cost dominant, you know, by 20 or so, meaning it's just better to do this on the margin than anywhere on earth within that timeframe. Is he long by a year or two? Maybe it's 2032.
+
+But if that's the ultimate endpoint where because of water usage, permitting, the fact that the upsides of space, by the way, 20 fourseven sun, you don't need storage, you don't need seasonal adjustments. On Earth, believe solar and storage is the ultimate solution everywhere, but the storage is the cost conundrum right now. That suddenly scales to... You're talking about terawatts per year being deployed on a scale that you can't imagine here. You don't have the regulatory problems.
+
+You don't have the same taxation regime. In terms of local... It's not local. It's... You know, there's...
+
+Back to... There's no NIMBY in space. It really is a glorious architecture. That's just the first step to then, you know, a railgun on the moon where you use the abundant silica, alumina, and materials that make solar cells. There's, like, lots of it on the moon.
+
+By the way, there's not much carbon in terms of living on the moon, in terms of making humans. How do you make a million humans with the carbon that's there? It's measured in parts per million. Nevertheless, lots of stuff remaining solar cells. So robotically built solar panels that you launch in a rail gun.
+
+The rail gun doesn't have to aim because it's physically tidally locked, the moon and the earth, such that you just launch it into low Earth orbit, which by the way is 25 times cheaper than taking it from the Earth's surface. So imagine you have a solar panel and you want to get it into low Earth orbit, around Earth, close to Earth. You can launch from Earth or you can launch from the moon. 25 times cheaper to launch it from the because of gravity and and the atmosphere. So you start building massive data centers.
+
+You then expand outward in a sun orbital plane. This is the, you know, the beginnings of what could be a Dyson sphere. And you have a computronium sphere around the sun. It could be a ring to start. And it so dominates, of like like Elon keeps pointing out in a way that I think is lost maybe on some listeners, that Jupiter is, you know, the vast majority of matter in our solar system and the sun just, you know, dominates everything by some enormous percentage.
+
+Gosh, how little we are on earth. You know, even if we used all earth's surface for computing, it would be like a fraction of what we could do out in space. And people like, I don't get it. That breaks my brain. But that's the big idea is that it's...
+
+You're not held back by terrestrial constraints on energy, which you asked about, on regulatory capture, which we spoke about. You know, no France in space. I don't know why I think that's so funny. I I think this show this show is gonna get and figurative both. It's like both literally and figuratively.
+
+You you know when content pieces get banned in countries, like they're offensive to the country? This show is gonna get, like, a national ban from You... Exactly. I mean, for those who don't know, you're based in Europe, so I'd say it's especially cheeky for you to say things like there aren't any entrepreneurs worth their salt in France because, like, in theory, that's your playground for investment potential. Okay.
+
+We've got the bull case there. Love that. It is quite mind expanding. Like, you you actually have to kinda step back and go, woah. What's the bear case?
+
+Like, why wouldn't this work? So there could be things like it doesn't work as imagined, and then there could be things like the assumption that it's economically better doesn't happen. And that could be competitive activities on earth. So imagine abundant nuclear fusion becomes available on a much more rapid time frame than currently estimated. And we have two investments in fusion.
+
+So, you know, we're definitely playing that angle as well. As well as subcritical fission. We... You know, anything that doesn't involve the NRC as a regulatory body because that is the kiss of death for innovation and entrepreneurship. Kinda like being in France.
+
+Same for FAA, by the way. Anything... We don't invest anything in flies. If it flies, drone, human, anything, we won't invest because the FAA is involved, and then it's just like, oh god. Seven years of hell.
+
+But back to our topic. So imagine something unlocks abundant energy on Earth. There might be a period of time, I don't know how long, where that just becomes easier. It's kind of a weird hedge of sorts in SpaceX's case to say, what if the tide actually goes the other way on domestic data centers, and everyone starts bidding for them in their local community and begging for them to come to town because the data becomes known that Memphis made the higher tax receipts than ever in their history. Oh, other communities based on, you know, new contracts on power...
+
+Local power general, bring your own power and such, put a fusion plant next to a data center and actually increase energy supply in the region and lower energy prices for consumers. And everything is better, and, like, imagine that becomes known. Then you might say the nimbyism flips to incentives, which you normally would expect to see in industrial development to say, hey, build your data centers here. I mean, I noticed that the president of South Africa came just two weeks ago throughout Silicon Valley to beg people to build data centers in South Africa. Could be the beginning of a trend.
+
+And then maybe you have a period of time. Imagine it was subsidized. Imagine someone wakes up like France and says, fuck. We have nuclear reactors. Let's just put data center next to every one of them and build, like, twice as many nuclear reactors because, like, Germany's not doing it, then we're gonna make this a point of differentiation.
+
+If if they woke up one day and decided to become builders, that could create an interesting company. Now here's the hedge. SpaceX, in particular, would be like, okay. Great. Let's build some more data centers.
+
+We know how to do that really well. That's our core competency here on Earth. So, you know, it's like... It's not obvious that that is bad for SpaceX, but it might be bad for the or the timing of orbital data centers taking over to terawatts like we were talking about. You know, does it wait till you got the railgun on the moon?
+
+I was listening to the show, as I mentioned at the very beginning, on my Peloton last night, and you said another thing that struck me. He said, I'm not sure I put OpenAI in the likely survivor list. Yeah. Okay. Puzzledging.
+
+Why? The reason I'm hesitating is it's an answer I don't like to say publicly, but it comes back to people as opposed to product. And one of the investment theses that we love, so I'll generalize a bit and then then I'll try to answer your question, is rather than invest in a given technology, a given patent, a given accomplishment, we try and invest in a company that appears to have a process advantage. Like, they're more innovative over time. They're moving more quickly.
+
+So part of the context also is you look at the slope of Grok's progress versus other models or certainly Anthropic versus OpenAI, and you say, it doesn't matter in any given battle where they are. It's like how rapidly they are improving. And this is one of reasons I thought Google was a sleeper. Like, I put them in my top three list of future companies that matter in superintelligence and maybe not be on everyone's shortlist of top three. And if I had to knock someone off the list, I was like, okay.
+
+This is the context. Like, okay. Someone's off the list, because I didn't grow up with space, Google, we can get into why in a moment, and then throw up, know, current bell of the ball in some... By some metrics. What's this opening eye thing?
+
+Why wouldn't it... It's just... So one would be just like track record of progress. This... You know, being at it for the longest, you would expect them to be the first.
+
+If they're not, there's someone else going like this and passing them. But then there's also just the character of its leader. And that's where I hesitate and don't like talking shop. But I just wouldn't wanna work for such a person. I happen to know a couple of startups, one of...
+
+Almost negotiated an acquisition and one of which did get acquired, where I just saw dishonest behavior personally. The audio was recorded. There's no doubt. I can go back and listen to it again. It's like, yep.
+
+You just said x and then didn't do it. And really smart people I know leaving OpenAI and walking away from $50,000,000 a year salaries in compensation to go join Anthropic. I'm like, that's not a good sign. But you can understand why I hesitate because, like, you know, we... Yes.
+
+We... We're we're shareholders because they acquired one of our companies, but we're not investors. And I generally, until just now, have had a rule of thumb never to talk shit shit about companies I've not invested No. I I totally get that. You know, we're not a traditional house in terms of pressing.
+
+But tell me why you hate Sam Walton. I'm joking. No. No. No.
+
+Let me just say I know so many people who've had bad experiences on the ethics side. We don't need to dig deeper there. But when you mentioned the the ones that you mentioned, which is Grok, Google, Anthropic, I was also like, woah, Steve. What happened to Zuck? Zuck's compute buying was praktian.
+
+Muse is crushing. Why are you leaving Zuck and Meta off the list? Well, right. Because they're even worse. So no engineer worth their salt would wanna go work for Meta.
+
+Because at least with SpaceX, if you're not on the AI team, you're doing really cool shit, and you feel good about what you're doing, and your parents appreciate that you're working for that company. You say, I'm working for Instagram slash Meta. Oh, yeah. On some other AI thing, but I'm working for the company that sadly is the single largest channel for child trafficking on Earth, Instagram. They know it, and they don't fix it.
+
+And it's quite simply, they allow adults to slip into direct message channels with young people, and they get recruited to... Internationally. So Marichi, this comp... The nonprofit that helps rescue, basically, sex slaves around the world, without hesitation, points to Meta as the single biggest problem they face. That's not a company I'd ever wanna work for, and the fact that they're not fixing that is...
+
+Says a lot. They have a CEO who thought Meta was a thing, the metaverse. What? You know, who acquired Scale AI. What?
+
+Like, buffoonery at the top in terms of what technology futures are. Instead of saying, oh, we're gonna make... Contrast. Humanity's in the multiplanetary. Aspirational.
+
+We're going to have data centers in space. Really mind bending. We're gonna explore the final frontier. Wow. I can get behind that.
+
+Like, we're gonna, like, go inward and, like, create this dystopian metaverse where we're all, you know, video conferencing with our headsets on, like... And the hardware is clearly not ready for prime time and, like, everyone knows the hardware is not ready for that. Like, who wants to work for a company where your boss just renamed it over the VR world? Like, no. So they lose talent like crazy.
+
+Google has been poaching back. So those folks who have gotten the meta, a ton of them will come back to Google. Again, would you work for Meta? They're offering you a million dollar salary, and let's say Anthropics offering you 750,000 a year and some options in both. Do you know what?
+
+I'm sorry, Steve. I would be... I'm not being difficult. It would depend. No.
+
+Would depend. If if if it's Elon, of course, like, every every... Especially... Sorry. It's...
+
+But, like, every entrepreneur, just Elon is Elon. Sure. But if it's like Dario, and, like, I'm speaking to some middle manager wrong comparison. Okay. So let's say SpaceX.
+
+Let's say you're SpaceX or Meta, and you're not gonna work on space. You're gonna work on AI. But outside of, like, Elon and the cool shit that, you know, SpaceX and and Grok does, Am I that jacked about joining OpenAI's fintech team or their health care team? Maybe their health care team because of the impact, but not really. Meta and Zuck, maybe.
+
+And, again, I I like to have a discussion. You could argue that actually Scales acquisition was incredibly prescient because he bought a second cofounder in Alex Wang, who's now leading Muse incredibly efficiently as, like, the the primary AI partner to consumers in America. He did. That was an argument for why he paid as much as he did. You could argue, is that someone that you would want as your cofounder?
+
+I didn't ask that. Yeah. So this is why something... These these nontechnical founders sometimes have a really hard time recognizing talent. Like, was Jan Lecun a gem in the company that he shouldn't let go of?
+
+Debatable. But these are the kinds of people he surrounded himself with, and then it hasn't worked out. Why Google so long? Because a lot of people are like, oh, the talent leaves Google. Who wants to work at Google now?
+
+They want Anthropic and OpenAir. Why Google long? They're executing remarkably well. And that slope. Right?
+
+So they had a late start, I think, because of the inevitable dilemma, the innovator's dilemma of sorts or the incumbent's dilemma, I gotta be a better phrase, of a large company who's dominant in the market being never the one who catalyzes a disruption of the core business. What I'm referring to is search. You know, the transformer paper comes out of Google. Their biggest wish after it was published is they could just put that genie back in the bottle and forget anyone ever saw it. That was actually their top hope, but obviously an impossible one.
+
+And the reason is they have to make this major transition in their business model from like, we don't use Google. None of us use Google anymore like we used to. Right? We get answers. We don't get links.
+
+The entire AdSense foundational business model for which they are the global leader is now shifting. They didn't want to catalyze that shift any earlier than it had to. And when OpenAI comes out, they had to, right? So they're playing catch up. But boy, they playing catch up.
+
+Right? And they have some amazing talent. And some of that is elements of personality. I mean, smart people hiring other smart people. The DeepMind acquisition, brilliant for them.
+
+So unlike Scale AI, I think DeepMind was a brilliant, perhaps one of the best acquisitions ever and largely perceived to be a high price at the time. But wow, in retrospect. Isn't that wild? 400,000,000 at the time with Demis. I mean, it's like, woah.
+
+I remember that being bought. Exactly. So, yeah, I look at the pace of progress, and they have this interesting flywheel... Data flywheel of distribution, which is they're getting a lot of usage by people and feedback. Right?
+
+So you think about where's OpenAI? Yes. Because they were earlier at Jat GPT and people are using it, that's its own self fulfilling thing. SpaceX has Twitter and lots of usage of Grok in that context to get data and also what people are writing. So instead of scraping Reddit, you know, you've got, like, the global conversation happening on x.
+
+Meta has no... You know, social media. They don't have much. And that data flywheel can be really viable. As as an example, I just love this example.
+
+It's one of the only clear ones out there, and it's in physical AI, which is due to some luckybrilliant moves by Tesla, but initially lucky. They collect more data on autonomous driving every week than Waymo has in its entire history. Dramatically, how many miles of data? And the and the brilliant predecessor move was maybe a byproduct of Elon being early in his predictions of when fully autonomous driving would happen, that all of the Teslas have had the cameras for many years now that you need for autonomous driving, and they're all collecting data whether or not they're autonomous driving cars, whether or not the customer bought it. And then he kept saying it's coming.
+
+It's coming. It's coming. So that was one, equipping all the cars. Two, not going down the radar and LiDAR path, which means it was not crazy expensive to have. It's just cameras.
+
+And so that's really cheap to put on all the cars, and all those cars are collecting data. So I remember an example of, like, there was a time when a bicycle on a bike rack in the back of an RV suddenly freaked out the system and slammed the brakes because, like, out of nowhere, there's a bike clearly, horizontally, right in front of me, but it's on the back of an RV. So they're like, okay. Let's get, you know, thousands of hours of bikes on the backs of vehicles and make sure we don't make that mistake again. Boom.
+
+Done. Steve, which is more true? Tesla is dramatically undervalued or way more is dramatically overvalued given what you just said? Well, it can't speak to Tesla even though I know which way I'd answer the question. I'll answer the other, and can guess what I'd say about Tesla because I can't speak about a public company.
+
+But Waymo, I think, is perhaps a bit overvalued in that they're gonna, at some point, realize that that whole sensor stack is an albatross. It's a it's a enormous bet, by the way, once again, where it's Tesla versus everyone else, that cameras alone are sufficient. And Elon's leap of faith was a one eyed human can drive a car. And the one eye is kind of interesting because you don't actually need stereo vision. You need integration over time.
+
+So they actually do video analysis, not still image analysis. So a one eyed human tells depth perception by movement, so can the car. Okay. Let's have a lot of monoculars. And so the human looks in mirrors.
+
+We'll simpler it instead of a pivoting eye, we'll just put eyes pointing in all directions. Boom. Okay. So we're now superhuman already in driving off a simple stack like that. None of the radar, none of the LiDAR.
+
+You look at those Waymo's. You're like, that's a lot of cost per vehicle, and it's custom versus just your fleet. If any customer, you know, with the hardware force stack wants to suddenly have a cyber taxi experience and offer their vehicle for monetization, they can turn that on in the future. It's not expensive. It's built into low cost cars.
+
+Yeah. So that's why I think Waymo's... Daring to say, I sometimes feel like that movie Sixth Sense, I can see dead companies, and they don't still know they're dead yet. So, like, United Launch Alliance in America. Most automotive companies in Europe, I know.
+
+The automotive sector in Europe Come on, Steve. I don't want to lose the German market too. Okay? We killed France. We can't kill the German market.
+
+We'll have no one in Europe listen. But, like, the the the reaction, by the way, when comes... Like like... And it's all companies, Apple, Google, innovative companies do not lead disruptive change in their core business. And if your core business was internal combustion engine cars and trucks like Daimler, you're not gonna lead.
+
+Even though they had a front row seat, they believed in it enough to invest in Tesla and save Tesla in a dark hour and requires Elon to be CEO, which is a fascinating little footnote in their term sheet. All that. Yet, they didn't believe enough to do it themselves. And now they're saying we're not gonna build cars in Germany. We're not gonna invest in our factories rather in Germany anymore.
+
+Like Speaking of kind of seeing bodies before we move to a quick fight, I just wanna talk about one thing that I'm just really nervous about, Steve, and I I want your wisdom. I'm really nervous about the vulnerabilities we're seeing in some of our most critical infrastructure, the cyber attacks that are happening so visibly. Am I right to be as nervous as I am? How does this play out? What do you think?
+
+So the positive case would be there aren't that many core infrastructure elements that are still reliant on RSA 2048. It has been long the case in the military, financial institutions, and others, and with elliptic curve and other techniques. And so a related question would be, do they simultaneously crack all the mathematical asymmetries that underlie public e cryptography? The idea that there's a mathematical one way function. You know, multiplying numbers is easier than factoring primes.
+
+You know, doing the elliptic curve, much more complicated to explain, but it's... The math goes in one direction more easily than the First, it's not obvious that there's a solution. In other words, it it had been the leap of faith of the cryptography community that no one would figure out how to make those symmetric. And maybe that's right, that even the smartest of smart people slash AIs would ever figure this out. Maybe.
+
+But maybe, like, elliptic curve, you know, is uncrackable. They used to think quantum computing was the threat, not AI. That, like, a quantum computer will... Because it can, with this thing called Shor's algorithm, can, in fact, factor integers very quickly. And it is an algorithmic warpage of what we assume is possible with classical computers, but those haven't come yet.
+
+But we know they're coming. We know they're coming long enough that we've kind of reduced our dependency. So that's one little key key argument. The second, maybe easier to understand, is that there are a lot of defensive modalities quickly coming up. You know, pattern detection of folks trying to sneak through basically human vulnerabilities.
+
+You know, a lot of the problems that occurred have a human in the mix, that massive, you know, Binance crash that occurred. You know, if there hadn't been an inside employee in the mix, that would have been a lot harder. How do you solve those things using AI to detect anomalies better and more quickly? That can actually be defensive modalities that come up very quickly. Certainly, to the extent the white hats, meaning the good people are testing historical things, finding a problem with PHP and fixing it before it's taken...
+
+So far so far so good. What I do worry about now on the other side is just the sheer harm that could be done with mediocre AI in human cooption propaganda warfare. Whether TikTok is a channel, whether... Back to Meta and Instagram, the ability to manipulate mass opinion, you know, data centers are bad. They use water consumption.
+
+This is a CCP funded effort. Like, what better way to take down the American economy than have its own people tear it down from inside? Like, it's just so easy. And what they do with AI is test what works better, AB testing, like all the modern techniques, but coming up with rich visual content and other things that appeal to young generation to spread a message that serves their needs. You know, North Korea and Russia are doing the same.
+
+So I do worry that we're gonna have a lot of political rife and disruption, social fabric of cohesion and community unraveling, and a political social disaster of sorts. I worry about more than let's say, oh, the utilities went down or, you know, you know, some bank got hacked. I worry about that because there are fewer people working on it. It's not like the jurisdiction of any one entity to combat this and to shut it down. And when we don't shut down TikTok, the way...
+
+I mean, like, in China, they're smart. They're like, fuck. You know, Facebook's not gonna run-in China. We're not gonna let you bring that propaganda into our country. Are you kidding me?
+
+Yet we let them do it to us. Final final one for a quick first. Just like, how does the Democrat administration change our jobs most meaningfully in technology? Well, they'll they'll try to, you know, make America France again or The UK again. I mean, like, yeah.
+
+They're like... They look over there, and I don't know what they see in the role model of sliding into socialism and open borders, but, like, they're gonna try to do that. And and so the best we can hope for, I think, as investors is, like, hopefully, they just fail to do anything because they probably won't do anything positive. And this is my cynical view of government in general and and and sadly, many NGOs that become large. They don't actually promote the thing they were founded to promote.
+
+They become self perpetuating entities, and they just want to increase their power and scope of control. And then, like, who is our constituent? Whether you're talking about teacher unions versus teachers and students, you know, is it... Are they helping the teachers? Are they helping the union?
+
+Whether it's a government saying, I want to tax more and spend more, is that because I care about the people we're spending on and the and the social programs, or it's just like, I like to have a big budget? It's just sad reality that bureaucracies self propagate and become sclerotic, and you have to sort of go off world to get things done quite literally and certainly out of out of France. Right. We're gonna do a quick fire before we actually get arrested for the France comments. This is gonna be Can you track listeners in France?
+
+Of course you can. Get back to me in a couple months and just say, how do we do France versus rest of world? My dear friend, you'll see it in the comments section. You won't... I want not just the loudest complainer out of France.
+
+I wanna know, did French people listen to this? Oh, a 100%. By the way, I think they will because they they like to moan so much that they'll be agreeing with this. Okay. We're doing a quick fire.
+
+What have you changed your mind on most in the last twelve months? It was probably something about my own social emotional learning. So just as a quick aside, I've always remember I said I like to learn in perpetuity. My wife really woke me up one day with the, if that's true, why not unlike your own personal self development? And I went to the Hoffman program, did some psychedelic therapy at one point and realized that there's this really big unlock that can occur.
+
+And this may have been in the last maybe twenty four months. If you accept the fact that you can improve everything, your morality, you can improve who you are as a person, you can improve how you interact with others, you can improve your social emotional everything, your empathy. If that's improvable and you could learn in that domain, one implication is don't take as an insult that in a given moment you're not great, because you're not saying you're a bad person. You're saying you got work to do. You could become a better person.
+
+And when you look back in time at some things you regret in your past, you don't have to own that as your identity, like mistakes I've made in my past and my personal life. That's not who I am today. I'm continuous with that person. I see how I got from there to where I am today, and I hope to be better still. And that has been remarkably big unlock personally that I hope ripples through the business side.
+
+There are business people who say, wow, like I can relate to you in a way I never could before. People that I work with day to day, you seem to have changed so much for the better, but it's not visible to the outside world. You have to be in a conversation to see it. Was Hoffman amazing? Yeah.
+
+Highly recommend. It's a week long retreat for those who don't know. No phones. You revert to your childlike state and you only get addressed by your childhood name. Like, what was the nickname your parents used when you were, like, three?
+
+In the entire week, I was boopoo loopoo. No one knew me as Steve. No one knew I was a venture capitalist. They knew me as boopoo loopoo. And, oh, boy, was this healing.
+
+Like, they actually liked who I was, not what I projected. The true me, they wanted to talk to me, not my accomplishments. And that was my core issue that I was wrestling with. I've had so many people say how life changing it is. Who's the best board member you've sat on a board with and why?
+
+Antonio Gracias. Notice I didn't pause on that one. Why? So from Valor, he's a later stage investor, was on the board of Tesla, and kinda like learning from Sutter Hill, like, here's someone who does the job, the art of business so perfectly in a way I don't. I've watched with awe and admiration how they roll out their sleeves, get in the trenches as operating managers because their origin was in investing in industrial businesses, like metal shops and and munitions manufacturers or whatever it might be.
+
+People building shit, like the opposite of normal venture. And then taking that to companies like Tesla who are software centric at the core, same for SpaceX, but they're building stuff. And when they're having trouble with the stuff, like the robots are getting all bunked up and they're like, they're too close together or whatever it might be. They like literally spend weeks on the factory floor with management, special ops, reengineering manufacturing, reengineering the Salesforce and compensation system for the sales team at Tesla. This is long enough ago that it's not inside information.
+
+Incredible. I, like, would want to have them at my side on any deep tech company I've invested more than any other group. What does no one see about Elon that you think they should know? So the thing I was gonna say is his... The sincerity of his intentions.
+
+Having his heart on his sleeve, openly saying what probably most leaders wouldn't say when it's true and important. Like like, I remember there was a investor call for Tesla when I was on the board where he's sort of just walking through the, yep. If we hit our own plan for cars and how many we're gonna ship, then we need more batteries than are currently made on Earth. And, obviously, that's impossible, so we have to build this thing our own batteries. Like, we need to build the biggest battery plant ever conceived.
+
+That had not been funded. There was no source of capital for building such a thing, and you basically admit to the world that if we don't build this thing, we can't hit our own plan for cars. Who says that before you wind up the money and there's building the factory? He's like, quietly, like, okay. Let's go build the factory.
+
+And so they've been in bunch of these kinds of statements. So when people think he's either being duplicitous or has an ulterior motive or... In the agenda, no. Absolutely not. He deeply cares about the people, the mission, and the accomplishments that each company is setting out to achieve, that is sincere.
+
+That's the thing I would would add to what people know about him. And I think he's the greatest hit of the American dream. Steve Jobs was great, but, like, look at the number of industries, how diverse they are, that he has radically restructured where they haven't been new entrants, in some cases, for hundreds of years, like in in tunnel boring equipment. Like, the leader... The four biggest companies are from the eighteen hundreds.
+
+It's like, that's an industry that hasn't seen much innovation. Automotive, really boring in retrospect, the fifty years prior to Tesla. Aerospace, not much going on for, like, twenty, thirty years prior to SpaceX. Like, the best and the brightest weren't going into that field. The shuttle era, like, oh god.
+
+It was just terrible for space enthusiasts. And he's an immigrant to America. Didn't come with, like, some special, you know, key to the kingdom. He basically took on the military industrial complex, took on some of the biggest, most entrenched industries there are, you know, in energy, automotive, highly regulated industries. It's insane.
+
+Like, imagine we went to Russia and said, we're gonna build a military company in Russia and take on all the incumbents in Russia, like, as non Russians. Like, what? There's no chance that's gonna happen. Can I ask you? And I I hope I'm allowed to ask this, but I'm always fascinated by Gwynne Shotwell, who is an incredible operator, who is so respected behind the scenes.
+
+What's she like, and what should we know about her who is responsible for so much of the success but maybe isn't as well known? Yeah. It's a it's a great question. She's amazing. She has this ability to deal with impedance mismatch in an organization.
+
+In other words, someone who's brilliant and technical and, let's say, a group of operators who need to just get their job done, or someone who's brilliant in talking about the future and customers who are depending on the present. They're like, I need today's rocket. Don't want tomorrow's rocket. You know? So all of the interactions with the factory and with the customer is Gwen and has been from the beginning.
+
+She's been there from the beginning. More generally, what I'd say is I've noticed the pattern in startups, which is there's often a dynamic duo at the core, either literally in the founding team or soon thereafter. So think Jobs and Wozniak. Think Larry Ellison everyone's heard of, but Bob Minor was there from day one, the quiet introvert getting shit done. There's usually a pair.
+
+There isn't like the cult of one person who's like, the whole company is gonna be like that CEO because that CEO is what this company is all about. It's like some insane diversity in cognitive function, yet mutual respect. And that's the key. You have to respect the diversity of the cognitive capacities such that Duo can do things that no single human could probably do. You think Jobs and Wozniak, an iconic example, very simple example.
+
+This visionary marketeer and in product designer, Jobs, using calligraphy to think about fonts. And then you have, like, the nuts and bolts. I got, like, four resistors out of the design. I designed the most elegant, you know, disk drive controller ever made to fit it all in this tiny package like Wozniak. Brilliant, but not someone you'd wanna have speaking to the customer.
+
+Right? Not someone you'd want, you know, painting the future direction of the company. Yet they both had mutual respect for each other's skills. Right? And that then I do is, like, what I look for in most companies, and Gwen is that freelancer.
+
+So much that she's done, and I think so little said about her, so I I did wanna bring that up. Final one for you. What are you most excited about when you look forward ten years? A lot of people suggest biomedical. I think that's one obvious one.
+
+What are you most excited for? Whenever I think about short term forecasts like ten years, which is kinda funny, the best I can do is to think what will be obvious then that isn't obvious now because major shifts take time. So for example, back in 2012, I was saying, you know, five, ten years from now, it won't be debated anymore with electric vehicles of the future. It won't be debated anymore that full autonomy is the future. And so I think in ten years, we won't be debating the possibility of abundance.
+
+You have deep sea resources for critical metals from, like, the mining company and others. You have compute whose demand may be unbounded, which is really unprecedented in economic history, by the way, to have a product or service for which you don't think there's a finite limit to demand. Things you consume like food, like there's obvious upper bound how much food the world could possibly eat. It's not gonna go up 10 x from that upper bound. No one's gonna eat 10 times more.
+
+Compute may be unbounded. It may be the thing that innervates, meaning adding a nervous system to every part of the economy, every business sector, every moving object. You know, the humanoid robot wave, within ten years will have played out. People either will see that it's the future or not, but it won't be debated anymore. It won't be like, I don't think those humanoid robots are gonna be in my home, you know, whatever.
+
+No longer debate. So the possibility of a post scarcity society on the health care side will have moved past pandemics at that point. So Centivac's a company that's developing universal vaccines, doing it for flu. The next ones will be malaria, all herpes viruses, all coronaviruses with a single shot. So effective that you've actually eradicate these diseases.
+
+Imagine eradicating influenza like we eradicated smallpox. And maybe the AIs will have finally cracked some of the incredibly complex information systems or biology and toxicity off effects to just make, personalized cancer vaccines routine, which are already starting to happen. And in a sense, digital therapies where you don't have all of this trial and error of what small molecule can bind with a certain receptor site to create a therapy, but instead you have RNA that uses the body as a manufacturing system and makes therapies endogenously. The same way we're doing with better pesticides, better crop health products. They're already being sprayed on crops, like literally RNA therapies for plants and seeds that kill bugs and make the plants healthier.
+
+Doing that for humans as well. With the vaccines being the first product, that expanding to cancer vaccines, Alzheimer's vaccines, which probably will be a herpes virus vaccine that prevents much of neurodegeneration today. So we'll live longer with better minds that are more intact as we age. I'm looking forward to that. Everyone should get their shingles vaccine in the meantime.
+
+As early as you can find a way, pay for it out of pocket if you have to, get a shingles vaccine. Just a little point to avoid Alzheimer's later. I think we'll just be, hopefully, if we haven't destroyed ourselves with that social unraveling thing I was telling you about, the people who hate progress, they wanna revert either through a theocracy or some other retrograde barbarism of humanity. If that wins, then we're fucked over the next ten years. But if that doesn't win, the abundance that could be generated from this future, hopefully, will be apparent to all.
+
+Would you ever move out of America? And what would have to be true for you to leave? Good question. I left California as it's sliding into a doom loop of tax and spend trying to become France again. But I believe America's still got the best chance of any country on earth despite its vulnerability to outside influence.
+
+If you could think of a protest movement in America in the last five years, it's probably been funded by China. Anything that's been protested. Like, how easy was that? Like, are we that manipulable? Pretty scary.
+
+Steve, listen, dude. I've loved doing this. This has been so much fun. It was so much better than your other conversation. You've been epic.
+
+Thank you so much for doing this, dude. Absolutely. Thank you. But before we leave you today, Base 44 is one of those products I used, and I just thought straight away, man, I wish I'd had this when I started 20 VC with $50 and no contacts in Venture. I wanted to see what it could do, so I built a guest research hub for the show.
+
+Upcoming guests, company notes, previous interviews, sponsored contacts, follow ups, all in one amazing location. I described it in plain English. A few minutes later, I had the product open in front of Database, login, back end, and hosting already handled and just all in one. It made it so easy, and that's what I loved. I didn't write a long spec.
+
+I didn't stitch five different tools together. I built the thing, and I started using it. For any founder listening, that's the point. The faster you turn an idea into something real, the faster you launch. Apps, dashboards, internal systems, AI agents, whatever you need to build, Base forty four gets you there.
+
+Go to base44.com/20vc. That's base44.com/20vc. While base 44 helps you build faster, Laredon helps you measure AI impact. Every company now runs two workforces, humans and AI agents. Laredon is the first unified dashboard across both workforces that measures their work and optimizes their impact.
+
+Laredon answers four questions. Who's using AI? Which tools? What is it costing? And was it actually being produced for every team across every vendor?
+
+AI ROI stops being a guess and becomes a number that you can consistently and confidently measure. Gainsight, Vertiv, SurveyMonkey, and many other enterprise organizations run their AI programs on Laredin. Thousands of AI tools and millions of dollars of AI spend are measured. You bet on AI. Larridin proves that it's working.
+
+Visit larridin.com to learn more. That's larridin.com. While Loudin measures AI impact, shop helps you buy smarter. My agent will summarize a board deck, research a founder, and draft my notes. Ask it to buy something though, and it just falls apart.
+
+Wrong size, dead links, stuck at a login, and I end up doing it myself. That's why the shop skill from Shopify is supporting today's show. Head over to shop.md. Copy the prompt, paste it into whatever agent you already use, and that's it. Your agent can now search millions of stores on Shopify over a billion products.
+
+Sign in with Shop, and it knows your preferences and order history. So the pics actually look like you, and nothing is bought until you approve it in Shop. I've installed the Shop skill with my agent, and I love what it found for me. So I needed protein powder in a specific flavor under a specific budget. I didn't wanna spend too much, and I wanted it before the weekend.
+
+So I just typed that into my agent exactly how I'd say it. Before, it would have been stuck at checkout. This time, though, it came back with exactly what I wanted. My details were already filled in. I hit approve, and that was it.
+
+Turn your agent into a personal shopper with the shop skill. Visit shop.md/20minutevc. That's shop.md/20minutevc.

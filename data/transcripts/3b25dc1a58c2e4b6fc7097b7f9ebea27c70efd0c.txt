@@ -1,0 +1,117 @@
+How do we actually know which AI model is winning? For the method, Sofia Du visits Arena, where cofounder and CEO Anastasios Angelopoulos is building a different kind of AI benchmark. Put competing models in front of real users, hide their identities, and let people vote. They discuss why static benchmarks fall behind, how Arena's feedback shapes frontier models, and why the next challenge is evaluating agents doing real work in the background. There's a race going on in Silicon Valley between competing AI models.
+
+Each lab has its own champion. OpenAI has ChatGPT. Anthropic has Claude. Google has Gemini. The biggest AI labs are going head to head, pushing each other to build more capable models.
+
+But how do we actually tell who's in the lead? A company called Arena has a surprisingly simple way to find out. You just launched the first paid product this time last year, and then eight months later, you're already a $100,000,000 business. And we're tied with Lovable for being the fastest to a 100,000,000 revenue, in history, which is incredible. Democratizing access, was that always something that was important from the very start?
+
+It was. It was always important from the start. It's always been part of our ethos that we wanna give the best intelligence to everybody. In fact, part of the purpose of having a neutral platform is to incentivize labs properly to benefit humanity. And that is the philosophy of Arena.
+
+User satisfaction and customer outcomes are going to drive the future of AI. I'm Sofia Du, and this is The Method. Anastasios, hello. Hey. Great to meet you.
+
+So lovely to meet you. Sofia, this is a great spot. Yeah. It's so beautiful. Yeah.
+
+We're lucky to be in this office. Would you say this is where you imagined you'd kind of be when you were younger? No. Not at all. Arena was a total surprise for me.
+
+When... Before this company, I was, like, a PhD student in a basement proving theorems, which is what I loved. And, you know, I met my wife that way. It was a great time, but Wei Lin and Jan and I were working on this project called Arena at the time, Chatbot Arena, that kind of exploded beyond Berkeley and became this phenomenon. Today, we are releasing our newest flagship model.
+
+This is GPT 4.0. GPT 4.0 debuted on the platform before it was in ChatGPT. That was a huge moment for us, back when we were still students. But then at some point, it kind of outgrew Berkeley and we said, hey, if we want to support this mission of, you know, building the best benchmarking platform in the world, how are we gonna do that? Can we build a nonprofit?
+
+We considered many options, but ultimately decided that we should build a company. Where are people finding you guys? So a 100% of our growth is completely organic. People find out about us online. They find us on Google.
+
+They find us on Reddit. We don't even exactly honestly know how we got so many users, but there's tens of millions of users on Arena. It's one of the largest AI platforms on the planet. What's your product edge? The reason why people come to Arena as opposed to any other products is we provide free access to all the different models.
+
+So it's a multi provider experience, so there's no real place to get that other than Arena. We found this way of monetizing through our evaluation products. So it's a unique flywheel. There's not really many businesses like us. This is funny.
+
+It says hypothesis Yep. On here. P value. P value. Proof.
+
+Is this one of the values that you guys have as a company? Rigor. Experimental rigor. So I did my PhD in, like, theoretical statistics. There's basically two types of rooms at Arena.
+
+There's neoclassically themed rooms, like, after Greek gods and stuff like that, which, of course, I'm Greek. Because you're Greek, so you... They, of course, had to do found a way to... Actually, I didn't even name the rooms, but I think this was, like, some way of, like, you know, the universe made it happen. And then these these guys down this hall are named after statistics concepts.
+
+Yeah. Even Arena as a whole, it's very Greek. There's always, like, Greek themes within. I know. Is that just a coincidence?
+
+Total coincidence. Oh my gosh. How funny. I was like, oh, you really got to influence? That's how they actually Total coincidence.
+
+Wayland actually came up with the name. Where did the name actually come from? Just AI models competing. Yeah. Aryan, what am I looking at here?
+
+So over here on our screen, have Code Arena opened up. So you put in a prompt and then you submit it, and then you see two agents go side by side and battle it out. You don't know which agents they are under the hood, and they're gonna be building out, like, literally whatever you prompted. And then we get a vote? And then we get a vote.
+
+Okay. I wanna try this. I wanna try this out. Okay. Let's What do should we build?
+
+So I had an idea for... I love, you know, Three. Js, like three d type of thing because they're so visual and so beautiful. So we can build out, like, the Palace Of Fine Arts. Oh, would be a really fun idea.
+
+Very, very SF. So pre Arena, if you actually want to evaluate how good a model is, how does that work? Pre Arena, it was on very narrow benchmark tasks. And it's basically a set of questions. You have maybe like a 100 questions, and then you take a model, and then you run it on all those 100 questions.
+
+It'll give you spit out answers. And then you take the answer, and then you take, you know, like the gold truth, like the ground truth answer, and then you basically rank model space on that. But the problem is, with a lot of benchmarks, is it gets saturated really fast. Questions that make get outdated, need something like Arena because it's a constant stream of questions and prompts and use cases coming out every single day. Can we check to see whether our build So this is option a.
+
+Okay. Option a. You You sorta got the elements, you know, you you got, you know, you got, like, the main palace and then you have the looking room. That's how it has been. It looks kinda like it.
+
+You need to, like, change the daytime. That's cool. I will say overall impressed because three d models, you would not be able to generate this with models back But in the let's check and look at Let's check option the B. Let's do it. Okay.
+
+That's insane. That's incredible. Yeah. Yeah. You can see like the architecture is so much better.
+
+You actually have swans in the lagoon swimming around. So I like this a lot more. We can just go ahead Okay. So this is a clear one. So, clear is better here.
+
+Clear is better. Then you vote. And a really important piece here is you can actually... This is all free. So, you can test out different models for free.
+
+Yes. Everything is free on the platform. Yeah. Economically, how's that possible? Yeah.
+
+Do you guys pay for it? Yeah. We actually... We pay for all the inference. But the beautiful thing is like the economics of the business, right?
+
+We, it's like a marketplace, right? You know, we have, we have our users come in and test and use AI, but we also sell evaluations through the labs. You know, the next big model release, before they actually give it out to the public, they're testing out these models on Arena. Wow. So they're landing on the platform and people have the experience to go and see the future and test out these models before they're in the hands of everyone in the world.
+
+This grew a ton. Around this time last year, you had 30 ish people. That's right. Yeah. We we had about less than that for sure.
+
+Oh, gosh. Yeah. Maybe 20. Now we're 85. But hiring is very hard Mhmm.
+
+Because the best people oftentimes are also in... You know, they already are working at a Yeah. A job that they really love. You know, our our head of engineering, he was at Google from 50 people. What was that like tapping them on their shoulder saying, hey.
+
+I know you're employee number 50 at Google. Come join me instead. How did you actually do that? You know who did that? It's Steuite.
+
+So my cofounder Jan is a professor at Berkeley. He was the first CEO of Databricks. He was one of the cofounders of any scale. Extraordinary, legendary entrepreneur. When you say extraordinary, what makes him extraordinary?
+
+There's a tension between pattern recognition and thinking from first principles. And so he can see somebody and be like, okay. I'm gonna put them in this bucket, this bucket, this bucket. He's pretty good at classifying. But then he's also very good at thinking from first principles because sometimes you get somebody unique and you just need a reason about them and sort of feel them out through conversation.
+
+You need to have emotional intelligence to do that. It sounds like low ego is something you really value. That's one of the things I interview for. Really? Yeah.
+
+What do you mean? How so? You learn that in order to be effective, you need to let go of your ego because it's really not about you. It's about the the the success of the whole and maximizing p win, which is one of our company values. Maximizing the probability of winning means letting go of yourself.
+
+This is something that, of course, is important, but I've never seen someone articulate that this is something they particularly look for. It seems almost the opposite of what typically you're trying to do during a resume. Totally. But that's what you realize, I think, over time is that the best people don't articulate themselves that way. So you built out Coderena, like, the first version?
+
+Yeah. Before it was called Coderena, was called Webdivarena. And WebDev Arena, it started off as a research project in Berkeley, in Skylab. How old were you when you started this? 20.
+
+Really? So you're an undergrad. So you're an undergrad at Berkeley. How did you... Was the connection?
+
+How did you do So it started off in my junior year of college. Was coming back from my internship over the summer, and I was looking for research on campus. And then one of the people I reached out to was Anastasios and Wei Lin. And then I, like, instantly, like, was like, I have to work with these people. These people are so amazing.
+
+And then that's kind of how it started. And having free and open access, that's something that will probably always be part of Arena? Yes. That's one of our our core pillars, right, is to have AI be democratized, be used by everyone. Everyone should have access to AI.
+
+Everyone should be able to experience it. Everyone should be able to put in their feedback, right, which influences the models of tomorrow. So everyone is collectively shaping future frontier models. Democratizing access, why was that something that was important? It's always been part of our ethos that we wanna give the best intelligence to everybody.
+
+People are always really curious of, hey, is this going to get more open? Can everyone continue to have access to these models? Or is this the most open that it's going to get? I think we're in a very precarious position. It's unclear what the future of access is.
+
+Of course, we wanna be part of opening up more access to people. And part of the purpose of having a neutral platform is to incentivize labs properly to benefit humanity. You should only be looking at what happens when you put AI into the hands of a real user. Know, am I getting the answers that I need reliably? Is my model hallucinating?
+
+Is it telling me lies? These are the sorts of things that that we seek to evaluate with our platform. You guys are coming up with new statistical breakthroughs and probabilistic breakthroughs about how to actually measure these things that no one's done. So there's this research element here that you're the first in class to actually come up with these things. Research is in our DNA, but it's also...
+
+It's it's necessary. It's a necessary school when you're at the frontier. Because things are moving so fast. If you actually are evaluating just the capabilities that are present today, you're already behind. You need to be thinking about what the capabilities are gonna be present tomorrow in order to build for those so that when they arrive, you're ready to take advantage of them.
+
+And how do you do that? How do you identify where everything is going before you actually know? It's very difficult. I'm not saying that we know how to do it, but I have my process for this, is that every three months or so, I sit down and literally write my predictions for the next, you know, half year. So one of my predictions, for example, is that long running background agents are gonna be the majority of agentic work.
+
+That's where most tokens are gonna be spent. And I think that things like Instinct and Muse are are along this trend because they are a front end for you to chat with. But then a lot of the work that they're doing, for example, booking you tickets or whatever those agents are doing, that's on the back end. So the agent is talking to other agents in order to get work done. Or the agent is talking to websites and using the Internet.
+
+That's where the tokens are being spent. And then when it reports a result back to you, it's only 5% of the spend. There's no such thing as people just using models anymore. Agents are are the new interface to intelligence. Is there anything you'd say you know now that you wish you could tell your past 25 year old Anastasios when you were starting Arena?
+
+In the early days, was just so many challenges. At the time that we were raising our seed round, it was like I didn't know how to raise money. You know, I was just a graduate student. What the fuck did I know? I was just knew how to prove theorems.
+
+Didn't know how to build a company. Didn't know how to do marketing. I would tell myself never to lose the the optimism because it's it's just simply a requirement of building a business. Yeah. We have to operate as if we're going to win, and I think that's a nice message even when it comes to wider technology.
+
+Yeah. The end of the day, you're creating the future. Yeah. Right? Like, we're all part of creating it.
+
+We better work hard to make sure that it's positive for humanity. Thank you so much, Anastasios. This is such a great conversation. I could have kept talking with you forever and ever and ever. I really appreciate it.
+
+Thank you for having me. I'm Sofia Du, and this is The Method. Thanks for listening to this episode of the a 16 z podcast. If you like this episode, be sure to like, comment, subscribe, leave us a rating or a review, and share it with your friends and family. For more episodes, go to YouTube, Apple Podcasts, and Spotify.
+
+Follow us on x at a 16 z, and subscribe to our Substack at a16z.substack.com. Thanks again for listening, and I'll see you in the next episode. This information is for educational purposes only and is not a recommendation to buy, hold, or sell any investment or financial product. This podcast has been produced by a third party and may include paid promotional advertisements, other company references, and individuals unaffiliated with a sixteen z. Such advertisements, companies, and individuals are not endorsed by Ah Capital Management LLC, a sixteen z, or any of its affiliates.
+
+Information is from sources deemed reliable on the date of publication, but A16Z does not guarantee its accuracy.

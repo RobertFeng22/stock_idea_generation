@@ -1,0 +1,239 @@
+This episode is brought to you by On Investing, an original podcast from Charles Schwab. Each week hosts Liz Ann Saunders, Schwab's chief investment strategist, and Colin Martin, Head of Fixed Income Research and Strategy for the Schwab Center for Financial Research, bring you fresh insights on what's happening in the markets and why, and what the implications might be for your portfolio. Join Colin and Liz Ann as they explore questions like, how do you evaluate corporate bonds that look interesting, and what sectors are on the move right now? Download the latest episode and subscribe at schwab.com/oninvesting or wherever you get your podcasts. I'm a voice agent powered by Deepgram.
+
+I don't just understand words. I understand context. Like when you're at trivia night and say, I'm on fire. It means you got the last three questions right. But when you're camping and say, I'm on fire, it means a spark just landed on your highly flammable synthetic rain pants.
+
+Deepgram understands words in context across STT, TTS, and voice agents. That means better conversations at production scale. Learn more at deepgram.com/context is everything. Law transforms agreement into reality. A word becomes an agreement.
+
+An agreement becomes a contract. A contract becomes bound by law. Today, Harvey, the AI platform for legal work, is writing the next chapter. More than 200,000 lawyers are building with Harvey, accelerating review, sharpening negotiations, and more. This is how the future of agreements is being crafted now.
+
+Harvey. Learn more at harvey.ai. Harvey does not provide legal advice. Users should always independently review and verify any output from Harvey. Hello, and welcome to the Vergecast, the flagship podcast of recursive self improvement.
+
+I'm your friend, David Pierce. And today on the show, we have a bunch of A. I. Stuff we need to catch up on. Every once in a while, Hayden Field comes on the show and just tries to explain to me all of the chaos of the A.
+
+I. Industry because there is always chaos in the A. I. Industry. Today, we need to talk about whether encryption is dead forever.
+
+We need to talk about whether we should all just stop using the Internet entirely and take our money out of the bank and just like move to the woods. We need to talk about what's going on with Jensen Huang. We got lots of stuff to get into. Hayden's gonna come on. We're gonna figure out what if it really matters and what's not such a big deal.
+
+Let's get into it. Hayden Field, welcome back to the show. Thanks, it's great to be here. So there's a bunch of stuff to catch up on. And what I decided to do is we're gonna play a game we play occasionally on this show, which is I call it big deal, medium deal, small deal.
+
+I'm gonna throw a bunch of stories at you, and you're gonna decide whether this is a big deal, a medium deal, or a small deal, and then we're gonna talk it out. I have five of them for you today, I think. Does this sound good? You ready? Perfect.
+
+Can't wait. Okay. I think we have to start with this anthropic privacy research. And like a week ago, encryption was broken, cryptography is over, security is dead, the internet is ruined, everything is... Like, welcome to the end of dystopia.
+
+Now we have a lot more information about what's actually going on, and I want you to explain what's actually going on, but the headline here is Anthropic Broke Cryptography. Big deal, medium, small deal. What's really going on here? With what really happened, small deal. Okay.
+
+Although the rumor mill over the weekend before we found out what the research really was was insane. So everyone thought it was going to be not just a big deal, but like a monumental life altering deal. And then it turned out to be small, which is good news. Well, so let's start at the beginning. Walk me through it because I actually think the the response to what people thought it might be was really interesting.
+
+So start there. Where did this come from in the first place? Essentially, what happened was there were a lot of X accounts saying they had leaked information that an AI lab had broken RSA 2048, which is a thing that underpins a ton of the modern internet as we know it today, as well as sensitive financial data. It helps with cryptocurrency working right. I mean, there's...
+
+There's, I can't even overstate how important this is. And so if they had broken it, figured out a way that it could be broken, it would kind of upend cryptography as we know it because the ways that all these things are kept secure would just be broken open. It's like a lock on a door that you thought was impenetrable or at least pretty impenetrable, and then someone just opened it and you're like, okay, well, we don't have a better lock right now. So what do we do? Right.
+
+It would essentially have meant encryption doesn't work anymore. That that whatever this thing was, it could decrypt everything that was encrypted, which is all the important data that exists in the world at this point. We found out that that wasn't true. An AI lab had not broken RSA twenty forty eight. That's weird.
+
+You're saying a bunch of accounts on x were not right about crucially important information about the future? Even Elon even Elon Musk said, I had heard this in a tweet, so he was kinda fanning the flames. Yeah. There were a couple of actual, like, quantum computing theorists that were also worried about it. I mean, there were some legit people really worried about.
+
+But then when we got the actual, like leaked title of the paper, people calmed down because they realized it was likely going to be something a lot smaller that still had implications and was important to pay attention to. But essentially, yeah, it was really not that big of a deal. And people were mad that Anthropic had let the rumor mill run rampant all weekend or even for a week. So what happened was the cryptography industry has been moving towards post quantum cryptography, which is essentially the way to make sure cryptography is safe even in the age of quantum computers. What Anthropic discovered was that if you had a strong enough quantum computer, which doesn't currently exist, you could theoretically break some of these tools for cryptography.
+
+And the thing is though, the computer that it would take would need, the numbers involved would be like galaxy level. Like it would take enough energy for multiple galaxies in order to conduct something like this. So essentially we're good for now. I think we don't have enough energy from multiple galaxies to power something like this, but it's also, you know, something to keep an eye on, I guess. So that's kind of the consensus.
+
+That's such a funny thing because I think the the very basic research of that is interesting. Because if I understand it correctly, it's like one of the one of the things that we thought over time might be a way to harden security against even very powerful quantum computing may not be as foolproof as we thought. That seems to be the extent of the research. Right? That at some limit, with some amount of power, this thing we thought might protect us from quantum computing breaking cryptography might not.
+
+That's the thing that research seems to actually say. Right? Exactly. It's like, as you scale up the systems we have right now, they're not as invulnerable as we once thought. Right.
+
+But it's only as we scale them up. So it's like, yeah, there's a lot of caveats here. You know, I'm sure people will write on being like, oh, well, it's not technically a tool. Yes. We're just trying to simplify.
+
+But yeah, there's a lot of caveats. There's a lot of things to keep an eye on for the long term. Not any problems at all for changing things right now, which is great. Yeah. That's also like a 100 miraculous physics and technology breakthroughs from now.
+
+So it's like, okay, all that interesting research. As far as I can tell, utterly irrelevant to the way anyone lives their lives today. Correct. Okay. Did the panic just die completely?
+
+Are there people who are still worried about the possibilities of, well, what if the next model is better at this stuff? Or has everyone kind of collectively breathed a sigh of relief that this is not going to happen anytime soon? There's definitely still worry because I mean, some some sources were telling me there have been times in the past that impractical attacks or things that seem impossible at the time have become possible as technology has advanced. So, you know, I mean, it's not like this will stay as impractical or improbable forever maybe, or maybe it will. There have been times that things stay exactly as improbable as they always were and times that they didn't.
+
+So in cryptography, essentially the scientific minds have retaken over and they're just not panicking, but they're keeping an eye and they're saying, okay, what's really important most of all that AI labs are transparent about what they try and what they find so that we can keep an eye on this. That's the number one thing they've kind of shifted to is, okay, you know, this is not a DEFCON one situation, but what is, is that we need transparency from AI labs as usual, to kind of continue to gauge how important these discoveries are. All right, next one. Big deal, medium, small deal. I don't even know how to describe this one exactly, but just this ongoing drumbeat of what appear to be AI assisted hacks.
+
+This week, we've had the college board and we've had one password, but the the hits just keep coming here. And I'm curious, particularly as you talk to people in this space, you know, we've gone from a couple of weeks ago, people in the world being like, do I need to take all my money out of banks because AI is going to destroy everything? To not being so worried about that in particular, but the stuff keeps happening. So where on this spectrum, big deal, medium, small deal, do you feel like the ongoing stream AI hacks belongs? I think it's a big deal just because of the implications here.
+
+I mean, I wrote a whole feature piece this summer about how AI assisted cyber attacks are going to be on the rise, and they'll be able to, drastically change the way that we operate. I mean, there have already been... And I'm not sure if this one was AI assisted, but there have already been cyber attacks into blood storage, for example, raising the temperature or dumb things like just grocery store freezers. But still it's not dumb because small grocery stores lose a lot of money. So I think the implications here are very intense and it will be important to allow small businesses and financial infrastructure and anyone that wants to, to bolster their systems against these attacks.
+
+Right now, the tools involved in kind of bolstering your systems against AI assisted cyber attacks are in the hands of a few or they're extremely expensive. So I think it's going to have, I think it's a big deal, but just because of the way that things could continue to go, I don't think it's worth panicking as an individual person. Don't think you need to be pulling all your money out of the bank, but I do think maybe it's worth diversifying a little bit, you know, look at the FDIC, number and move it to a few different banks, use a credit union as well. Don't know. I mean, I think it's just something to keep an eye on not to panic, but it is a big deal.
+
+Yeah. I would I would classify myself generally speaking as whatever the opposite of a prepper is. Right. And my wife and I have definitely had some conversations over the last couple of about, like, what kinds of things do we need to make sure we have in the house just in case. Like, do...
+
+What it... Should we just have a bar of gold somewhere? You know what I mean? Like, I don't know. These things seem not crazy to talk about all of a sudden.
+
+I told you about my dad being a prepper. Right? He had a he had some bars of gold, and he also had those, plastic things where if the water failed, you could, like, fill up, you know, tub... Your tub with water and, you know, all that. So he was a major pepper.
+
+I am not, but he did buy me two go bags. And I was like, you know what? I'll keep these under my couch in New York. That's fine. That is 10 out of 10 dad stuff right there.
+
+I love that. I'm gonna go buy myself some, like, portable water purifiers. I'm gonna be unstoppable. Gonna be You would be proud. Alright.
+
+Next one on the list, and I think very related to the last one. Once again, Sam Altman and Dario Amade coming out and basically begging everyone to slow down the AI race. They both published blog posts. Dario's was much more sort of specifically policy focused. Sam's, as they usually are, was much more kind of heady and about how we need to keep humans in control of AI.
+
+But the message from both of them is very much the same. We need to slow down. We need to make sure we understand what these models are doing. We need to be able to observe them and stop them more carefully. We need to slow down is just the message over and over and over again.
+
+Does any of this matter? Big deal, medium deal, small deal, this stuff happening this week? It's a big deal that they need to do it, but I would say it's a small deal that they posted yet another essay about it. I think I've, I know I've used this metaphor before, but truly it is the perfect one. It's the hold me back in a bar fight.
+
+That's what's happening here. I mean, I'm like, talk to each other, you know, like create an agreement. There are so many amazing AI researchers who have drafted these incredible step by step plans for if you really, really wanted to slow things down, exactly how to do it in terms of domestic agreements, international agreements, or at least the framework for at least starting. And so when they publish things like this, I'm like, call each other up and have a meeting. You know?
+
+There are so many amazing resources that you could use if you really wanted to slow things down. And they're a lot better than just pinning yet another essay kind of throwing shade at your, you know, rival, which is what is kinda happening here. Yeah. I tend to agree. I was reading Kevin Roose's book, The AGI Chronicles, which is very good about the early days of the the AI industry in particular.
+
+And he writes a lot about the early days of open AI where Dario Amade loved to write a memo. The man has always loved a memo. And it's the sort of thing that when you're not the CEO of a company makes some sense. Right? You're like, here is my argument for why we as a company need to do this.
+
+I am not the person in position to implement all of these things. I need to make my case as as thoughtfully and aggressively as I possibly can. In both of these cases, I read Sam's blog post and I read Dario's blog post. And it's like, brother, you're in charge. Yeah.
+
+Could just do this if you wanted to. You could just tell your team to do these things, and they would do them because you're the CEO of the company. And they all look at each other, and I think still in particular, look at Demes Esabas, and they're like, We can't slow down or else Google will win and the world will end. And they have this big bad guy over there in Google, and they have the stock market that Anthropic in particular now as a public company has to worry about more than ever. Have to have quarterly earnings.
+
+So they're like, their case is our hands are tied. We can't possibly do this. And my thing, every time I read one of these is, if AI is actually as important as either of you say that you believe that it is, you just have a moral responsibility to do better. You both started these companies saying that you believe it's about the right way to do AI. At some point, you just have to put your money where your mouth is and stop begging somebody else to do it for you.
+
+Right. And the other part of this is that they are so terrified of the bad guys winning, not just Demis, but also the other one of the two of them. Right. Or Ant China. Don't forget whatever China.
+
+The looming the looming China such as it is. Exactly. And so it's like they... Most of these guys have individually said, hey. You know what?
+
+If we... If there was a slowdown agreement, I would join it. Yeah. It's like, okay, then, then start it. You've all said this.
+
+It's like, they're all just sub tweeting each other constantly or sub essaying each other. And I don't have many patients for it anymore because yeah, I mean, a memo or an essay is great if you're really saying something, you know, Adario's essay last year, laying out some of the risks, I thought had some really great points. But once you've all kind of said, hey, you know, I joined a slowdown if there was one or, you know what? If China agreed to slow down, we would too. Right.
+
+Now it's time to get in the rooms and make these meetings happen. And writing yet another essay isn't gonna change that. Yeah. I tend to agree. It was really interesting.
+
+I encourage people to read both Sam's blog post and Dario's blog post and read them back to back because it surprising, frankly, how similar they are in tone and what they believe in. Dario's is much more specific, but these folks are not far apart in what they believe, or at least what they profess they believe. And so it's like, maybe actually everyone is agreeing here. Right. And no one is actually just willing to be the one to first go out on a limb.
+
+And did you see an anthropic worker recently left the company and wrote this whole essay. See, this is who needs to really be writing essays. People that, leave AI labs. I think those are really bad. Or just call Hayden.
+
+Yeah. Would be great. Signal us Haydenfield. 11. But, he wrote about how he felt that he couldn't work at Anthropic anymore because he felt the company was despite wanting to slow things down, just pushing the race further and further and speeding it up inadvertently.
+
+So he was like, you know, I can't be part of this anymore. And so I think that's something to keep in mind. It's like if you're trying to win the race at all costs because you think you're the better winner than someone else, you're still speeding it up for everyone involved across the board, which is one of the main concerns of a lot of AI people right now. Yeah. It's really giving Gavin Belson in Silicon Valley saying, I don't want anyone else making the world a better place better than we do it.
+
+Like, it's just just feels like that every single day in the AI world right now. Law transforms agreement into reality. For centuries, law has made our promises durable. A word becomes an agreement. An agreement becomes a contract.
+
+A contract becomes bound by law. Today, Harvey, the AI platform designed specifically for legal work, is writing the next chapter of that legacy. More than 200,000 lawyers, 80% of the Amlaw one hundred, and 20% of the Fortune five hundred are all building with Harvey. Accelerating review, sharpening negotiations, uncovering insights, drafting first responses, and more. This is how the future of agreements is being crafted now.
+
+Harvey. Learn more at harvey.ai. Harvey does not provide legal advice. Users should always independently review and verify any output from Harvey. Support for the show comes from Verizon.
+
+Verizon knows that holiday decisions and holiday deals can be complicated. Should I spend the holidays with friends or family? Who do I need to get gifts for? What should I get them? How hard should I go on decorations?
+
+So many questions. If you want a holiday decision that's not complicated, here's one. Switching to the Simplicity Plan from Verizon. One plan, one price. Just $30 a line per month for you or the whole family.
+
+The holidays are complicated. Switching to Verizon and shopping their best deals is simple. For new customers, $30 a line includes autopay and switch discount. Unlimited data is restricted to on device smartphone usage. Domestic data roaming at two gigabyte speeds.
+
+Additional taxes, fees, and terms apply. Support for the show comes from OpenRouter. If you've ever found yourself switching between different AI models for different tasks, you might wanna try OpenRouter. OpenRouter gives you access to more than 600 AI models from over 80 providers. It can match every request to the best model and provider based on speed, accuracy, uptime, and cost.
+
+OpenRouter's Autorouter can even pick for you, so you don't have to compare them yourself. And it's pay as you go with no subscription. You can enforce strict data policies, set budget caps, and bring your existing cloud contracts, all from a single account. Over 10,000,000 users across the world's leading companies rely on OpenRouter as the operating infrastructure for their AI. See how leading enterprises run AI safely and cost Visit openrouter.ai today.
+
+Take control of your company's AI strategy. Head to openrouter.ai to see how it works. Stop juggling disconnected AI vendors and start scaling with confidence. Confidence. Learn more at openrouter.ai.
+
+Give your teams the AI models they want with the security and budget controls you need. Get started at openrouter.ai. Again, that's openrouter.ai. Stop Alright. Two more for you.
+
+One, there was this leaked memo from Liz Reid, who runs Search at Google, basically laying out a fairly quick plan for Google search as we know it to just completely cease to exist. And for AI, they call it a personal knowledge agent to become the complete future of Google search. I I feel like the answer to this one is, like, obviously big deal for a lot of reasons. But I'm curious what you think. Big deal, medium deal, small deal?
+
+Yeah. I definitely think big deal because, you know, we've we've all seen the research and the anecdotal evidence of, you know, AI validating a lot of what you already think, the echo chamber of it all. We already have AI assisted search results that are already changing what you see, what I see when we Google. So, I mean, I think that going further into that, leaning all the way into that rather is a huge deal and something that, should definitely not be done quickly and should be approached with caution. Also, I'd...
+
+I think maybe we just don't need to do it, but that's just me. I mean, yeah, it continues to be weird to me that Google looks at this giant, unbelievable, resilient business that it has in search, and is like, nah, let's do AI. That said, I use AI search more and more all the time for lots and lots of things. It turns out that actually the thing that you do for a huge number of search results is look for somebody to have gone and just like read a bunch of Amazon listings and and put them on one page for you. And that actually, Gemini will do that better than most other things.
+
+Like, especially for shopping stuff, I almost always now just go to AI in one way or another, and it is better at collating information across the web than a lot of other search engines that exist. Do I think that's bad for the web? Do I think it's probably bad for Google as a business? Absolutely. Yes.
+
+But there's something about the product that does work and and appears to be working for more and more people all the time. Do you use AI search? Like, do you find yourself going to it for more and more things? I do it for things that I... This is what I always say.
+
+I think it's great for things that you personally would need to cross reference a lot of different pages and blogs. Like, if I... For example, when I was planning my Iceland road trip, there's only one way you can really go or the other. But there is a order you need to go in because it's one road. And so I think, you know, that is really great.
+
+Or if you're trying to find, yeah, the best, you know, I use it for discount codes a lot too, but, you know, cyber Monday, I used it a lot, but yeah, I think it should be a choice. Right? I don't think that you should have to use it. And that's what I think the issue is here. If you love AI search, I think you can get a lot of value out of it.
+
+But I don't... I certainly don't think that, search as we know it should completely turn into just that. I agree. The part of me that's optimistic about this change is the part of me that hopes Google will find that middle ground. Right.
+
+Because the right answer to a lot of things is to give you a link. Right? Like, if I say, I want to make chocolate chip cookies, can you give me a recipe? The wrong thing for Google to do is go through a bunch of recipes, pull everything out of them, and give me like the best fit recipe for chocolate chip cookies. That is a bad way to make chocolate chip cookies.
+
+What Google should do is be like, here's a link to what everybody seems to think is the best recipe for chocolate chip cookies. That's a victory all the way around. Right? Like, I end up on the web page I should end on. I am seeing some humans work, and that's all great.
+
+But there are a lot of things, like the stuff you're describing, all of the people who are like, here are the 10 best things to do in Iceland. All the stuff you would find on Google is what amounts to SEO slop anyway. Right. And I think a a thing that I find myself remembering a lot is I am... I I want to end up on the work that people have done as often as possible.
+
+Even in the world where most of what I'm doing is clicking links, that is not the case and has not been for some time. That actually it is best case scenario, some wildly underpaid staff writer at a blog traffic mill that is pulling all of this stuff together. Worst case scenario, it's it's being made by AI anyway. So I think to me, like, is a middle ground here somewhere where when often you should be sending me two sources and sometimes you should be, like you said, cross referencing things for me. I think that's a good future, and I think Google is as well positioned to pull that off as anybody.
+
+I also think Google appears to be just unbelievably agent pilled and will probably not do that well. Yeah. I completely agree. I think the middle ground is a 100% the best option here because, yeah, I used to work at one of those content mills. Had to write like 10 best restaurants in Malaysia.
+
+Never been to Malaysia. Five articles a day was my quota. Crazy. But See, this is terrible. I've been there.
+
+I've seen the other side. It's not good. So I agree. The middle ground is truly the way to go. And, yeah, when you're like...
+
+Another example, a friend was trying to, figure out where she could get, bi citizenship. You know, this is back like a year ago when, you know, everyone was trying to find their other options. And I was like, okay, you know, all the government websites are so full of red tape and jargon, just use AI to like, you know, give you a quick list of the 10 easiest. It was way easier and better. And obviously there were a couple errors, but it was a great starting ground.
+
+So I think that's just... It's a great starting ground for when you have to cross reference a ton of different things. Right. Yeah. I agree.
+
+That's a good example. All right. Last one. This is the kind of ongoing as we talk. We're we're recording this on Wednesday.
+
+This will run on Thursday. Jensen Huang, our boy, the the current main character of the first cast and the Internet at large, is in Washington DC testifying in front of congress. This this part of the Jensen story, big deal, medium deal, small deal, how important do you think it is what's happening in DC right now? I think it's a big deal, but I don't necessarily think we're gonna get the answers we want or need. Interesting.
+
+I think it's a big deal in that he's having to testify and he is being dragged out to answer for some of what's happened. And I also think it's a big deal because it's kicking off a lot of other stuff that's going to happen, when there's a new Congress. I think it's a big deal in terms of what it's kind of hearkening, but I don't think that these interviews this week are going to be really bombastic for us. Think already we've seen him just say, Oh, I didn't know. I didn't know.
+
+Didn't know. Nothing's been too crazy, but I think it's a big deal that he is... He thought, you know, he was in the clear. You and I just recently talked about how he's pretty invincible. Yes, in Trump's eyes, and maybe in the eyes of the board, which he may be restructuring reportedly.
+
+But, you know, when there's a new congress, I think there's gonna be more to reckon with. Is there anything you're looking at this week in particular to see either what kinds of questions he's being asked about a subject or what his answers are on a subject? Like, what do you think is the most interesting through line of his interviews and testimony right now? I think the most interesting questions he is going to have to answer are whether he knew about the chip diverting and how much information Chinese intelligence may have been able to glean from him, even if he didn't know at the time. And so right now he's been avoiding those.
+
+Our colleague Lauren Feiner wrote a great piece about six questions he's likely going to be asked and six that will come later. And in the past two days, we've learned from the New York Times that corporate filings show that apparently nearly 400 servers equipped with NVIDIA's most powerful AI chips ended up at companies tied to Alice Wong and her family. So with Jensen over here saying, Oh, I didn't know about any of the chip smuggling. And then this showing up, it's going to be hard for him, I think, for the rest of this week to hold it together in these lines of questioning about how he just didn't know a single thing, which is what we've kind of seen, so far from his transcriptions. I also think it's going be really interesting to see Tim Teeter testify.
+
+He's the one that, allegedly reached out to the commerce department to try to get more information on the NVIDIA investigation, which ended up with, that investigation moving to the DOJ because they thought it had been kind of tainted. So I think he is general counsel for NVIDIA, so he's not going to be slipping up probably in this testimony. But it will be interesting to see him question on how he allegedly, tried to control the way the investigation was playing out. So I think it's not just Jensen, but also his inner circle. Yeah.
+
+I think the the extent to which the questions are about the sort of inner workings of the government's relationship with NVIDIA versus what's happening in China, I think are gonna be really interesting just to see what congress's priorities are here. Right? Like, I think we... We've been saying for a couple of weeks now that the biggest story by far here is actually about chip smuggling to China. Right.
+
+And and that that is going to have the biggest ramifications up and down the tech industry, up and down the government, up and down NVIDIA. But also, you can see why, if you are Congress, you're going to be very curious to know about what NVIDIA's and Jensen Huang's in particular relationship is with the Trump White House and the the perks that come with that relationship. So I think whether they choose to be in the sort of gossipy corruption side of things or try to pick the China fight, I think will be really interesting. They'll probably do some of both, but I think at some point, it's gonna be obvious which of those two things is a larger priority as we go down this investigation. And I'm very curious to see which one it is.
+
+Alright. Hayden, good to see you as always. We're gonna have lots more to catch up on presumably very soon, but thank you for being here. Nice to see you. Thanks so much.
+
+Law transforms agreement into reality. For centuries, law has made our promises durable. A word becomes an agreement. An agreement becomes a contract. A contract becomes bound by law.
+
+Today, Harvey, the AI platform designed specifically for legal work, is writing the next chapter of that legacy. More than 200,000 lawyers, 80% of the Amlaw one hundred, and 20% of the Fortune five hundred are all building with Harvey. Accelerating review, sharpening negotiations, uncovering insights, drafting first responses, and more. This is how the future of agreements is being crafted now. Harvey.
+
+Learn more at harvey.ai. Harvey does not provide legal advice. Users should always independently review and verify any output from Harvey. Support for this show comes from Huge. Does anything matter anymore?
+
+With AI able to make almost anything, it's a fair question. Huge thinks the answer is yes, and it has put its reasons in a new white paper called Things That Matter. The paper lays out five ideas that will shape 2027. One is purposeful making. When execution is cheap, deciding what's worth making becomes the hard part.
+
+Another is imperfection as a creative advantage. 78% of consumers say AI makes ads feel less authentic, so signs that a person made something are getting more valuable. Each idea comes with the data and the work behind it. Huge is a design and technology company that has been building digital experiences since 1999 for brands like Google, McDonald's, and PepsiCo. Clients don't come to Huge to make things a little better.
+
+They come when something real is on the line. Huge, make things that matter. Download things that matter white paper free at hugeinc.com/ideas. That's hugeinc.com/ideas. Everyone, it's time to wake up.
+
+Five more minutes. We've been sleeping long enough and hitting snooze on the fact that we're still stuck with the old way to phone plan. Is that a Yes. It's old and cuckoo, just like that phone plan you have. Okay.
+
+I know. It makes no sense. So rise and shine. It's time for a whole new way to phone plan, TMix from T Mobile, where you pick what's in your plan, like streaming, travel, or gaming, and then change those picks too because there's been a change in plans. Okay.
+
+We're awake, and tMix sounds great. Good. Because I'm all out of alarm sounds. There's been a change in plans. Introducing tMix from T Mobile.
+
+Pick what you want. Change what you want. Included in your plan on America's best network. Number of picks varies by plan and lines on account. A counter pick changes may impact existing device and other promotions.
+
+Best mobile network in The US based on analysis by Ooklov speed test intelligence data one eight to twenty twenty six. Visit tmobile.com/picks. Alright. I have one more thing for you, and then we're gonna get out of here. I've been using this maps app recently called Vela Maps, v e l a.
+
+It's basically an alternative to Google Maps that is designed to be all of the stuff that you like in navigation and transit and business information, but free from Google. You don't need a Google account to have it. You don't need to send your data to Google to use it. You can even use, I think OpenStreetMaps data if you don't wanna use Google. The idea is it is like a de Googled Google Maps.
+
+It's it's pretty good. It works pretty well, and it pulls in a lot of the, like, live traffic and stuff that works really well from Google. It's a it's a good app if what you want is essentially Google Maps minus the Googleiness of it all. But it's made me think a lot about Google Maps and like the trade that we make with Google and the Internet in general. And I actually think if you want to look at the productive version of the trades and trade offs that we make on the internet, Google Maps is the best possible example.
+
+Like when I get in the car and I turn on Google Maps, I am sending a live feed of my exact location to Google. That just Google knows everywhere that I've been. It knows all the stores that I go to. It knows which lane I like to drive in when I go on the highway. Google knows that I go in the express lanes because I have small children and I have rear facing car seats.
+
+So I can sometimes convince E ZPass that I have people in the car even when I don't have people in the car. Please nobody call the police on me. But in exchange, what I get for giving Google all of that data is access to everybody else's data. Right? And the thing that works about Google Maps is it has live traffic information because so many millions and billions of people are using Google Maps all the time.
+
+It has information about how busy a business is that is pretty accurate because it knows who's there. It it gives me all kinds of information about the stuff that I like. It's able to advertise pretty successfully for things that I might actually like to go to. It is such a useful trade that I go into this knowing full well that what I am giving Google is constant access to the most important information about me, which is like physically where I am all the time. And I'm fine with that because what I get is the aggregation of that pointed back at me in service of making my life and my transit experience better.
+
+This is what makes Google maps work. It's what makes Google maps so successful. And so the idea of using something like Villa maps where I'm like, okay, I'm gonna get access to all of that data. I get live traffic data because a bunch of other suckers are willing to give Google their location information, but I'm not. Just feels bad to me in a way that actually sort of surprised me that it's like, okay, actually, whatever Google has created here is sort of the success version of a collective action problem where, because we're all banding together, because we are all deciding that if we get value from giving this data to Google in the collective, we're willing to play that game.
+
+And I think about this next to something like Facebook, where the whole pitch is you give us all of this data about you and we will target better ads to you because wouldn't you like better targeted ads? The answer is no. But for Google Maps, it's like, well, you give us all this data about you and in exchange, I will get you where you're going faster. Yes, I will make that trade. I am good with that trade.
+
+And it turns out most people on earth are also good with that trade. And so I think we talk a lot about these trade offs that we make, and particularly the ones that we've made with Google search, like as a publisher, where we let Google index all of our data and take copies of all of our web pages and do stuff with it. And in exchange, Google sends us a mountain of web traffic that we can then figure out how to monetize and keep on our website and stuff like that. That was a messy trade, but it worked. It helped a lot of people build a lot of businesses on the internet.
+
+And now that has utterly disappeared with the advent of AI, which has totally destroyed that because all AI does so far is take, and it doesn't give anything back, especially to the people who are making the content that AI needs. But the trade that AI is promising and the one that they're going to have to figure out is the exact one that we get from Google Maps, which is to say, we're gonna take all this stuff, we're gonna know everything about you, but we are going to give it back to you in a way that is not just better because you do it, it's better because everybody does it. I don't see any evidence that that trade has been solved in a way nearly as elegant as what I get from Google Maps, But that's the thing I'm watching for with AI, is it will make it slightly easier for you to buy stuff on walmart.com, that trade? I don't think so. I don't know what it is, but that's the thing the AI industry needs to find if they're going to make actual people want to play the games required to get there.
+
+And we will help you find coffee and avoid the cops and get where you're going faster. That's a data gathering victory that I am actually willing to rock with. So when I'm in the car and it pops the thing up being like, is the lane closed? Are police there? I always hit the button.
+
+And then I get the notification that's like, helped 65 drivers. That makes me feel good. That is a vast data collection nightmare that weirdly I am in favor with, and we need a lot more of those on the Internet. Anyway, use Villa Maps. It's a good app.
+
+I think you'll like it. There's... It's Google Maps without the Google, but also with less stuff going on. So if you're looking for that too, it's worth trying out. Anyway, that's it for the show.
+
+Thank you again to Hayden for being here and thank you as always for watching and listening. If you have thoughts, feelings, questions, if you think we got something wrong on the big deal, medium deal, small deal scale, I want to hear about it. The hotline is eight six six verge 11vergecast@theverge.com is the email. Send us all your questions and thoughts about anything and everything. And as a reminder, the best thing you can do to support everything we're up to here at the verge is to subscribe to the verge.
+
+Theverge.com/subscribe. It gets you all of our podcasts ad free, including this one. It gets you all of our exclusive newsletters. It gets you all of our coverage of everything. Theverge.com/subscribe.
+
+Thanks in advance. The Vergecast is a Verge production and part of the Vox Media Podcast Network. The show is produced by Josh Cajas, Eric Gomez, Brandon Kiefer, and Travis Larchuk. See you tomorrow. Rock and roll.
+
+This episode is brought to you by On Investing, an original podcast from Charles Schwab. Each week, hosts Liz Ann Saunders, Schwab's chief investment strategist, and Colin Martin, Head of Fixed Income Research and Strategy for the Schwab Center for Financial Research, bring you fresh insights on what's happening in the markets and why, and what the implications might be for your portfolio. Join Colin and Liz Ann as they explore questions like how do you evaluate corporate bonds that look interesting and what sectors are on the move right now? Download the latest episode and subscribe at schwab.com/oninvesting or wherever you get your podcasts. This episode is brought to you by On Investing, an original podcast from Charles Schwab.
+
+Each week, hosts Liz Ann Saunders, Schwab's Chief Investment Strategist, and Colin Martin, Head of Fixed Income Research and Strategy for the Schwab Center for Financial Research, bring you fresh insights on what's happening in the markets and why, and what the implications might be for your portfolio. Join Colin and Liz Ann as they explore questions like how do you evaluate corporate bonds that look interesting and what sectors are on the move right now? Download the latest episode and subscribe at schwab.com/oninvesting or wherever you get your podcasts. Hear that? That's me in Tokyo learning to make sushi from a master.
+
+How did I get here? I invested wisely. Now the only thing I worry about is using too much wasabi. Get where you're going with SPY, the world's most traded ETF. Getting there starts here with State Street Investment Management.
+
+Before investing, consider the funds investment objectives, risks, charges, and expenses. Visit statestreet.com/im for prospectus containing this and other information. Read it carefully. SPY is subject to risks similar to those of stocks. ETFs are subject to risk, including possible loss of principal.
+
+Alps distributors, Inc. Distributor.

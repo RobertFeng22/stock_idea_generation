@@ -1,0 +1,211 @@
+He kinda manages me, honestly. So I feel like he's this new CEO of Databricks, and I'm just working for it. I think it's it's gonna it's gonna change how organizations are completely run-in the future. I literally said this to my e staff the other day. I was like, It's smarter than you.
+
+Just give up. Stop it. You're gonna see productivity gains throughout the economy. It doesn't matter how smart your AI is. It absolutely doesn't matter.
+
+Like, it's... Okay. Now we solved Navier Stokes. We got even further. Now we cracked physics.
+
+It doesn't matter. It's not in the meeting. What happens when AI becomes part of the management layer of a 12,000 person company? At the Tomorrow X Summit, Databricks CEO Ali Ghazi explains how he's using AI to prepare meetings, analyze the business, and help make decisions to the point where he jokes that AI now manages him. But Ali argues the real enterprise bottleneck isn't intelligence.
+
+It's context. Without access to a company's data, meetings, and institutional knowledge, even the smartest model can only do so much. He also gets into why enterprise adoption will take years, what happens to SaaS, and why he thinks agents are underhyped while recursive self improvement is overhyped. It's me again. Ali, great to be here with you.
+
+Likewise. Okay. I wanna start out by talking, about, Genie and some of the new stuff that you're working on at Databricks. So you've said that you're running Databricks very differently today than you were a year ago. You just announced a new genie that can work in the background, you know, and come up when it needs a decision.
+
+What are you personally handing over to it to do? And then what does that free you up to do that you otherwise couldn't have done before? I mean, everything, honestly. It it kinda manages me, honestly. So I feel like it's this new CEO of Databricks, and I'm just working for it.
+
+But, you know, you have this org chart of a company, and it used to be that decisions go up and down in the org chart all the time. And, you know, I have to do these meetings where I have to figure out to learn things. Somebody presents some slides to me. The work in those slides is usually numerical. Some people have given me some options.
+
+I'm asking questions. Now all of that is now automated. So, basically, Genie is, you know, understanding all the financials of the company, understands the org chart. So it knows exactly who's who in the organization. It knows who reports to who.
+
+It knows everything that they're working on. And then most importantly, this is the thing that's really, really important, is that it knows the access control. Who's allowed to do what? Who's allowed to see what? What can you say to who?
+
+So every day I wake up, it basically has prepared for me all my meetings, what I need to do in those, questions I need to ask. It has, like, actually, like, a whole... For for each of those meetings, it has, like, a whole set of materials that is prepared. And I usually just find myself, like, shooting off questions to it, to background agents that then go off and do the work for me. A lot of that would have happened in the meeting.
+
+So I would have had to wait for that meeting to happen, and I gotta go to the meeting. I have to ask some questions. Then they're gonna go off. They're gonna take them a week to get back, and then we're gonna schedule it, get it on my calendar again. And this is just happening like that.
+
+I organized the whole company this way. When I run my e staff meetings, I'm showing this to all of the e staff members. So I'm pushing them to do the same thing with their organizations. So slowly transitioning all of Databricks to run just on Genie. The core thing here is that there's this graph of all this knowledge that we call the ontology that Genie has access to.
+
+That's really the essential piece. But, yeah, I think it's it's gonna it's gonna change how organizations are completely going to be, you know, run-in the future. A lot of people have talked about this. Like, you know, Jack Dorsey talks about the... I think he calls it, you know, the intelligence of a corporation or the firm.
+
+Yeah. Yeah. But this... I I think this is happening now. Yeah.
+
+So I wanna come back to that idea of, like, ontology, the context, which is a hot topic Yeah. In AI right now. How high up can you give it as like an objective function? So like, what do you tell it your objectives are, and then how much can it work to achieve towards those? And then do you expect in the next few years, you could give it an objective that is so high up that's like, I wanna make our price per share go up over the course of Make my investors happy.
+
+Make my investors happy. Make Make David George happy. Produce some revenue for him. So so how high up can you abstract it today, and then what do you think is gonna happen? Yeah.
+
+Because it has, like, implications for how you do your job. Like Yeah. You know? I think that's a great question. I think that a lot of people are actually asking too detailed questions, and I think it's a little bit because they're not...
+
+They're afraid of giving up control. Like, if you're like, look. I'm a really important person. I'm the brain behind Databricks, but I'm gonna delegate some smaller things here to the AI that's kind of not as smart as me yet. And then it comes back, but then I'm I'm steering it.
+
+But I actually think one of the things that you have to train people that use AI to do is to ask the big question. Just ask... Don't don't... I literally said this to my e staff the other day. I was like, hey.
+
+It's smarter than you. Just give up. Stop it. Just tell it just tell it what you want it to do. Just tell it.
+
+So for instance, I asked, hey. Our costs are going up in engineering. Can you cut those down? I literally asked it that, and it came back. It showed me a curve of how people are spending on tokens.
+
+You know? And I'll nudge it along, it's like, okay. We can actually start running running our smart router that we have at Databricks on some portions of engineering. You know? And this, like, started that whole effort that now we're running in engineering, and I saw today that our smart router can save up to 60% cost now for some of these group...
+
+For some of these groups that it's running on. That came from a very high level question that I just asked it. I was like, hey, Kev. What do we do about our costs? Can you cut them down?
+
+Give me some ideas. So you should ask as high level as possible, but then it'll come back with options, and you can steer it a little bit, but it's it's amazing. I mean, it's it's phenomenal. Yeah. Okay.
+
+So that's a good example of something that is only useful because it is hooked up to all of your Yes, data and that's the So this is the ontology, right? And this is the problem in the enterprise. So you're pretty far advanced in this with your own implementation. So if you want to talk more about that, I'm sure folks would love to hear about it, but also I want your take on what is the state of the diffusion of this kind of in the enterprise, because you're selling to the Fortune five, the biggest companies in the Yeah. I I do think that for a company like our scale, 12,000 employees...
+
+Because I think a lot of start ups are running maybe this. What I'm saying is probably not interesting to, like, a 50 person start up that's, like, completely AI pill that was started in the last twelve months. They probably run like this or a lot like this. They will say, didn't learn anything from what he was saying. It's applying it to our...
+
+In our case, it's 12,000 people. Where... You know, 12,000 people are so many people. I don't know most of the people in Databricks. I don't know what they're doing.
+
+I don't know what the Japan team of 200 people are up to right now. Don't even speak Japanese, and most of them don't speak English. So what's going on there? I I don't know. How do I manage that?
+
+So, you know, there's just so many layers of management that you have to manage through that creates just inertia in these larger organizations. So I do think Databricks is kind of at the frontier of that, of how we run the company on Genie. In rest of the enterprises, I think that the fusion is slow. Maybe I should start by just saying, the rest of our customers, you could classify them into two camps. There's a 20% that are the DNBs, digital natives.
+
+These are companies that were created in the last ten, fifteen years. They're further ahead. And the reason is they don't have a baggage of, you know, lots of different software, lots of different silos, lots of different subsidiaries, lots of M and A that happened over the years. And it's like, I joke to them that it's... To them, it's like they're they have, like, a 100 pound backpack that they're, like, dragging around everywhere.
+
+And they're trying to, like, move into the AI era, but it's just this backpack. But they can at least advance forward a little bit. Yeah. Exactly. So, you know, I was showing my...
+
+This AI and Genie and how I run Databricks to one of the, you know you know, top five bank CEOs a week ago. And he was, this is amazing. I should run this and all of that. And I said, you know, yeah. Look at this.
+
+Here's a question of how we're doing, your your bank and, you know, as a client with us. And I asked a question, and it said some stuff. He's like, oh, wow. How does it know all this stuff? And I was like, well, it has access to all our meetings that we had.
+
+I was like, wait. You're recording all the meetings? And I was like, yeah. Of course. Because that's never gonna happen.
+
+We're never gonna record all the meetings. That would be a nightmare, you know, in banking. We're so regulated. Well, this is like the banks said ten years ago, you know, we will never move to the cloud. Yeah.
+
+You know, we're not gonna move to stuff maybe fifteen years ago. And then, course, like, here they are. They've got Yeah. Well, actually, you know, I was saying, you know, then we have... We actually have banks that are in the digital native sector that have only been around ten, fifteen years.
+
+I'm not gonna say exactly which. They are... I talked to the CEO. They are recording all the meetings. Yeah.
+
+There are ways around it. It depends on how you're recording and what you're storing and what the retention is and which portions are summarized, which parts are, like, verbatim, things that... There are ways around it. But, you know, as... If you're not recording the meetings and feeding it to AI, if your ontology does not have access to the meeting notes, it doesn't matter how smart your AI is.
+
+It absolutely doesn't matter. Like, it's... Okay. Now we solved Navier Stokes. We got even further.
+
+Now we cracked physics. It doesn't matter. It's not in the meeting. It doesn't know what you wanna do. It has no context.
+
+It has no context. So I do think diffusion is slow, and slower, the more regulated it gets. They're getting there slowly, but largely inside of the enterprise, there's, like, two things going on. The adoption or the the fusion right now is they're using chatbots as glorified search, Google Search. It's like twenty years ago, Google Search would give you 10 blue links.
+
+Now you ask the chatbot, which goes and gets the 10 blue links and reads them and summarizes the answer. That's, like, one usage. The other usage that's happening inside the enterprise is they're using it for coding. Yeah. But then for coding, when you look at it, the costs are going up really heavily.
+
+But when you ask them, you know, what percentage of time do your software engineers in these big enterprises do coding? It's, 20%. Yeah. You know, 30%. Yeah.
+
+So then it doesn't really matter if you shrink that. So I think we're early days, but we're starting to see green shoots where they're actually starting to get some of the agents to do some of the use cases and, you know, then, you know, things are happening that are interesting. Where... Beyond coding, what are the biggest signs of green shoots that you see? Either, like, a function inside of an organization or verticals where there's a lot of adoption.
+
+Yeah. I think finance vertical is, you know, pushing ahead. You know, they're investing a lot. So there are things happening there, especially if they're, you know, younger companies in that space. We're seeing things happening.
+
+You know, regulatory reporting, you know, CCAR, computing, you know, doing that faster, real time, using agents for that. You know? Wealth management, we're seeing more and more of that where, you you know, how do you match advisers with clients? How do you actually do next best action? Fraud, more and more use cases around fraud, which really matter, you know, especially if they're in the card stack.
+
+Yep. So those are all use cases we're seeing AI actually push the boundary, and it's awesome use cases. Health care, pharma, lots of interesting use cases, you know, just basically compressing things in the whole drug discovery, clinical trials. You know, one of my favorites is, like, Novo Nordisk, GLP one They can compress. They do these...
+
+When they do the trials, running the studies, obesity studies, and so on. Doing that just with AI agents. Now we can just ask them at the fingertip. It does all the research for you. That's awesome use case.
+
+I couldn't do it before. Drug discovery, models that can predict what happens in the gene regulatory network. So, you know, Merck, we trained a model called Teddy, transformer enabled drug discovery. So that's kind of now helping them compress the time it takes to do drug discovery. It's still gonna take.
+
+You know? I I still don't think You can't, like, you have to do clinical trials and all this stuff. It's like humans evolved in all the steps. Yeah. Yeah.
+
+But it's... We're seeing acceleration in many of these verticals happening one by one. But for sure, the digital native companies that are... You know, that that haven't been around a long time, they're the ones that are the furthest along. We also see it in our data.
+
+They just process more data. They have more AI agents. They use more tokens, and it's starting to bleed over to the rest as well. Yeah. Okay.
+
+So that's like the diffusion topic. And obviously, I don't know. I think coding has gotten a lot of attention. I think there's a long way to go in other areas of white collar work. You've got consumer.
+
+The labs are obviously at the center of a lot of this. Like, what role are they gonna play, and then what role will Databricks play, and then what role will independent application companies play? Yeah. Great question. That's it?
+
+That's it. Just just super simple. Answer all the questions of Just, you know, it's gonna be huge, and then how is the pie gonna get broken apart? That's Exactly. Who gets to win?
+
+Put it in Genie. Yeah. Exactly. We should ask Genie. Look.
+
+I think that the frontier companies are gonna con... Continue pushing the frontier of superintelligence. And by superintelligence, I don't mean AGI, artificial general intelligence. We already have artificial general intelligence that can do all these tasks in the organization that I talked about. That's how I run Databricks.
+
+Right? Because I already have AGI. They're working on superintelligence, which is really the very, very frontiers. That's awesome for people that are doing research, let's say, on drug discovery and those kind of things. But inside of the enterprise, there's a lot of just repetitive tasks that are happening.
+
+You want the AI to do this very basic thing again and again and again, and there you wanna do it really cost effectively. And there, I think there's gonna be a bifurcation, so there's gonna be options there, whether people are training open source or, you know, fine tuning or just smart routing like we do ourselves. I think there's gonna be a different use case for that than the people that are using the very, very front smartest models that are... You don't even need quick answers to it. Go work for two days, three days.
+
+If you find something amazing, like breakthrough, come to it. So I think that's where they're gonna be, and I think a lot of people are gonna use, you know, the interfaces that they that that they define. I think the AI is useless without the data. Yes. It's...
+
+You know, I mean, anyone who installed any of these agents, GrockBot or Muse or Dots or whatever you installed, as soon as you install it, it's absolutely useless because it doesn't have access to anything. It can't do anything for you. Yeah. So you have to connect it to your data. By the way, when you connect it to your data, first thing you think is, oh my god.
+
+Should I give it my credit card? Should I give it my Gmail? What's gonna happen? Right? So we all go through that.
+
+Okay. But the enterprises are basically doing the same thing, which is, okay. I'm building agents, but can I connect it to my data? Which typically sits in Databricks or one of our competitors. So that's step number one, and IT sits there.
+
+And step number two is, wait a minute. IT thinks, how do we lock it down? How do we secure it? So, you know, the... This is the other side.
+
+This is the other side of the agents. The agents will need data, and they will need security. Yeah. So I think those two things will continue growing together. Like, you know, security, cyber, governance, trust, the data repository that has...
+
+You know, that's where you have your differentiation. That's where you have your intellectual property that differentiates you. Others, hopefully, don't have your data and can't get access to your data, you locked it down so that it's not leaking, you know, or being trained or so on. So I think those three pieces are gonna be very, very core and are gonna exist. What's happening with the rest of the, let's say, SaaS landscape, if that was the the final one?
+
+I think they have very valuable data. I think many organizations are running on them. Like, extracting them out and, like, cutting them out is not, I think, really a viable option for existing businesses that are running on them because they run their whole company on it. The whole processes are... It's a change of process.
+
+So as a result, I think that they're gonna realize that that data is also valuable, they're gonna probably charge more for it, and they're gonna make more... They're gonna turn into consumption based pricing on accessing that data. And I think there's a chance that actually their revenues will accelerate because who's using that data? It's other agents. Yeah.
+
+And agents use that more than humans did in the past. So that's how it happens. Now some of them might just sit on their butts and do nothing and just say that this is gonna be awesome and jack up the prices. Those are gonna be the ones that be disrupted and replaced first. Others will evolve and, you know, come up with innovations that actually keep them relevant for...
+
+In in this next era that's coming. Yeah. It seems to me like what you described is... So there's an abstraction layer that is going to be accessing all of a company's knowledge and then applying super intelligence to it or the, you know, whatever level of intelligence to It seems to me like that'll be like the most vied after space like, in the history of enterprise. Uh-huh.
+
+Right? Like, the labs want that. Like, you want that. All the application companies want it. All the consulting companies want it.
+
+Like Yeah. Who... Like, how do you win Yeah. In that in that? By the way, I would I would actually separate out.
+
+There's something we didn't talk about. We didn't talk about the consulting companies, and I think they play a very, very important role here. But, yeah, I think there's an interface that everybody will use, and people don't wanna use 15, 20, 30 agents. There's so many providers of these agents, but we're gonna settle on some interfaces that becomes our... Like, just like Google Search became the interface of the Internet.
+
+There'll be, like, some search interfaces. There won't be that many of them. But then I think underneath the hood, there's gonna be an orchestration of finding the right metadata and doing that search really effectively. That's, I think, for instance, where Databricks will play with the ontology that we have. That, I think, is extremely important.
+
+Then there's the data that feeds the ontology. That's the Databricks core business that we had for many, many, many years. So I think those layers will be there. But back to what I was saying about in the beginning when I say how I run Databricks, I'm like 10x more productive. I use Genie, all of that kind of stuff.
+
+If you look at large enterprises, one of the biggest challenges they have is that the existing humans in the organizations are not adapting or changing the way they use, you know, AI. They just... You know, they go, they listen to talks by us and others, and they're, like, blown away. But then the next day, they go to work and they do things exactly the way they do. Process.
+
+They've got their systems. Like... Yeah. Exactly. I get it.
+
+So I actually think it's gonna be a great next bunch of years to look at the business processes of all the existing large corporations and help them actually modernize. And that's, I think, what the consulting firms will do. We saw... We're already seeing, like, a Palantir. We're already seeing...
+
+Saying that they are a consulting firm, but I'm just saying they help organizations modernize and move to this future. Palantir, we see Cognition. We see Factory. And I think those companies are gonna do great, and I think we're gonna have five, ten years that we will need to do this. This is not gonna be a six month thing.
+
+In six months, everybody's modernized. Yeah. Or twelve months, everybody's modernized. This is gonna be five, ten years. Yeah.
+
+This is why the diffusion will take long diffusion time. Will take five, ten years, and the people that are in that business are gonna do great. I think eventually also the Accentures and at least those of those that are... You know, the Deloitte's that are awake and ready to go, the Caps, Gemini's, so on, they will also get in there and add a lot of value similar way that those other companies are doing. And some GSIs might sit on their butts and do nothing, and they'll kind of, you know They'll go away.
+
+Win their way just like the SaaS applications and others. But, yeah, I think they're gonna... This is gonna be extremely important, and people are gonna be surprised. How come these... We thought we counted them out.
+
+Yeah. Well, no. Actually, they're the ones that are modernizing the whole economy. Yeah. Yeah.
+
+What what is one thing that you think is overhyped in AI, and then what is one thing that you think is underhyped in AI? Oh. K. I I actually didn't get this question. So I don't know.
+
+You told me to go off script. Yeah. You went off script. Okay. Great.
+
+Well, overhyped, I think, RSI, recursive self improvement. I think it has to do with the fact that people read Bostrom's 2014 book called superintelligence, and they freaked out about, like, you know, the future where AI takes over and, you know, paperclip maximizers and where we all become pets. And in that, he talked about RSI, you know, recursive self improvement. Now coding is really good today. So I think a lot of people in the labs are sitting there, and they're like, oh my god.
+
+I'm not doing that much coding. This thing is doing, like, 95% of it. What if it does the last 5%? Isn't that RSI? Then it's game over.
+
+Yeah. But I think it's overhyped because that doesn't mean that we get to superintelligence. Right. You know? That just means that it's writing its AI slop code, you're pressing okay.
+
+And maybe you don't need to press okay anymore. You know? It can just do it itself. But it doesn't mean that we're gonna get to superintelligence. To get to superintelligence, we still need...
+
+We we need this kind of loop, which we're nowhere close to getting to, where the next model you train should take significantly less time. The next model you train should use significantly less resources so that we don't run out of energy, and the next model better be much smarter than the current model. And you better be able to do all those three things that I said in a loop almost forever. Yeah. So next model doesn't cost 100,000,000.
+
+It costs 50,000,000, then 25,000,000, 10,000,000, 5,000,000. You know, eventually, it costs, like Yeah. We're certainly not going in that direction right now. The other way around. We're building bigger and bigger clusters, you know, it's, like, harder and harder.
+
+So I think RSI is the thing that people are... People think that, okay. 10% risk of humanity extinction because we have RSI, and that's gonna happen. I think that's the... I I don't think that's...
+
+Yeah. What about underhyped? Underhyped, I think agents eventually will actually start. You're gonna see productivity gains throughout the economy. It just might take a little bit longer, and maybe people are sick and tired of the one on one or whatever.
+
+The billboards that are saying agentic this and agentic that, they'll be sick and tired of those billboards, but that's actually when when it actually delivers on its value. Okay. So to wrap up, related to that, what is one thing or multiple things that would change the average American's workday as a result of AI? For... Maybe for the better.
+
+Yeah. Obviously. I was gonna go really dark there. No. Just kidding.
+
+No. But I I do think that the agentic work... Actually managing lots and lots of agents. I think we all become basically managers. I mean, it's already...
+
+That's what I do. As I said, I mean, I joked in the beginning, I work for Genie, our product Genie. Yeah. It kinda tells me. And, like, it's...
+
+In many ways, it's steering me. So I think that a lot of us will be managing a lot of these agents. That's that's where the job becomes, And it does a lot of the core thinking for us. We steer it. We also need to be there for liability reasons because this is another...
+
+This is a downside I've seen where we'll say, oh, you know, oh, the quality of this was really bad. Who did this? Oh, the AI did it. No. No.
+
+No. But who's liable? Oh, not me. Like Yeah. Somebody's put that.
+
+I don't know. The AI team something. So I think that there will be a human in the loop for those aspects of it. So I think, yeah, we move more towards being managers of this intelligence and And, hopefully, work on higher higher order bits. Right?
+
+And, you know Hopefully. That's what we will tell ourselves. I love it. Alright. I'll leave.
+
+Awesome. It was a blast. Thanks, Thanks. Thanks for listening to this episode of the a 16 z podcast. If you like this episode, be sure to like, comment, subscribe, leave us a rating or a review, and share it with your friends and family.
+
+For more episodes, go to YouTube, Apple Podcasts, and Spotify. Follow us on x at a sixteen z, and subscribe to our Substack at a16z.substack.com. Thanks again for listening, and I'll see you in the next episode. This information is for educational purposes only and is not a recommendation to buy, hold, or sell any investment or financial product. This podcast has been produced by a third party and may include paid promotional advertisements, other company references, and individuals unaffiliated with a sixteen z.
+
+Such advertisements, companies, and individuals are not endorsed by Ah Capital Management LLC, a sixteen z, or any of its affiliates. Information is from sources deemed reliable on the date of publication, but A16Z does not guarantee its accuracy.

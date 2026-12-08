@@ -1,0 +1,901 @@
+Support for this show comes from Jira by Atlassian. We've all had days filled with meetings, message replies, and status updates, all waiting to reach 6PM and wonder where all that time went. Jira by Atlassian is an all in one project management platform that brings together your most used tools, apps, and AI agents. It uses the context your team works from and keeps tabs on your work so you can finish your days knowing exactly what you accomplished. Jira by Atlassian gives teams the context, visibility, and control to move work forward.
+
+Try it free at jira.com. That's jira.com. Support for the show comes from ServiceNow. AI is moving fast across the enterprise. But without visibility, it's just chaos.
+
+Different tools, different models, different teams using AI in completely different ways. ServiceNow turns that chaos into control. With the AI control tower, you see all your AI across the business in one place. What it's doing, what it's done, and what it's about to do. So you stay in control.
+
+To put AI to work for people, visit servicenow.com. Support for the show comes from Tanium, agentic defense at machine speed. IT and security operators can't protect what they can't see, and they can't fix what they haven't found. Tanium closes that gap with real time visibility and machine speed control of endpoints, bringing security operations, exposure management, and endpoint management together on a single unified agentic platform. Tanium Atlas, the agentic intelligence layer, turns real time truth into governed action with a single operator controlling millions of devices in seconds.
+
+To learn how Tanium delivers real time visibility agentic defense, visit tanium.com. Hello, and welcome to the Vergecast, the flagship podcast of not telling them about your sex. I'm your friend, David Pierce. This is the show we're doing today, people. I didn't want this.
+
+No one asked for this, but we are going to talk about Jensen Huang's sex today. We sure are because he talks about it with our nation's lawmakers, a distinctly unsexy group of individuals. I'm David Pierce. He's Eli Patel. This is basically the...
+
+This this continues to be the story of the week. Jensen Huang was in front of congress today, Thursday, as we're recording this. He did us a great kindness of finishing his testimony just before we start recording the podcast. Worked out great. Have a lot of stuff to talk about.
+
+There's some Google news. Brendan Carr remains up to stuff. Lot going on this week. It is... It's the first week of December, and I just wish everybody would, like, stop.
+
+Like, do you remember when we would get to Thanksgiving and then there would be no news for six weeks until CES? You just take your foot off the gas. What a life that used to be. Those were the days. Speaking of CES, we're taking over the Brooklyn Bowl basically for most of the day in Vegas.
+
+We're doing a live VergeCast at 06:30PM on Thursday, the seventh. You're doing a decoder... Like, a couple of decoder y things before that. Right? Yeah.
+
+So we now work at the same company as Billboard. Billboard has an excellent music reporter named Christian Robinson who's paying a lot of attention to music AI. So she and I are gonna do one together, and then we're gonna do some other stuff. It's gonna be very cool. There's one listener, one notable Virchast listener who I would like to appear on that show.
+
+So if you're listening to me Well and your buddy, can you just... Can you send us the confirmation email? Let's put it out there. We need to use this podcast to make failed threats more often. I really like that.
+
+I'm just saying what... Enduring truth of the Vergecast is everybody listens to the Vergecast. It's it's it's... Hi to all of you. And speaking of which, the other bit of housekeeping we have to do here is to say thank you to everybody who's been sending us all of their wrapped things this week.
+
+This is when Spotify and Pocket Casts and Apple Podcasts and YouTube and everybody are sending all of their recap things. Maybe nothing brings me greater joy on the Internet than seeing our shows at the top of people's list, particularly when the Verge cast is above Decoder. That's the thing that brings me the most joy. And when they're both above Waveform. Let's just call it out now.
+
+Also very important. Our our friends and rivals at Waveform. Yeah. It's it's really annoying because we actually really like all those guys, and they are obviously our enemies in this space. It's very funny.
+
+But thank you to everybody who's been sending them, and also shout out to our friend Pranav who is having a birthday this week, and we were top of their wrapped. That's how you get a birthday shout out is listen to thousands of minutes of us yapping at each other. Your brain. For a year. In your brain, man.
+
+Do it. Thank you to everybody who's been sending them. Keep sending them. We we send them to the team. It's...
+
+It makes us and everybody feel good. It's it's fun to know we are doing this with lots and lots of other people. The CES URL, by the way, is theverge.com/vergecastlive. It's also in the show notes. Go there.
+
+RSVP. It's free. Come hang out with us. Come bowl. January 7.
+
+It's gonna be awesome. Now we have to talk about Jensen Huang. I have filibustered long enough. You have. And I and I just wanna say this for the audience as as clearly as I can.
+
+As we are making the rundown, David said, this is all stuff people don't wanna hear about. And my belief is that this is all anyone who wants to hear about because it is out of control. Both of those things can be and are true at the same time, which is the delightful state of the tech industry right now. So there... There's a lot of weeds to get into here, but this testimony from Jensen Huang has been in the works for the last week or so, particularly since he came back to being CEO.
+
+This saga is now almost a month old, I guess. We've been at this a while. This has been the biggest story in tech for some time. They keep spiraling out in new directions, but this is the first time in public that Jensen Huang has really had to sit and answer questions about what has been going on inside of his company for the last several years. Big picture, how do you feel like he did?
+
+Very badly. He... I I think Jensen got his ass kicked today. And in a way that he probably was expecting but was not prepared for. Does that make any sense?
+
+Like, he knew the questions would be hard. But Jensen and the rest of our nation's AI CEOs are very used to friendly interviews Yes. And having their minds coddled on x, the everything app. And I'm I'm just gonna keep saying this. The more time the tech industry spends talking to itself on x, the softer and softer their brains become.
+
+I agree. And in this case, the... You know, there was a midterm election. There was a full rejection of corruption in America. There was a rejection of data centers.
+
+You saw those results as clearly as you could. And then a week later, they did staggering corruption to reinstall Jensen Huang as CEO of this company in a way that implicates our national security interests, that implicates just, like, good sense and fair dealing. And I watched this hearing this morning, and I watched Tim Scott, the Republican chairman of the Senate Banking Committee, open by saying, oh, we're gonna shut down these exports. Like, this is over. And I watched senator Elizabeth Warren, who's gonna be the incoming chairperson of the senate banking committee, just light up with joy.
+
+Yep. Because she's gonna get to do this a lot. And she pointed out something that I've been thinking about the whole time, which is famously, Jensen Huang has an ever increasing number of direct reports. Yeah. Last year, Business Insider reported specifically closely.
+
+Is the most decoder made of all time. Last year, Business Insider reported that Jensen had 35 direct reports, then it went up to 55 at one point, then it hit 60. A couple weeks ago, The New York Times reported that it was more than 60. Oh my gosh. So this this number is just inflating.
+
+Every new person who gets hired at NVIDIA just rolls right up to Jensen. We're just doing spec inflation on on direct reports. And then, you know, NVIDIA promised that it would hire a new chief compliance officer, a new chief security officer. Those people were supposed to report to the board, but it's also rumored that the board is gonna totally turn over and be fired. So all those people are not gonna report directly to Jensen Huang, which would bring his total up depending on what number you believe to something like 68 direct reports, which is insanity.
+
+Yeah. And then he goes to congress, and in the the closed door testimony earlier this week, he said he he many of the answers were very lawyerly, and he said he didn't know. He couldn't recall. I don't believe this happened. And Elizabeth Warren opens her questions with, how are we to believe that you are the singularly important figurehead of NVIDIA that manages the whole company tightly with your 60 plus direct reports, and also you have no idea what's going on.
+
+Right. And she just stayed on that the whole time. So to me, it's... And Jensen looked like a deer in headlights throughout many of these question and answer back and forths. I just don't think he was ready for the bipartisan intensity, of this questioning.
+
+I think he might believe that he's protected by the Trump administration. But every time another senator would say, so JD Vance called your board of directors and said it would be okay, I thought to myself, JD Vance hates that they keep saying this. Yes. Like, they're all gonna run away from him too. It seems like the president didn't think he did a great job.
+
+Yep. It all just seemed bad. What do you think? I felt basically the same way. And to your point about the bipartisanness of it, the most striking meta piece of this to me was that it didn't go the way these hearings normally go.
+
+Right? We're we're used to a whole generation of these where a bunch of social media CEOs get dragged up, and it turns into essentially the CEO sitting quietly while a bunch of senators yell at each other slash the camera. And it's a lot of grandstanding and a lot of long speeches without asking questions, and you can immediately tell which side of the political line each person falls on based on how they approach the the actual topic at hand. Today was not like that. Nope.
+
+This was... There there was a little bit of grandstanding. There's always a little bit of grandstanding. There were a couple of people who just pronounced things and then yielded their time, and it's like, well, cool. We're doing great.
+
+But for the most part, this was about as, like, content heavy and actually filled with a bunch of senators who seem to be up to speed on what they're talking about as anything. Like, there was no senator we sell ads moment in this hearing at all. Actually, there was. There was, like, a very funny micro bombshell before the hearing began. MS Now reported that NVIDIA had gone to various senators on the committee and asked for the questions in advance.
+
+Woah. And, apparently, you know, this is a sort of, like, backdoor dealing that app... Sometimes happens. But this time, they were so upset about it that they leaked, and they're like, he wanted to cheat. Really super cool look for NVIDIA to keep playing that particular game.
+
+Yeah. Because because famously... And this is true. I believe it was McKenna Kelly, our former reporter McKenna Kelly, was really great. She wants an entire story about how senator we sell ads was a was a plant.
+
+Oh, really? We we It was a manufactured moment so he could say it that backfired, and the senator is supposed to Yeah. But, no, in this case, the idea that there would be any sort of manufactured moments was so out of bounds that it immediately leaked. Yeah. And it was...
+
+I I think we've been looking to see what this group of congresspeople was going to be most focused on. Like, are are they are they worried about the goings on inside of NVIDIA? Are they worried about NVIDIA's relationship with the Trump administration? Are they worried about export controls? Are they worried about China?
+
+It turns out the answer is everything. Yep. Like, it... This was as sweeping a set of questions about what has happened inside of NVIDIA and in the chip industry over the last, like, three years as you really could have asked for. And I was I was so struck by the fact that it was very clear that everybody knew their job was to show up and be serious about this.
+
+And we... We've... There's been a lot of really good reporting about the ways that congress has broken with Trump in particular. Trump just want... At least at the beginning of this hearing, it seems like he may have changed his mind, but at least at the beginning of this hearing, wanted to just wash his hands of all of this.
+
+Right? He's like, we have to protect our geniuses was what he said about Jensen Huang. Like, we have to put him back, install him as CEO. Good for the world. It's good for the market.
+
+It's good for America. Move on. And congress fairly clearly, including a bunch of pretty staunch Republicans here, absolutely did not do that. Yeah. And I think if if nothing else as a signal of what is to come for Jensen Huang and NVIDIA, like, even forgetting all of the content of it, just the actual outlines of the hearing itself, I would be deeply terrified of what's coming for me if I was in NVIDIA right Can I underline the the the Trump piece of it for one second?
+
+Yeah. Congressman Brian Mast is the chairman of the House Foreign Affairs Committee. He ended one of those closed door sessions by saying, I don't think Jensen Huang should be the CEO of NVIDIA. Do you know what district Brian Mast represents? No.
+
+The district Mar A Lago is in. I didn't know that. Oh, boy. Yeah. It's just like that's where we are.
+
+Like, no one no one wants to get tied to this boat anchor. NVIDIA as a company, now as a CEO who can't go anywhere without a cloud of doubt and uncertainty. Actually, the best thing for NVIDIA would be to wash their hands of this. So that was in the past. Jensen, you should investigate him.
+
+And now it's the guy being investigated is the top of this company, and every single thing he does will come under scrutiny. And no member of congress believes him. The number one takeaway from this entire hearing was senators on both sides of the aisle just bodying up and saying, no. Actually, I don't believe you. Nothing you say sounds truthful to me.
+
+Right. And this is to your point. This is what was happening on on Tuesday too. In the closed door interviews, he spent basically eleven hours being like, I don't know. Mhmm.
+
+Yeah. That's... You you must know. Like, there's a set of things here that surely you know. And actually, we should play a couple of clips here because I think one of the versions of this that I thought was most interesting and most telling was with senator Elizabeth Warren kinda right at the beginning.
+
+Right at the top. Yeah. She just she just dove in, and she started asking questions about this thing that Jensen Huang has said in the past, which is basically, don't worry about the the export controls. We know where all of the chips go. We have counted them.
+
+We know where every single one is. He... That is a thing he has said before, and she just threw it right back in his face. Let's just play this clip. You are under oath, I remind her.
+
+Was that a true statement? Mega Speed, we invested that a true statement? This is just an easy yes or no here. Mega Speed was one of your biggest customers reportedly buying more than $4,600,000,000 in NVIDIA chips. Now just two months ago, you insisted in a Bloomberg interview that there was no evidence of chips smuggling.
+
+You didn't say, I don't know. There's contradictory evidence. Maybe yes. Maybe no. We performed an internal investigation.
+
+This is what we think. No. That's not what you said. You said you'd, quote, studied all the deployments of our GPUs. That means where they ended up, and you counted everyone.
+
+You counted everyone So of those what I wanna know now is when you made that statement two months ago, was that a lie? Or if it was true, tell us right now, how many chips did NVIDIA sell to Mega Speed and which ones were deployed to China? It was not a lie. It is my belief that Mega Speed had not diverted chips to China. I...
+
+I'm sorry. Let me just make sure I understand here. The point I'm making is a factual question. You did not say, I think that's the right answer. You stood in front of Bloomberg.
+
+You stood in front of the American public, and you said, I counted every one of those chips, and I know where they went. You are under oath, I remind her. Was that a true statement? Mega Speed, we invested half of man's fat. There's just an easy yes or no here.
+
+I made truths... I made statements that were truthful. I made truths. It's a long pause. Yeah.
+
+It's it's a long pause. It's also like that is an unanswerable... Like, there... There's no win for him in in the answer to that question. Right?
+
+Because what what he's doing is... What he did before was say something that I think is is now in retrospect, obviously not true, which is that he knew where all the chips are. And he kind of went around in this hearing acknowledging that he doesn't know where the chips are. And in fact, they still don't know where all the chips are. And in in fact, they have a fair amount of work to do to figure out where all the chips are.
+
+And in fact, they don't. He kept saying we sell the chips to people who make computers, which is just an incredible phrasing. Yeah. Because, like, at GDC this week, they were showing off computers. They're gonna launch the space.
+
+It's like, you know, you also make the computers. Yeah. Yeah. There there... There's a lot in that question, but the the thing that jumps out to me is these guys are not used to accountability.
+
+And so if you... There's a reason senator Warren kept saying you're under oath. Yeah. And she said a lot Because you can't just bully a Bloomberg reporter, which is what Jensen had done the last time, by saying whatever it is you want. I will quote my friend David Pierce.
+
+You can just say stuff. They're all very used to just saying stuff. Yes. And in particular, just saying stuff and having an army of syncopants and bots on x tell them how smart they are and have any amount of criticism deflected by their peers. And this is just a thing we have seen over and over and over again, particularly in these two years of the second Trump administration, where you just bully your way through any criticism and there's no accountability because you are corruptly protected by the administration.
+
+And so just here, you could see, oh, you said this before. Did you mean it? Is actually... It it, like, it tears out the foundation of the the worldview here. Yeah.
+
+Because It's a pretty powerful question. Right. Was that true when you said it? Because right now, it doesn't seem true. And if you lie, you're in you're in actual trouble.
+
+I mean, it... The whole hearing was like this from both sides of the aisle. And I think substantively what we learned here is that NVIDIA, in fact, did not know where all of the ships had gone and maybe has not known They... No. They haven't wanted to know.
+
+It it came up... The the concept of willful blindness came up in this hearing several times. You you... There's the the letter of the law and the spirit of the law, you're saying you complied with the letter of the law because Howard Lutnick said it was fine. Right.
+
+But the spirit of the law is that the Chinese government should not have these chips. And you knew that Mega Speed's biggest customer is Alibaba, which is a contractor for the Chinese military. And Jensen was like, I was happy that Magus Pit had a customer. Right. And it's like, well, you definitely knew.
+
+Right. And it becomes incredibly helpful to willfully avoid ever putting two and two together. Yep. Right? You're like, well, I I know two facts, and I'm just gonna make sure I never think about them at the same time, and everything will be fine.
+
+And... But the the mega speed part of this obviously continues to be a huge part of the story. Right? It is it is central to the timeline of everything, which I thought was really interesting. This is another thing that came up over and over and over was when did Jensen Huang's relationship with Alice Wong, who is the executive at Mega Speed...
+
+No relation, my favorite parenthetical that everyone has to write all the time. When did it start? Which it seems like he said in his testimony was at the end of twenty twenty four, and it continued to early twenty twenty six. During that time, he claims he had no idea what was going on. This is a normal business relationship.
+
+Also during that time, the US government was investigating her ties to the Chinese government and believed her to be an asset of the Chinese government. Nvidia, the company that he runs, also put Mega Speed on a do not sell list. So it just... The the idea that he can credibly say, how could I possibly have known anything was amiss with when I was in this relationship with this person? You could just see over and over and over every senator just point at it and be like, either you're an idiot, or this doesn't make any sense.
+
+Yeah. Or you're lying. He also conceded that he did have a security clearance in the United States government, which requires him to disclose relationships with foreign nationals, which he did not do. Right. He said his lawyers told him he didn't have to.
+
+And in my in my favorite... Favorite is a strong word. In the most emotionally charged exchange, the one that made me feel the most bad feelings, They asked him about the statement that NVIDIA's spokesperson, John Rizzo, put out when they were first being questioned about Alice Wong. Right. And NVIDIA's official position on the record to John Rizzo, everyone printed his name.
+
+Yep. Which is the thing the Verge does all the time. The people... All their outlets only do selectively, and I I could see when they all chose to print John Rizzo's name that there was a reason for it. Yeah.
+
+You could feel it. The initial statement from NVIDIA from John Rizzo was this relationship is totally normal. It's not unusual anyway. And so then, obviously, it came out that they... There had been an affair.
+
+And so Jensen was asked about it, and he gave what I think will go down in history is truly one of the most embarrassing moments in in tech policy congressional testimony. Let's run it. I did not share my Oh, is that I did not I did not share that I had sex with Alex... Alice. So you deliberately mislearn your own representative who went to the public to make a statement on behalf of your company and your shareholders.
+
+You deliberately misrepresented that. I did not share information about my sex with Alice. Well, that's... So effectively he went up and made a false statement. And you knew about it.
+
+You didn't correct it after the fact. You you tried to get by by misdirection. I confess this was the time in the hearing I most felt bad for Jensen Huang. Like, first of all, he calls her Alex at one point. Like, there...
+
+No one has ever been as uncomfortable as he was in that moment. And and for a guy who... Whose marital infidelity has become global news and is very clearly embarrassed by that, like, however you wanna feel about the rest of it, it is very... It is clear to me that that sucks for him. And just to watch somebody, like, to tell them about the sex.
+
+Well, you're you're you're you're very simple. I appreciate it. You're a nice guy, David. What are you talking about? How did he not know that question was coming?
+
+Oh, he may have known that question. Brain assemble the words, I did not share information about my sex? So my my What? My friend and and excellent reporter, Icy Lapowski, posted somewhere theorizing that he either chose or was coached to say the word sex instead of relationship because relationship implies, like, an an intimacy and a a closeness that he has to run away from. And that actually...
+
+And this comes up a couple of times. He needs people to believe that this was basically a a relationship built on sex and nothing else. Because it's like, the minute you get to relationship, you get to, yes, you left your phone and laptop in a hotel room that she had access to. Yep. Which opens up a new universe of problems for him.
+
+What... He needs to come off this story saying, this was just this was just sex. The only problem is that I cheated on my wife. Nothing else even happened. Yeah.
+
+It didn't work. It didn't he work. Chose this horrifically awkward way of doing this. I just... I I watched this moment, and I I agree that there there there is obviously a lot of prep.
+
+Right? There are a lot of prepared answers in in the way these things go. In that moment, his brain short circuited. Yes. Very much so.
+
+And that was the wrong answer. Right? Because why did you lie to your spokesperson who then lied to the press and, by extension, your shareholders Right. Is five lawsuits. Yes.
+
+But just right there, there's a lawsuit. Did you materially misrepresent your company's finances and shareholders? It is contained in, are your dealings with this company that represents potentially 20% of your revenue above board, or were you sleeping with one of its executives? And even if you condense that down to I did not tell them about my sex, you're still sleeping with the executive of a customer that may or may not represent 20% of your revenue, and you lied about it. So you just fired off a lawsuit right there.
+
+This is what I'm saying. Like, I don't think there's a way... Yes. Jensen came back, but his position atop the company is not survivable, all of the things that will happen now. Right?
+
+All of the... I mean, if you are another member of congress and you watch this hearing today, all you want is to have one of your own. Like, what do you want most for Christmas? Six minutes with Jensen Huang on on the stand. Right?
+
+If you are a a a plaintiff's attorney and you represent any NVIDIA shareholders, probably that question and answer alone gives rise to a shareholder lawsuit because you materially misrepresented your relationship with a customer, which in normal business history is enough to get you fired. Right? Like, you just... You lied. You you looked at a lie, and you said, fiery.
+
+Right? Like, that's bad. Again, I don't have I don't have the same sympathy as you for this. This is why we... We're good cohosts.
+
+I have a heart, and you don't. It works out great. Look. The other... The woman, the NVIDIA executive that he was having affair with is on leave, and then he denied that he didn't know what was going on with her.
+
+Right. And this this came up a couple of times in a couple of different ways, this question of, isn't it outrageous that you get to do this and be CEO of your company? Right? And and they brought this up in the in the case of the the the cheating with a with a subordinate who works for him, one of his direct reports, who is in fact on leave, and I am I am so certain Jensen Huang knows that. Yeah.
+
+There's just no shot he doesn't. And and basically, the question is like, isn't it outrageous that that is how this works? And he, yet again, went out of his way to be like, Yeah, I think that's bad. That's why I resigned. The board didn't ask me to quit.
+
+I resigned because I felt so bad about what I had done. And I think he wants to pin all of it on that intra company relationship. And that was just a fascinating gambit that didn't work at all. No. That he's like, I resigned.
+
+I'm the good guy here. I tried to quit, they didn't let me because I screwed up and broke the policy. Say no one believes a word he said. I think the best example of this comes from senator John Kennedy This is the best part of the hearing. Who often sounds like he's beaming in from another planet.
+
+Mhmm. But in in this case, just went for the kill over... And this is like a... Another staunch republic. We should run the clip.
+
+I did not believe she was a spy. It did not raise a red flag. Did did you have security services? Clearly, I should have been more careful. Security services better?
+
+Not... I don't know if anybody vetted her, sir. I... You you wanna... Surely leave to disappointed....
+
+Go, oh, that would've been a good idea. I don't mean any disrespect, but do you think Elvis is still alive? When I started going to China twenty five years ago and video was building video games out...... Can land those...... Did not change......
+
+You can land on the sun if you go at night? One guy They laughed in the background. It's perfect. It's so good. Did you pick up the phone and call secretary Lutnick with whom you're friends and say, do you know anything about Magus P?
+
+Did you do that? What was your question, sir? Oh, I think you heard my question. Okay. So so first of all, I did not know and I still do not know if do you think you can land on the sun at night is a phrase or just a thing people with that accent can say to sun folksy?
+
+I was gonna ask you this. It's a very, like, foghorn, leghorn thing to say. So, like, maybe he gets away with it. That was news to me. Like like, people with British accents can say anything in the advertising industry they want.
+
+Yes. Right? And that's just like a well known thing is is somebody who, like, interacts with the advertising industry. Is it true that if you have a folksy southern accent, you can just make up idioms? Yeah.
+
+You're just a down home country lawyer. You know what mean? Yeah. That's amazing. And then second, the what was the question?
+
+And I think you know. It's, like, incredible. This is because, like, I don't I don't know what the question was. Like know what he was getting at. The question was, did you call secretary Lutnick and say, do you know anything about Mega Speed?
+
+Right. Which by all rights, he should have because the commerce department was supposed to write an order banning sale to Mega Speed. Right. And they were supposed put it on the entity list. And I know this because the treasury secretary of The United States has basically openly blamed the commerce department Yeah.
+
+For not doing this. Because the treasury secretary, Scott Besson, is very worried about AI breaking into the banking system, which we will come to in a later part of this episode. Indeed. So, like, it's just all right there, and it's just... Maybe the accent kept in.
+
+There's actually another clip. Can we just run another clip from Kennedy? I mean, he just... Hates this guy. I don't know how else to say it.
+
+Let's run this one. I I I just What... Which one was the question? Understand. And on top of this, I'm almost done, mister chairman.
+
+You let... You you you let tell us go on forever. Last question. It only felt like forever. And on top of this --...
+
+Second problem. On top of this, you you gave miss Wong, Alice Wong unsupervised access to your phone and to your computer, didn't you? I did not, sir. However, I needed to be more careful. And it is the exact reason You think?
+
+It is the reason why What was the first clue, Charlotte? I don't mean any disrespect. I just find this hard to believe. You're brilliant. So could you possibly not suspect it?
+
+To say I mean no disrespect and then just repeatedly drive a knife into the guy is just It's bad. It's really it's really something. And Kennedy is... He is is is is tight an ally to to president Trump as there is. Yeah.
+
+And so I... You just see, like, I think the president and his administration have quickly discovered that this... They love to flex power. The tech industry came and said flex this power. They did it.
+
+And now the consequences are coming into very sharp relief Yeah. Because all the elected members of congress are hearing from their constituents, hey. We just voted against corruption. And all of them, to whatever extent you wanna believe, they act in good faith or bad, all of them take the national security implications of this very seriously. Right.
+
+It is it is... It repeatedly made clear to me by people I talk to about this, that the fact that China is part of this is crucially important to the whole thing. Yep. That if in fact this were about just like weird accounting practices and how they sell chips, nobody would care. But the fact that you can't do what the Trump administration is trying to do and at the same time say, we are in an existential AI race with China, and we have to win, and we have to do everything that is required to win or else...
+
+I don't know. It's like the end of America or the world or whatever Jason Kalakandis to yell at you about on television. Like, that... You cannot say both of those things at the same time. And I think the the way in which this has so quickly become a losing battle for Trump and Vance seems like particularly, like, those individual people is that you you don't get to yell this much about China and then go kinda throw China an easy one.
+
+So, you know, it's interesting. You could make that argument. I I know what the argument is. It... And Jensen Huang makes that argument all the time.
+
+He says, if we don't sell our chips to China, they will build their own chip industry. They'll close off that market to us, they'll compete anyway. Sure. So we might as well flood the world with our chips, and then everyone will use CUDA and then something. It's very unclear what the something is.
+
+Yeah. Right? It... Is it... Will there be a kill switch on that CUDA platform?
+
+He also argued at one point that we should sell to China so that we can have more tax revenue for the US military, which is just a wild Sure. Through line of things to try and do all at once with selling to China. But if the stated policy of the Trump administration is we will flood the market with our chips such that you're dependent on our infrastructure, such that something, something, something. Okay. You could argue the merits of this policy, good or bad.
+
+And you might have to get all the way to does CUDA have a kill switch because that would be the ultimate reason to have this policy. Yeah. The... It's not what's happening here at all. That's...
+
+Jensen says that, and maybe a bunch of VCs say that. And the Trump administration is like, oh, we like this guy. The market goes down when he's not the CEO. Howard Lutnick is like, my sons run my former Wall Street investment fund, and they're invested in NVIDIA. So I've I've been overlooking this for some time.
+
+Which Trump very straightforwardly acknowledged, by the way. He he was posting on Truth Social during the hearing and and makes just pretty straightforwardly clear that all of... Leave all this stuff alone. We need the market to keep going up. Yep.
+
+He's like, that that is it is how an alarming number of people involved in this story see the world, and it it it is the president saying the quiet part loud there. Right? That he's like, I don't care about the rest of this. The market goes up when Jensen is CEO. So...
+
+And it went down when they took him out, so make him not CEO. One of the other things that really struck me is like, oh, this is a surprisingly substantive hearing was getting into the, well, we can just send our chips in and win that way. I forget which senator it was, but somebody brought up the idea of, like, well, what happens is we bring our technology and our manufacturing prowess to China. We inadvertently teach them how to do it. We we raise a whole ecosystem of people and skill sets and infrastructure that allows them to do it.
+
+And then what we've accidentally done is just taught China how to make high end NVIDIA chips. This is the whole story of China manufacturing, the book Apple in China, which you and I referenced probably three times a month on this podcast. At a conference a couple of weeks ago. He was like, thanks for always talking about my book. And I like, I've never met you before.
+
+He's a nice guy. I'm so glad to hear that. But it is it is that story, and it is it is happened over and over again across industries that that is a important capability of of the Chinese culture and economy. And in this hearing, that came up that they were like, what what you're saying doesn't work because instead of just turning the market over to US chips, what we will actually be doing is giving them all the tools and and know how that they need to just make them for themselves and then kick us out, which is what they've done every other time. Well...
+
+So... Yeah. Again, if you you could have this, like, very intense policy discussion about this, which is weird... Absolutely not happening. The other answer is this is why Taiwan invested in its chip market and its chip manufacturing ability.
+
+And there's a, you know, a Dutch company called ASML, which makes all the fab equipment. How are you gonna negotiate export controls with The Netherlands and Europe, and how is that gonna interplay with Taiwan? And the Trump administration is not running a game of that sophistication. No. They're like, we hate your tariffs and, like, whatever.
+
+Right? And, like, what? It's... Every now and again, Trump is like, I don't know. China will just take Taiwan one day.
+
+That's that's not exactly sophisticated policy. Like, that is not the conversation that is happening here at all. Of course. And so even if you think that that is an outcome, that China will take the NVIDIA chips, reverse engineer them, and manufacture them, you could run that playbook differently. But that...
+
+It... It's still not what's happening here. Right? It's it's still the case that Jensen just was selling as many chips as he could. There's reporting, I believe, in the times of the journal where he was looking forward to the commitments he'd made to buy materials to make chips, his, like, forward manufacturing contracts, and said, we're gonna need more demand.
+
+Like, we're we're rushing towards this cliff Oh, interesting. We don't increase demand for our chips. So he knew he was playing this this game. Right. When in fact, part of his defense throughout all of this has been, well, we have we have unlimited demand.
+
+We can't possibly sell enough chips. Yeah. Why would I be worried about selling them to China? Again, I... You just see congress is not buying this from him.
+
+They're they're not buying these lines of argument. They're not buying this reasoning. There will be more hearings. And as long as Jensen is the CEO of NVIDIA, the hearings are about NVIDIA. Do know what I mean?
+
+Like, they're not about Jensen Huang. They're not about his actions as the deposed ex CEO and founder. What a what a tragedy. It's about NVIDIA's business today. And that is...
+
+If you are... If you're AMD, you're like, we'll hire anyone we want. What... Well, how much money do you wanna spend to hire x NVIDIA chip designers so that after Vera Rubin, you're ready to go with a chip that will beat them, and you're... You know, and you can present your compliance and export control team to congress whenever you want.
+
+Yeah. I I do think in this particular case, you... You've gotta walk away as Jensen Huang and NVIDIA feeling like the trouble has only just begun. That in fact, what is about to happen is he and the company at large are going to be held responsible for the location of every chip in the world. And and and, like, that is going to be run down.
+
+He's gonna do it. The company is gonna have to do it. The government is gonna have... Start to do it for him, and there is going to be a question about how every chip that landed somewhere it wasn't supposed to got there. And he is going to literally have to answer for it personally.
+
+And and like you mentioned earlier, all of his attempts to offload this. Right? He's talked a lot about how it's a really complicated supply chain. They sell to computer companies that sell to main... To sell to retailers.
+
+Then, like... He's like, well, we do our best, but we can't ensure that everybody does. And, like, boy, is he about to be required to ensure that everybody does. So, again, Elizabeth Warren on one this morning kept talking about her package of three bills. One of those bills, she kept saying, would require a tracker in the chips so you would always know where they are.
+
+I think that is a very bad idea. This is a very popular idea right now. There are a lot of people who super backdoor good and encryption is a popular idea. Like, everything sounds great. Like, I think you should build a teleporter.
+
+Just do it. Sure. You know? Like, ideas are great. Like, actually executing every GPU that NVIDIA makes has some sort of phone home ability Yeah.
+
+Is... It's not just like a compliance nightmare. Like, I think that feels like a technical nightmare. Like, how will you implement that? In in what way will you implement that?
+
+Like, that will upend the entire chip industry again in some meaningful way. Yeah. If you know what the plans are to do that, like, by all means, let us know. I would love to find out. But you can see where congress is headed in terms of its regulatory ideas.
+
+Yeah. You ought to put a GPS chip and all the g p... Like, what what are you... What exactly are you talking about? Like, how...
+
+What what network will it connect to to send its coordinates home? So last thing on this, then we should we should move on. But you... When we very first talked about this, when this first started to happen, your theory was that the the most smoke is coming for the up the line people in the Trump administration. That actually the the people who are going to feel the blowback of this the hardest are, like, the the various agency heads.
+
+Howard Lutnick is a dead man walking. So this is what I was gonna ask. Do you do you feel that way still after seeing this hearing? This hearing opened with Tom Tillis, a republican, demanding that the committee subpoena commerce secretary Howard. It did not end with that question.
+
+It ended with Tom Tillis saying, are we gonna subpoena Howard. He's agreed to appear. Well, it's just a formality if we subpoena him. Right? And then there was, like, debate over whether he could argue with the subpoena with lawyers.
+
+We have to take him out of word, and it ended that way too. We're gonna subpoena the board of directors of NVIDIA, and we're gonna absolutely subpoena Howard Mutnik. And whatever primary cycle we end up in for the Republican nominee for president, the fact that J. D. Vance made this strong culture of the border, and then it will come up again and again and again and again.
+
+And so at least those two characters are the knives are out. Right? Treasury secretary Scott Bessen has it out for Howard. Like, these guys hate each other. They've, like, yelled at each other and almost come to blows in the White House.
+
+Like, there's there's reporting that these men do not like each other. And if, again, if secretary Lutnick indeed oversaw the responsibility to put Mega Speed on an entity list and do all this stuff and he didn't do it or he he actively looks the other way, it just doesn't seem like there's a lot of Republican energy to keep that guy around, especially if you're a China hawk Republican as many of them are. Yeah. And to that end, president Trump himself seems to be rapidly trying to distance himself from this. Like, maybe I'm reading too much into two back to back statements.
+
+But during the hearing, he posts this fiery thing on Truth Social about, you know, democratic lawmakers being the worst, and we have to protect the the beautiful Doe that is Jensen Huang, just a... Just this this adorable man who needs us, and we love him so much. Poor fuck boy. Just making his way through the world. And then at the end, he gets on the phone with Maggie Haberman of the New York Times, and I'm just gonna read you what she wrote.
+
+President Trump in a quick phone interview supported Jensen Huang, but instead of pressuring Republican senators said, quote, I feel the Republicans should do whatever they want to do to feel comfortable. And then asked about his attorney general's statement that there were... There was no there there involving Jensen Wagon and Vidya. The president interjected that what attorney general Todd Blanche and John Jay Clayton, the director of national intelligence, said those assessments were, there's no issue at the moment, and then said things could change. That is that is as run away from this as you will ever hear from Donald Trump.
+
+Like, he... He's now he's now two posts away from being like, throw Jensen Huang in prison. I I tried to get this done last time. Look. The the Trump administration loves to assert its authority.
+
+Yeah. We... There's a reason we do the Brendan Carr segment every week. It it is just... It is the pathology of Trump too.
+
+They just Yep. Is our authority. We're using it. We'll back into the legal reasoning or the rationale or foundation for that authority later. That's all probably from the seventeen hundreds.
+
+Yeah. That's all of Stephen Miller. It's all of ICE. Like, that has been how this version of the Trump administration operates. And in this case, it was the president calling the board of NVIDIA, basically strong arming them against a promise.
+
+Johnson Long was not a threat to national security. Right. There's nothing underwriting that promise. There's no pardon. There's no memo.
+
+There's nothing. Yeah. And so now the political suicide of what if it turns out that he is a threat to national security? What if it turns out that this relationship wasn't above board? What if it turns out that he's not stupid?
+
+Sherlock. You know? Like... And he was doing all these things on purpose to goose his revenue. Well, now your backstop of, I promised the board that you wouldn't be in trouble if you reinstate.
+
+It looks horrible. So you have no choice but to run. And everybody who was involved in all of that is gonna run. And the president in particular just says stuff. Like, he...
+
+We've spent months or weeks, years being like, we can't just react to every tweet. But in this case, it's like, oh, you... He tweeted his way into getting the guy's job back. Yeah. Yeah.
+
+I mean Yeah. And I think that that phone call and that relationship came up a bunch too. Right? That Jensen said, again, under oath that there was no promise made. And I would just remind everybody that that is not remotely mutually exclusive from all of the strong arming that we think.
+
+Right? Like, the idea... There... There's been a a theory floating around that actually Trump wanted the US government to get some huge amount of profit from NVIDIA chip sales to China and that he was personally profiting. I think we we know he personally profited when the stock went back up, which is gross on its own, but here we are.
+
+There doesn't seem to be that smoking gun yet, but the idea that Trump showed up and was like, you have to put him back. We have to protect him. I will make sure nothing bad happens to him or you as a result. Not at all mutually exclusive with Jensen Huang saying under oath, there was no there was no retribution required. Yeah.
+
+That is relatively unequivocal. Right? Like, he he is he is saying, and I believe him that Trump did not say, and you will do this, this, and this. But, again, like, to your point with Brendan Carr, the the the phone call is the point. Yeah.
+
+The quid pro quo is there. The I donated to your ballroom so I could get an export license is... It's already on the tape. Did you catch when they were like, you gave $25,000,000 to Trump's ballroom? And he goes, it's not Trump's ballroom.
+
+It's for America. We believe it's a symbol. And they... Whichever senator was those questions just goes, yeah. We disagree about that.
+
+It's very good. It's great. It's very good. Look. All of...
+
+Trump can do whatever. He can protect him whatever. He can't protect him from shareholder lawsuits. Straightforwardly, NVIDIA's board is not implicated in a breach of its fiduciary duty. Jensen himself is implicated.
+
+If he, in fact, directed his spokesperson to lie to the press about the nature of his relation, that is just a shareholder lawsuit. And it's... You know, I was... You mentioned Jason Kalkanis earlier. So last week, I was on Seth Rolls Show and I missed out money power politics, and Jason was there.
+
+And he just mile a minute, and I was just trying to connect all the dots of his ideas. And you you just go watch this clip. It is remarkable. He got all the way to if Jensen Huang is not the CEO of NVIDIA, trying to invade Korea. Like, that is just a straight line of thoughts that came out of that man's mouth.
+
+Yep. But in the middle, I was just trying to ask him, did he lie did he lie to shareholders? I asked him, like, three times. Did did Jensen Huang materially misrepresent up to 20% of revenue to the shareholders in video by not being honest about this relationship? And he goes, I don't know what that...
+
+I mean, he lied to his board. And it's like, dude, that's enough. Like, you don't get... You can't hand wave that one. If you lied to your board, you lied to your...
+
+That's enough. And there's nothing that president can do politically that will stop that train from being on its tracks, especially because everyone is an Nvidia shareholder in this country. Another theme that came up in this hearing over and over and over again. Like, if you are in a four zero one k, if you're an index fund, you're an NVIDIA shareholder. Right.
+
+And in that sense, actually, it is sort of remarkable that everyone is pushing this hard because there is a clear understanding that NVIDIA is uniquely powerful in this particular way. And the the thing he has going for him, Jensen, in this case, is we saw what happened to the stock price. Right? Like, he he is... He was made invincible by the fact that everybody lost a lot of money when he went away and then made it all back when he came back.
+
+And I think that made him feel very powerful and made Trump feel very powerful, and this hearing made very clear that congress is not worried about that particular consequence or at least is not gonna let that stop them. Two things. One, by our ethics policy, we at the verge are not allowed to hold any individual stocks, but all of us have, like, four zero one k's through our employer. All my money's in baseball cards. People should know that.
+
+A very good friend of mine, admit Me too. He's just been, like, gambling on football cards for, like, a long time. I was like, you gotta get some help. But, like, you know, like everybody, we have index funds. We have four on k's.
+
+And, like, you're all in the stock market, and it's the idea that the index fund corrupts because everyone's invested in every company and the companies are then governed by people with conflicting overlapping investments is not a niche idea. Like Right. This is a cover story of notable anti capitalist rag Bloomberg Businessweek about the problem within next months Yeah. In this specific way. Like, if the whole country is invested in one company and the stock goes down when one guy can't keep it in his pants, the whole country has a problem.
+
+Yep. And, actually, what you would want is more diversification so the people who've shorted NVIDIA have more incentives to, like, reveal the info... Like, whatever it is. Right. Anyway, I'm just saying it's it's like...
+
+On this show, it's like I inter... I agree with the Wall Street Journal and Bloomberg, like, all the time. It's tough scenes. It's rough for me. The answer is build better, more resilient systems, not protect the kings of tech companies at all costs.
+
+Yes. But the Trump administration so far has picked that second thing pretty aggressively. Alright. We should move on. There there will be lots more to talk about.
+
+There... Like you said, there will be lots more hearings, including, I think, in two weeks with with Lutnick. Right? We're gonna... December 17, we're gonna just do this all over again?
+
+Yeah. It's all it's all coming again. And then there... And then the new congress will be set. Right.
+
+And that's all... Everyone wants a piece of this. Congress as a series... As a content house is only getting started. Yeah.
+
+It's it's... I'm so sorry to everyone who wants us to do less of this because it's going to be very hard for us to do less of this in 2027. But, hopefully, people make cool gadgets. Johnny Ive will do some stuff, and we'll lead the show with that. I promise.
+
+Alright. Let's take a break, and then we're gonna come back. And we need to talk about whether the world is ending in a different way. We'll be right back. NVIDIA.
+
+NVIDIA's NVIDIA. NVIDIA. Your company NVIDIA? NVIDIA complied. NVIDIA.
+
+I am good for NVIDIA, and NVIDIA is good for the industry. Is anyone else at NVIDIA? I'm from NVIDIA. At NVIDIA. NVIDIA.
+
+NVIDIA also. NVIDIA. NVIDIA. NVIDIA except for NVIDIA. Nvidia's Nvidia.
+
+Nvidia. Nvidia. So does Nvidia have Nvidia chips. Nvidia Nvidia chips. Nvidia's code of conduct.
+
+Mega speed before Nvidia. The uncertainty around Nvidia. And Nvidia's dealings with mega speed. NVIDIA's chips. Investigation into NVIDIA's.
+
+It's the sale of NVIDIA chips to China, CEO of NVIDIA. Support for the show comes from Verizon. Verizon knows that holiday decisions and holiday deals can be complicated. Should I spend the holidays with friends or family? Who do I need to get gifts for?
+
+What should I get them? How hard should I go on decorations? So many questions. If you want a holiday decision that's not complicated, here's one. Switching to the Simplicity Plan from Verizon.
+
+One plan, one price. Just $30 a line per month for you or the whole family. The holidays are complicated. Switching to Verizon and shopping their best deals is simple. For new customers, $30 a line includes autopay and switch discount.
+
+Unlimited data is restricted to on device smartphone usage. Domestic data roaming at two gigabyte speeds. Additional taxes, fees, and terms apply. Support for the show comes from Fetch Pet Insurance. If you have a dog or cat, here's something you need to know.
+
+According to Forbes, one in three pets will need emergency treatment this year. And every six seconds, a pet parent gets hit with a vet bill over 1,000. Vet bills don't have to hit that hard. Fetch is a pet insurance that covers accidents, illnesses, and emergency visits and pays back up to 90% of eligible vet bills. No wonder pet parents give Fetch an excellent rating on Trustpilot.
+
+Get a free quote in minutes at fetchpet.com/save. That's fetchpet.com/save. Support for the show comes from AWS AI. AWS AI is powering transformation across the world's leading organizations, moving AI from possibility to production at scale. Like how AWS AI helps Formula One turn race day data into real time insights that bring fans closer to the action, or how it helps booking.com personalize every trip for travelers around the world.
+
+AWS AI is even transforming how things get built, helping Siemens power the production of smarter cars. Across industries, AWS AI is helping businesses innovate faster, lead with confidence, and transform what's possible today. AWS AI is how. Alright. We're back.
+
+So yesterday on the show, we talked to Hayden Field on our team about Anthropix encryption research, which a week ago had everybody in a in a tizzy about the end of encryption, the end of cryptography, everything is gonna fall apart. Then Anthropic puts out its research, and it's actually about some, like, theoretical fact about far future encryption and everybody untizzies. And then over the last twenty four hours, Neil, I I would say everyone has kind of retizzied. We're in a we're in a tizzy. I said we needed to talk about this in the second segment because it's really important.
+
+David said, nobody wants more politics, and I still do not understand why you think this is politics. There's a statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft OpenAI, and Oracle who don't usually agree on things. You know how pumped Oracle is to be on that list? They're like, we made it. Like, remember us?
+
+We did TikTok. And Neppo baby owns Top Gun now. Alright. Here's the statement. We strongly support the guidance issued by the US government urging organizations to move to the algorithms in the National Institute of Standards and Technology post quantum cryptography standards and to accelerate the migration as soon as possible.
+
+We are working to support organizations, governments, and implementing this change across the Internet. This is an anodyne statement in its way. Although what they're saying is all of the encryption algorithms we use today are soon to be broken by AI, which is a thing people thought would happen when quantum computers arrived. And instead, they... We gotta move to it now because someone prompting something is gonna break RSA.
+
+I think that's what they are saying. And I know this is what they're saying because Matthew Prince, the CEO of Cloudflare, can't shut up about the fact that that's what they're saying. But he's on x right now being like, take this seriously. I beg of you. And everyone's yelling at him.
+
+Yeah. I have an x post from him. He he writes... This is in a in a quote post to that joint statement. He says, do not ignore this.
+
+Do not underestimate it. Yes. We were briefed on something. Yes. It's a big deal.
+
+No. We can't give you all the details yet, but it is urgent to move encrypted systems to post quantum, maybe more appropriately called post AI standards. First of all, what an annoying tweet. Like like, this is where all the people who get mad about vague posting should get mad in the replies of this post. Well, no.
+
+I... The people who are mad at him are Bitcoin people because Bitcoin crashed on this news because it depends on encryption. Yes. And a a particular kind... This particular kind of encryption that a lot of people have led a lot of other people to believe for a long time is going to be secure for a very long time.
+
+So let let me give you the... I still don't think this is a gigantic deal that we all need to panic about argument, and then you can pick it apart as you would like to. What it's... What seems to have happened is that a bunch of people got in a room and decided, okay, this this possible threat that Anthropic has identified is real. It's not imminent.
+
+It's not happening tomorrow. But if we keep going with the ways in which we are approaching cybersecurity and encryption, it will become a problem and this exploit will become possible. So as a precaution way in advance of anyone being able to attack this, we should rethink our approach to some of these long term strategies. And the reason I say this is politics is because the the people, like, leading these... The the fear mongering around this are people like the NSA, which are putting out statements saying that they have, quote, real implications for the encryption systems that protect digital information.
+
+Real implications doesn't mean it's coming. It doesn't mean somebody can do it. It just means we should build on more solid ground for the future that now seems very plausibly to be coming. That can be true, and there is no reason for us to panic and, like, take all of our money out of the banks and start building our bunkers in our backyards. I just...
+
+I I don't see this as we all need to freak out unless... Do you know what this makes me think of actually? And as a thing you and I have yelled at each other many times about on this podcast is the time when a bunch of congresspeople went into a room, got a briefing about whatever was happening on TikTok, and then voted 50 to zero to ban it without ever to this day telling us what they got in that briefing. Oh, well, we know what it was. They were convinced that young people were losing support for Israel because of TikTok.
+
+That's what it was. It was... It it was... It it... The reporting has made that clear ever since.
+
+50 to zero on just that? That's what I... That's that's what that's what has been reported. So... Okay.
+
+But maybe even by us. If this is the equivalent of that for the future of Internet encryption, I am not worried about what is happening. A bunch of people who need to build security infrastructure will now build slightly different security infrastructure until presumably Claude finds a way through that one too, and then this is the game we will play forever and ever. But I don't know. You you seem to see a much more imminent something happening here.
+
+Why? Do. And it's only because of the list of companies. Right? Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle reasonably represent the, obviously, two leading AI companies and then the world's infrastructure.
+
+Sure. I know Google feels bad. The three leading AI companies. I'm... My...
+
+Sorry to our friends at Google. But, like, that's the world's cloud infrastructure. Right. Amazon, Google, Microsoft, Oracle is all of the data on the Internet. Yep.
+
+And then, obviously, Apple makes all the device. Like, you can just see what it is. Like, all they're missing are the actual banks. And I know the banks are are freaking out. Like, the the public reporting from the CEOs of banks and from, again, from treasury secretary Scott is is right there.
+
+This is the thing that they're worried about. Right? Will there be a series of devastating cyberattacks? And if you get to encryption, what next bad thing will happen? And I I think the encryption we have today is so...
+
+We, like, take it for granted. Like, it just... HTTPS exists. We can't have a website without anymore. And if you go to one that...
+
+Like, your browser yells at you. Right? Like, we have encrypted the Internet in a very important way. And if that breaks, then it's not a, oh, boy. It it went down, and we have to fix it.
+
+It's a, oh, we're gonna rearchitect the Internet tomorrow situation. So I think a a a level of alarm here where, like, they took the first step. The models took a first step towards being able to crack encryption without needing a quantum computer. Sure. Sure.
+
+And I... That proof is like, it'll take a thousand years with a computer that doesn't... Like, it is very nascent. But even the fact that there's progress. Right?
+
+If if a quantum computer was able to do this tomorrow, I think the reaction would be different. Right? The quantum computers we have today are are basically not good for any useful task. Right. And to run one, you need to build, like, the coldest room in the world.
+
+Yeah. They're the sickest looking computers on Earth, and they do nothing. Like... And every big company has taken probably you for a tour or me for a tour. Every tech reporter has gotten a a tour, and they're like...
+
+They point to the the cylinder of the quantum computer and, like, that's the coldest spot in The US. Hanging from the ceiling. Yeah. It looks like a chandelier. It's...
+
+It... They're great. And... But that's like a danger you can contain. You're like, well, most people do not have the ability to make the coldest environment in the known universe Turn up the temperature a Qbit with a laser.
+
+Like Yeah. Whatever's gonna happen is a thing. And so I think people are like, oh, we're eventually gonna have to rearchitect the Internet. We'll just have enough And now if you can do it with AI and AI can make meaningful progress, you're like, oh, the time horizon has shrunk. And so there should be alarm.
+
+Maybe not in the way that Matt Prince is trying to raise alarm on the broader Internet, but there should be alarm with a lot of people who operate the infrastructure we have today. That, oh, actually, priorities are shifted. The road map shifted, and we're gonna have to come up with better... Like, better encryption standards that we all agree on and we all ship. That's a political process.
+
+Yep. But they're gonna have to do that work, and then they're gonna have to ship all that work before whatever set of researchers using whatever models, potentially not American researchers using American models, find a way to break this stuff. I I buy that. I mean, that is that is piling more plausible theory on top of less plausible theory, but it is They should probably tell us what they got briefed on. Well, yes.
+
+Agreed. But I I think a lot of this is predicated on the idea again of the pace of AI development continuing and and maybe even increasing the way that it has over the last four years. And at this point, it's gone on longer than a lot of skeptics, including potentially us, expected. It has it has continued a pace, and it has gone I'm saying if you stopped it now, if you stop modeling on it now, it is... I don't think we know the extent to which our current frontier models are capable of advanced mathematics.
+
+Like Sure. Right? Like, this is a thing we are experiencing today. Like, you don't need evidence for this. The evidence is all around us.
+
+The models are very capable of advanced mathematics. Yeah. They're out here solving century old math problems every week. And, you know, it's funny, you know, that there's a bunch of mathematicians who are like, you know, we... Humans could have solved this.
+
+There's no economic imperative to solve this stuff. Right. Right? Like, it's just like this map doesn't have If you'd pay a 100,000 of us to work on this, we would have fixed it. We would have fixed it.
+
+Right? It's like... And so there is an economic imperative to solve encryption. Yes. Because then you can, I don't steal all the world's Bitcoin?
+
+Like, whatever it is that you wanna And so, like, big state actors using frontier models, like, they could get there. And so that's the only point I'm making. Like, it's political in the sense that everything that happens in Trump's America has a sheen of, like, bad faith politics on top of it. But I'm just looking at the list of organizations here and how dry the statement is aside from the tweets. And I'm like, oh, they mean it.
+
+Oh, sure. I I don't think I don't think they don't mean it. I just think what... Like, they're they're... The New York Times wrote a great story about this and quoted somebody in the story as saying this is a strategic call to arms.
+
+And that makes sense to me. Right? Like, I... I've been talking to browser makers recently as I want to do from time to time. And what they have been telling me is that every browser company right now is having to beef up their security staff.
+
+They're having to they're having to put features down. They're having to worry less about, you know, marketing and all this other stuff, and they're having to hire security researchers because the number of holes that we are finding in every part of the web stack... Mean, go back to the PHP thing from a few weeks ago. Right? That's another kind of thing that was not really like an imminent today threat to people, but was a big enough problem that it was like, we need to we need to sound the alarm on this and people need to drop things and work on it.
+
+And there's a lot of that happening. And I guess what we still don't know and what I wanna know about what they got briefed on is was the was the explanation for them something that is ten years from now? Like, the anthropic research was basically, like, in some likely but far distant future, like, our grandchildren will have to worry about this particular kind of lattice encryption. Fine. Alright.
+
+Hold on, David. We have we have breaking news. Oh god. As we've been speaking, the Financial Times just published a report. Open antithropic disclosures triggered US encryption warning.
+
+The subhead is discovery signaled the technology would come under threat from AI sooner than anticipated. Okay. The findings did not compromise RSA twenty four eight encryption. That's the one that we all use. So the world has not yet ended.
+
+The world has not yet ended. But it might sooner than we thought. Okay. And there's... People are saying that there's a conflation between anthropics, public announcements, and this briefing.
+
+They're not the same thing. Oh, interesting. Okay. That research was not a big deal, and it's getting conflated with the more serious disclosures, said one of the sources to the Financial Times. So there is some big thing we don't know here that has been briefed on.
+
+Yes. The Okay. According to Ollie White house, the chief technical officer of the UK National Cybersecurity Center, the reason for the concern and the want for focus is, quote, there has been a discovery. That discovery is new, and that discovery is valid. That's That's what I have for you.
+
+Imagine that with a British accent. This is so annoying. Ollie White house is a great British name. It really is. It's very good.
+
+But, yeah, it's it's what we've been saying. There's some discovery that says, oh, if we continue a pace, RSA will get broken, and so we gotta move on to the next thing. Right. And if we are now talking about a world in which this can happen before the existence of quantum computing at giant scale, that changes things. Right?
+
+Like, if if what we have is an AI problem on something like existing hardware, we should treat this very differently and and very seriously. I'm just reading this piece right now, and I think that the thing that is interesting here is there's a there's a really interesting quote from Heather Adkins, the vice president of security at Google, who says, we've been championing this transition, meaning the transition to post quantum cryptography, since 2015, and we accelerated our timeline to 2029. That would be soon. Yeah. That's very soon.
+
+That would be, like, three alarm fire, everyone working on, like, everybody at AWS and Google Cloud and whatever Oracle is doing. Amazon and Throttbik, Apple, Cloudflare, Google, Microsoft. I keep coming back to that list. This is not a That is go build new systems and start right there. That's not a...
+
+That's on a list of companies that often does the same thing at the same time. Yeah. Yeah. So I I also think, like, it's possible that this is not about RSA twenty forty eight, but that it's about other encryption protocols that are not as powerful. Like, it says in this article, they have not broken RSA twenty forty eight.
+
+But Elon Musk, I think, tweeted vaguely earlier today that something like old protocols are in trouble. So that maybe like PHP, this is going to be a... Anyone who is not up to the state of the art needs to get there as quickly as possible. Yeah. I think we're about to see a lot of weird coded encryption failures just as we've seen a lot of weird vibe coded security failures.
+
+Possibly go wrong. Yeah. Yeah. It's good times. You don't think this is politics?
+
+I'm still I'm still hung up on this. You're just... You're fine with this? Everybody's best friends? Well, as you know, I think everything a Trump administration does is done in good faith and with the best of intentions.
+
+So on a firm foundation of both the law and policy. No. I really don't. I I... The sense I'm getting from this panic is not that they're asking for a bunch of money from the government.
+
+They might do that. Who knows if they do that? But the... In order to fix a problem that most people can't see, you have to create the the conditions, the cultural environment to do it. Well, I think...
+
+Was it last week or week before we talked about y two k, and everyone thinks y two k was a hoax? It's because I've already worked really hard and fixed it. Right. I I think that's this. There...
+
+There's like a... Oh, the people who make the infrastructure that the world depends on are gonna shift their road maps for a minute and focus on upgrading the encryption standards we all work on, and you'd all better get ready for that. That that is this group of people saying this thing. Right. And it's it's a recognition that a huge amount of the tech we use every day is old and poorly maintained Yeah.
+
+And thus vulnerable. Look. They're not I mean, we're seeing that in every software. But, again, this group of companies is not saying they're gonna have a meeting to argue about a standard. Their statement is, we support the guidance issued by the National Institute of Standards and Technology to move to the algorithms in the in the post quantum cryptography standards.
+
+They've picked. They're gonna use these ones. Right. Okay. I mean, I'm sure Apple will find a way to use weirder ones.
+
+But, you know what I mean? Like... But they're not saying we're we're gonna have a summit to talk about the future of photography. They're saying we we support the national standards here, and off we go. Yeah.
+
+Yeah. Yeah. Yeah. I think I am eager to find out what they were briefed on. Yeah.
+
+Because this is also one where, like, some of these companies have a real incentive to freak you out about security and some of them super don't. Oh, yeah. Cloudflare stock went up. I've seen... I've already seen 500 TikToks being like, well, this is why they're...
+
+It's like, yeah. I don't... Oracle stock is in the toilet forever because they bought TikTok, and they're hopelessly tied to, like, Skydance now. Like, it's not that. Yeah.
+
+Alright. Alright. We'll see you on this one. We'll we'll keep updating this... There there will be lots more reporting on this, I'm sure.
+
+For now, let's take a break, and then we got a lightning round to do. We'll be right back. Support for this show comes from Huge. Does anything matter anymore? With AI able to make almost anything, it's a fair question.
+
+Huge thinks the answer is yes, and it has put its reasons in a new white paper called Things That Matter. The paper lays out five ideas that will shape 2027. One is purposeful making. When execution is cheap, deciding what's worth making becomes the hard part. Another is imperfection as a creative advantage.
+
+78% of consumers say AI makes ads feel less authentic, so signs that a person made something are getting more valuable. Each idea comes with the data and the work behind it. Huge is a design and technology company that has been building digital experiences since 1999 for brands like Google, McDonald's, and PepsiCo. Clients don't come to Huge to make things a little better. They come when something real is on the line.
+
+Huge, make things that matter. Download things that matter white paper free at hugeinc.com/ideas. That's hugeinc.com/ideas. Support for the show comes from granola. We've all been in a meeting that ends with a handful of action items floating around.
+
+But if they're not documented anywhere concrete, they end up dissipating. A week later, nothing's happened, and nobody knows who owns that task. You could have saved that headache by using Granola. Granola is an AI powered notepad that makes your meeting notes useful. It captures what happens in your meetings and turns it into clean, structured notes with decisions and action items pulled out and made easy to find.
+
+The best part is that granola integrates seamlessly with how you already work. No setup, no configuration, no friction. It transforms messy meeting calls into something you can actually reference weeks later with a set of searchable, organized, and actionable notes. The bottom line, Granola gives you better notes in a central place while you get to stay present in your meetings with no extra work. Once you try it on a first meeting, it's hard to go without.
+
+You could try it totally free. Head to granola.ai/verge. That's granola.ai/verge to get your time back. Go to granola.ai/verge and try it on your next call. Support for the show comes from Bill.
+
+Why do we demand vetted proof for every other business investment but settle for promises and hype when it comes to a financial tech stack? Using unproven tools for critical cash flow management just doesn't make sense. That's why there's Bill. Bill is trusted by 99 of the top 100 US accounting firms and almost half a million customers. They've processed over a trillion dollars of secure payments.
+
+That's trillion with a t. Bill isn't new to intelligent finance. It's the proven way to simplify bill pay and maximize cash flow. With its massive data network, it's easy to simplify and secure invoice approvals and outgoing payments. You could put all of those old manual chores in the past and focus on strategic insights because it's time to get more from your money.
+
+Talk with a payments expert at Bill to see how teams your size are cutting down their workflows. They'll send you a gift card as a thank you. Claim yours at bill.com/proven. That's bill.com/proven. Bill delivers scale, not hype.
+
+Terms and conditions apply. See offer page for details. Alright. We're back. Eli, is it is it time?
+
+Oh, it's time. It is time. It's so much. Oh, it's always it's always time. Thank you to everybody who sent us their wrapped and also told us that they love the podcast within a podcast.
+
+It is time once again for America's favorite podcast within a podcast, Brendan Carr is a dummy. Carr is a dummy. Never gets old. It's just... It feels it feels good.
+
+We're gonna make the playlist, people. You keep asking. We will we will do it. It turns out none of us know how to upload music anywhere anymore, but we will figure it out. It's gonna be great.
+
+What do you do this week, Neil? Okay. So we got we got two l's in a banger quote about how dummy is. So good? The full Brendan.
+
+Full Brendan. As you know, an ongoing theme of Brendan Carr's Dummy America's favorite podcast and podcast is that the man is not strategic and walks into l's Right. All the time. So past few weeks, we've been covering the nomination of Danielle Thiemann Siemers, who is Brendan's chief counsel to one of the open slots on the Federal Communications Commission. This should be a slam dunk.
+
+Right? That's the end of it's the end of this congress. Usually, they put a whole bunch of nominees in a block. Off you go. The problem is twofold.
+
+One, there are not enough democratic commissioners on the FCC, which is supposed to be three two Mhmm. To the president's party, and they just haven't nominated any Democrats. I'm just like... In in Trump too, we just don't nominate people. We just, like, don't fill out our our agencies.
+
+That's just the thing. So they haven't nominated Democrats, so this is a problem. And then second, she's Brendan's chief counsel. And so the Ted Cruz's of the world are like, are you gonna do bad stuff to free speech? And she's like, I don't know.
+
+Didn't go well. Yeah. This is the woman who spent a lot of her hearing, you'll remember, basically saying, Brendan who? Brendan... I've never...
+
+What does he believe in? Brendan Carr? Yeah. Anyway, so, Tom Tullis, repeat repeat player on today's VergeCast, has blocked her nomination. She put a hold on it and said, we can't do this until you nominate some Democrats.
+
+This is again... I mean, Tullis is out. Right? He quit. He got in a fight with the president.
+
+He's leaving, so he can do whatever he wants. But you can just see that Republicans are more and more willing to break with the president because they got routed midterms. Right. And you want some daylight. So she...
+
+That... This didn't work. Sorry, Brendan. Your your buddy isn't gonna be on the SEC. Because, you know, what's gonna happen is she'll she'll have to be confirmed in a democratic congress.
+
+Right. And they're just gonna point to the Jimmy Kimmel situation over and over again. Will anyone work at the FCC by the end of Trump's second term? Like, who knows? I was gonna say, is there a world in which he goes and nominates a...
+
+They they nominate a democrat? They could just renominate Anna Gomez who is already there and just sort of, like, serving out her term in, like, a liminal state. Like, her term has expired, and she's just still there. Right. So they could they could just do that.
+
+She's on, like, month to month rent at her apartment. I just... The idea that that that Donald Trump is aware of what the FCC does outside of Brendan Carter, like, yelling at comedians is No. Like, Steven Miller is gonna have to pick a Democrat and a Republican to nominate. Yeah.
+
+He's not gonna do So we'll see. But, anyway, sorry, Brendan. The FCC is about to get even smaller. Second, speaking of Jimmy Kimmel, Disney won its case saying that the license reviews that it was subjected to because of the Jimmy Kimmel situation were unlawful. Straightforwardly, just one on First Amendment grounds.
+
+Judge Ali Khan, who is the judge in the case, said, no one doubts the FCC may enforce the law the manner it sees fit, but in so doing, defendants may not retaliate against or punish the plaintiffs, that's ABC, or other broadcast license holders for disfavored speech Given the extreme indeed existential nature of the possible penalties ABC faces, loss of the broadcast licenses, the court concludes that early license renewal proceedings create a risk sufficient to chill a broadcaster of ordinary firmness in how they feel about their speech. They... It's just one running away. Yeah. Off we go.
+
+But you also... You know you know Brendan hears that and goes, yeah. That was... That that was the idea. Brendan went on television and said that the judge was wrong on the facts and the law, which is an incredible way, to talk about a coequal branch of government.
+
+There are... He will obviously appeal who... It just... This is a bad set of facts. Yeah.
+
+This is just a bad set of facts. Like, we'll we'll see what that appeal comes to. But, again, they they did a thing. They flexed their power without a sufficient foundation in law or policy for that authority. Right.
+
+Classic Trump two situation. And now it... The bill's coming due, and they can't pay it. Right. And this is now enough of a victory for the other side that it's going...
+
+It it it should unchill some things. Like, the next time he tries to do this, it will have a lot less teeth. Yeah. A bunch of broadcasters are gonna be able point to this ruling. Now it's gotta wind its way through the courts again, but, you know, yes, the FCC is going to appeal.
+
+I will just point out that the United States Department of Justice and our nation's, like, federal bench are woefully understaffed and also not that brightest bulbs going lately. Yeah. We'll see how this goes. Okay. Last one.
+
+Brendan approved a plan for SpaceX to deploy 1,000,000 data centers in space. A million. That to me is how you know these are fundamentally unserious people. Do know what I mean? It's like if it had been, like, nine hundred and ninety six thousand six hundred and twenty eight, you'd be like, wow.
+
+That's a considered number. They... This must be a real plan. But instead, somebody just, like, rolled into a conference room, and they were like, screw it. Make it a million.
+
+And they were like, yeah. And then they high fived and, like, smoked a cig and walked away, and that was that was that. So if you do the math, Karl Bode, a friend of The Verge, who's written for us before, has done the math, and this is, a nonsense plan. It's, like, $600,000,000,000 of spend, and you gotta do it every year as the satellites, like, deorbit. Sure.
+
+You know, it's like, what are we doing? Anyway, Brendan announced this, of course, on X, the everything app. Elon Musk replied, much appreciated. This would be a great asset to America and the world. Who knows if this will happen?
+
+Who knows if this is just goosing SpaceX's revenue? Most of analysts think of this as, like, a placeholder number. We'll see how it actually goes. Yeah. Amazon opposed the filing, and, you know, Carr was like, you should focus on your own launch.
+
+Like, it's just a bunch of boys. Anyway, the best quote from all this, there's a CNBC story by Laura Kolodney, who's one of the better Elon ecosystem reporters in space, and Annie Palmer. They went and they asked astrophysicist Adam Becker what he thought of his plan. This is just an all time Brendan Carr is a dummy quote by Adam Becker in the CBC story. Any serious attempt at this is going to further pollute the night sky and runs a serious risk of a cascading chain reaction of space junk collisions, which would be a disaster for all of humanity.
+
+Musk and Carr are either profoundly stupid themselves or hoping the rest of us are too stupid to notice that this is nonsense. That's very good. Why not both? All time banger quote. Poor kid.
+
+Los tos. You know what I mean? Anymore. Thank you, Adam Becker. If you ever wanna join Brendan Carr's dummy here, then the door is wide open.
+
+But you can just see that the man wants to get a high five from Elon on Twitter to improve this plan. No one has launched a working data center in space yet. Google has a plan to do one, and SpaceX has a plan to do one. We saw NVIDIA. Jensen, you know, he went to GTC be...
+
+In between congressional hearings and, like, looked at a server rack. He did the thing that I love it when tech CEOs do. He looked at his own product and was like, oh, interesting. We'll we'll see if data centers in space are a thing. I've I've been told some technical people will come on one of our shows sometime and explain it to us.
+
+But right now, this is just pure nonsense. Yes. It's it's just pure Brennan Carr nonsense. He... The man just wants to clap on the back from Elon on Twitter.
+
+I just like the idea of Jensen Huang being like, no no government up there. What are you gonna do, congress? He's whipping it out in space. Floating around in a data center. He's like, come and get me now.
+
+What are you gonna do? Clip of him walking through GDC, he goes to the thing, and the guy's like, it's this big wrap, and I made it this small. And he's like, is it way the same? And he's like, doesn't. He's like, that's really surprising to me.
+
+Don't know what to tell you. Bro. It was very good. Very, very good moments for all of us. Anyway, Brendan, if you wanna explain how launching 1,000,000 satellites in space will will not cause a chain reaction of orbital collisions that doom all of humanity, the door is always open.
+
+We can also talk about your other strategic blunders anytime you want. You got nothing to do because you don't have a full FCC to take a vote. It's a good point. It's just tweets for you, bro. Yeah.
+
+That's been Brandon Carr's dummy, America's favorite podcast for the podcast. Brandon Carr is a dummy. Just always heads. It's just tweets for you, bro. It's gonna do numbers as a t shirt, man.
+
+Numbers. Looking forward to it. Alright. I have I have a lightning round item, which is basically just... I wanna get your read on something we talked about also with Hayden earlier this week, which is Google's apparently forthcoming full throated pivot to AI.
+
+The the end of Google search as we know it. I... Not to take a victory lap, but when I first wrote about AI mode, the headline of my story was AI mode is obviously the future of Google search. This has been coming. And they got so mad at you.
+
+They were so mad. They've been mad at us for saying this for so long. And and and Business Insider this week got ahold of a a leaked document from Liz Reid who runs search saying just exactly that, that Google is going away from being a search engine as we understand a search engine to being, I believe they call it a personal knowledge agent. And there's also... There's just a lot of search stuff happening right now.
+
+Google is leaning harder and harder into personalization where now you can go and set up favorites so you can, like, tell Google search which sites to look at and which things you care about. And it is just at at sort of... At the fastest speed possible, breaking the whole search ecosystem in favor of AI. Yeah. And I'm just...
+
+Like, we've talked a lot about Google Zero. We have a lot of feelings about that as publishers. I'm curious how it makes you feel as, like, a person who uses the Internet to watch Google just, like, shred this thing that it built. Oh, we're we're about to enter a a walled garden era of the Internet. There was a a bit of news that went by this week.
+
+We're we're still trying to run down. The New York Times is gonna sunset all of its APIs. But you can just see the idea that we should be able to openly interconnect between websites and, like, remix information and move stuff around was very dependent on... And then people will use these things. Right.
+
+And along the way, you can build a business model for people, whether that's advertising or recommendations or affiliate links or whatever is. And you're like, a bunch of AI scrapers are... It's happening right now in real time on our site. There's an AI scraper that is just hammering a a story from 2024. Oh, weird.
+
+And we have a... You know, it's blocked. Like, all the all the legit ones are blocked. Right? Like Yeah.
+
+Theoretically, our robots.txt is blocking all the the ones that play by the rules. This is just one that isn't. There's nothing you can do about Yeah. There are a lot of those. And so you you can just see this this game that's being played, which is the web is gonna get closed down because the companies that play by the rules are keeping all the traffic for themselves.
+
+And so you gotta shut them down and make them pay. And then the companies aren't playing by the rules, you gotta shut them down even harder by by going away Right. By disappearing. It's that quote in the... From a certain...
+
+What? A Microsoft researcher in the open... The Times versus OpenAI case where he said AI is unique in that it is the only product that kills its own supply chain and called it a doom loop. Yeah. Right?
+
+So, like, the supply chain for AI is the data on the Internet. And if AI is really successful, there's no reason to make more data on the Internet. Like, the economic incentive to do that goes away. Whereas, I don't know, if you were a car company and you're like, we're gonna sell 10,000,000 more cars, like, your seat belt manufacturer is gonna be like, I'm gonna make 10,000,000 more seat belts. Right.
+
+And that's just not the case with AI. Like, the people who make the information are getting poorer. They're make... They're getting less revenue, less traffic. And so, like, of course, Google's gonna get here.
+
+They denied it until they didn't have to. Right? And that's obvious. Yeah. And I I think Google thinks the web is great as a series of databases for agents to use.
+
+I've heard Dennis and Saba say this out loud. Yeah. And I don't think they give a shit whether they send traffic to anyone anymore because they would like to keep all that traffic for themselves. Because if they don't, all that traffic will go to Claude or Trashpee or whatever it is. It it...
+
+They're they're just here. And they yelled at us a lot along the way, but they are... This is always gonna be the end result. Yeah. And and they will they will continue to yell about how actually what they're doing is they're sending more targeted traffic to websites, and they're they're making all this stuff work and that you're you're gonna get more people willing to buy your product even though it is technically fewer people overall.
+
+Wait. Can I can I can I? I was gonna say, can I prompt you? Like, you're my own my own personal LN. Sure, Eli.
+
+What's up? I mean, you saw the the discourse. I think he did a virtualized episode about it with me about newsletters and Yeah. Whether newsletter platforms like Substat can survive because AI agents are just gonna read everyone's email. Yep.
+
+Like, it's coming for everything. Right? And, like, there's just a part where I... You can connect Google being like, well, the web's over. We're a personal knowledge agent now to Substack constantly needs to get new people to sign up and pay so that its whales don't leave.
+
+Right. Because if you're if you're a popular substacker, their pricing is flat. Right? So it's 10% of your revenue no matter what. So if you have a million subscribers, you're looking at substack.
+
+You're like, what am I... I'm paying you a $100,000 a year to send email? Like, I can I can go to Mailchimp and pay them $10? Yeah. And their promise has always been, we'll get you more people.
+
+Well, we... We're the growth engine here. And if all those people are just gonna use AI to read their email, like, actually, subsex promise goes away. Right? And, like, in very real ways.
+
+Like, their growth engine starts falling apart. It's just coming for everything in that way. Yeah. And I don't think anyone is interested in stopping it in those spaces. Like, I I said this to Hayden too, but I think there is a world in which Google could be the company that finds a balance that makes sense, where lots of times Google ought to have incentives to send you to places that are not Google.
+
+Google has decided it doesn't wanna do that. And it would rather aggregate everything and build you an interface from scratch inside of AI mode than send you to places that have already done the work on your behalf. If Google was like, we're gonna we're gonna kill SEO. We're gonna nuke everything but the good websites. That would be problematic in a really interesting way.
+
+But what instead Google is saying is like, we are so so happy to throw the baby out with the bathwater and just replace it all with the chatbot. Alright. Can I connect this idea to to mine? To my next lightning round item? The Muse charm launched this week.
+
+It it is exactly the thing that you think it is. Chris Welch reviewed it at Bloomberg. We're gonna get one soon. Did you order one? I did not order one.
+
+Parker who used to work at the verge and now works somewhere in our parent company, he pointed out on threads that it looks almost exactly like the leaked smartwatch that Meta was gonna launch. Oh, yeah. Like, exactly. And then Andrew Bosworth was on Mark Gurman's show, Power On, and he said all of our hardware plans are back because of Muse. So everything we ever wanted to do, we are reconsidering because Muse lets us do that now.
+
+So whether or not this is, like, actually the watch, like, they they might have, like, had some designs for a watch and pull them off the shelf and just run them because now they have Muse. And so Muse, if you really think about it, all their old hardware plans were like, can we get you to switch from an iPhone to some Facebook platform? Right. Right? And I think all...
+
+I think rightfully, they're like, no. We probably can't. Well... And remember, this was also the period of time where Facebook tried to essentially replace the Internet with Facebook. Yeah.
+
+This is the time of Facebook instant articles and the pivot to video, and they're like, we will subsume all of the parts of the Internet that you need inside of Facebook, and then we will sell you a device that exclusively does Facebook, and that's how we win. Or they were like, or what if your brain was into that? You didn't have any legs, and there's a low poly render of the Eiffel Tower behind you? The metaverse. Like, they've been wanting to get you onto their platform one way or another and away from Apple and Google for a long time.
+
+So they always ran into the fact that at best, they could fork Android. Mhmm. Right? Like, there's no better answer to this, and this is where they landed in particular with the Quest products. Yeah.
+
+They were gonna build their own operating system, and they ended up forking Android. So it goes. Well, if you think Muse is the operating system, of course, all your hardware is back in the game. Right? Muse is now the front end to the Internet.
+
+Yeah. And you've got a, you know, the little jolly character, like, going to butt at you doing stuff for you. It connects to your phone, so sometimes you don't need your phone. But then if you want Instagram, you have your phone. And, like, maybe this upends your relationship to your phone.
+
+Like, it's the same as Google in a very real way. Right? What is the primary interface for the Internet gonna be? Google is like, well, it used to be Google search. Right?
+
+This is everyone's default homepage. And the the web was the Internet, and we owned and controlled how demand went across the Internet. And now we're gonna make an AI mode. And I think for Meta, it's it's Muse. It's our agent, and we're gonna ship you a Tamagotchi, and you're gonna talk to it instead of your phone.
+
+And these are just the same bet. I don't know if they're gonna work. Right? It doesn't seem like the Muse charm is right. Like, Gurman's review is basically like, yeah.
+
+I mean, not yet. But you could see something. You know? Like Sure. Yeah.
+
+Well, and even Bosworth says in the interview with Gurman that they're still open to the idea of building something that resembles a phone. Yeah. Because if you think the interface of the phone won't necessarily change because muse exists, you probably would. Yeah. Just build a phone.
+
+But It works. But but you still have, like, the... You have the app tonnage problem. Like, that was the phrase that Microsoft used to use to describe why Windows phone was failing. Like, we have all the important apps, but we don't have the tonnage.
+
+And I was like, a lot of developers don't like being described as tonnage. They're not gonna show up. And the the one they didn't have was Instagram. So Meta can solve that problem, but it's like, do you have everybody's, like, ninetieth place app that they use once a month, but they have to have? Yep.
+
+And the answer is almost certainly not. This is a... It's the CarPlay argument. Right? Like, it's probably the the inbuilt Google based infotainment in your car is probably can do most of the stuff, but it doesn't have the one CarPlay app that you use.
+
+Everyone's CarPlay. Right. It doesn't do Libby, and you're like, well Anyway, I just I just... I can connect the dots between Google being like, search is over. It's all gonna be AI mode, and we'll connect that to Gemini tasks or whatever.
+
+And Meta being like, our hardware road map is revitalized because the interface is Muse now. I have no idea how any of this will play out, but you can see these companies are... You know, Meta in Meta's way is like, we're... We did it. It's done.
+
+No further questions. And Google is like, yeah. We we did we did the thing that you said. Yeah. Okay.
+
+Well, so this is good because I can... We're just... You and I are on a on a line here. Oh, we're gonna go. I can connect this directly to my next one, which is all the Black Friday, Cyber Monday sales numbers are coming out.
+
+And there's a great story in the New York Times with just a really delightful headline that says, who let AI agents buy things over Black Friday? Hardly anyone. And I agree and disagree with this assessment. So what it actually turns out to be is that orders placed by agent using link, which is the Stripe thing that lets you connect your credit card to your agent. It is, as far as I can tell, kind of the only one.
+
+Every agent product I use ends up in link one way or another. So it seems like a pretty complete use case here. Accounted for about $20,000,000. $20,000,000 in the scheme of Cyber Monday to... And Black Friday is nothing.
+
+Right? Like, this this is a time where, like, 40 plus billion dollars get spent in a matter of a few days. 20,000,000 is is, you know, money in the couch cushions comparatively. At the same time, not that long ago, we were talking about, you know, Uber had four rides placed by agents, and DoorDash was like, we've had a few 100. And the the the numbers were like, you could put them all in a room.
+
+$20,000,000 strikes me as not nothing. An interesting fact about this, by the way, is that it seems to be, at least according to one firm's research, like, Muse and half everybody else. Like, the Muse is just the dominant figure in this market right now. I mean, you get... Have you gotten the Muse pop up yet that's, like, linked to your Walmart account?
+
+Yes. Like, they want you to shop. Like, they want to take the fees. Well, and to... The the reason I bring this up is because this is how you make money.
+
+Right? Like, Muse's stated business model. Mark Zuckerberg has said that the way Muse will make money is by taking a cut of transaction fees. This is all all anyone wants to do on the Internet is take a cut of transaction fees. And for Google, moving to AI mode in a time where we know for sure that it is having a hard time monetizing AI searches with ads, as well as it is able to monetize standard searches with ads, something like payment processing is what you need to make this work.
+
+So you have to make this pay off by ending a lot of people's work with transactions. Yep. And so far, that just doesn't seem to be hitting at any kind of real scale for people. So we had the CEO of Zakdak on Decoder, Oliver Cross. I like Oliver.
+
+He, you know, he's like a founder. He's he's brash in in in, like, a very polite European way. Sure. He was like, the number of transactions done by agents on our platform doubles every twelve days, which is an exponential rate. Like...
+
+Right? Yeah. So I was like, how... Like, if you... That can't pop, like, off a low base, that's amazing.
+
+But, like, that has to run out. And his response was, yes. After nine months, you would have half the population. After nine months and twelve days, you would have a 100% of the population. So, like, the rate's gonna slow down.
+
+Right? Like, it has to. It's kind of a good bird of view, actually. I really appreciate that. I was like, what is it like?
+
+Five years? He's like, it's nine months. Like, was like, alright. I didn't do the math very fast. But, like, Zocdoc, he's like, at some point, we won't have a website.
+
+Right? The... Zocdoc still has a website and app, but that whole conversation on Decoder was he published an open letter called welcome agents. And he was like, there's no way anyone wants to use Zocdoc instead of just talking to their agent and have their agent coming and talk to the Zocdoc and having it done. Right?
+
+And I was like, is it because the website's bad? Like, if you just I just don't think that's right. But if you just... If he is just... I mean, he...
+
+He's very confident that Zocdoc is a database of doctors. It's a very hard database to build. So he might as well open the door, and then what he will take is a transaction fee from the doctor for making the platform more available to agents. And I think the back and forth in that conversation, which was very good, and I thoroughly enjoyed it, was me saying, but why wouldn't every individual doctor or giant health care firm or giant PE roll up of doctors make their own agent front door because they won't have to pay for designers and people to localize the product and all the stuff you have to do as a consumer web company. You just have to make a database.
+
+Right. Right? And then your... All these agents can go use it, and, like, your business might get screwed because your user interface differentiation is no longer valuable at all. All you are is a database, and an agent can go talk to every possible database.
+
+It doesn't care what they look like. He And was like, yeah. We'll be fine. People trust us. You should go listen to it.
+
+Like, we got into it. Yeah. But there's something about that dynamic in every one of these industries that is not yet settled. Yes. Muse talking to Walmart disintermediates Walmart somehow.
+
+I'm not sure exactly how. I'm not sure Walmart knows exactly how. I know they're worried about it. I know Amazon's worried about it. And I...
+
+Like, the number can go up, but it will hit a plateau as the industry figures out who the winner and the loser in letting the agent make the transaction is. Yes. In in almost every case, it will end up raising prices for things. Yeah. And and and truly, the...
+
+It should be to lower prices for you because you're gonna set your agent out to shop and find... You know, most products are. Right? Like, on the order of, like, USB cables, most products are. Most stuff on Amazon is, like, the same product shipped by a handful of alphabet soup faceless companies.
+
+Yes. You should be... You should obviously be able to get the lowest price on that side. If it raises prices because you can buy demand, that's a real problem. Yes.
+
+And because you've introduced at least one and potentially many more than one middleman into it. But all of this doesn't matter. This is why I run Linux in my basement, David. Right? Obliterated version of Quinn.
+
+And none of this matters until people start doing this en masse. Right? Like... And and, crucially, spending money directly. Like Mhmm.
+
+Every time this comes up on social media, the overwhelming response is like, what are you insane? Why would you give Muse your credit card? And as someone who has given Muse my credit card You're... I understand. I am slightly insane, but it's...
+
+This is this is what I do for a living. I have to, like, occasionally make reckless decisions about my own life in order to do good journalism. Wanna point out that that is not an ask for me, the the sensible leader of this organization. That is David being a crazy person. But go ahead.
+
+Yeah. I also stole your credit card and gave it to Muse, which is, you know, reckless good journalism. Is that why you were waving an RFID reader above my butt the other day? But until... And I think it's possible people will come around.
+
+Right? Like, there was a time when you were deemed just as insane for giving your credit card to a website, and boy, have we all gotten okay with that. So maybe it'll come around. But until it does, they're just burning money here. Like, this stuff is expensive for them to run, and I I am costing them money every time I ping the systems in order for this stuff to work.
+
+And actually, everybody along the whole chain is now losing that money. And it's going to be interesting to see how long that cycle can turn before it flips and everybody starts making money. Yeah. Again, at some point, it will be clear who the winner and the loser is. And the example I'll give is, like, travel verticals.
+
+Right? There was a moment when the idea of vertical search and travel was, like, the biggest idea. You would go to kayak.com or Priceline or whatever, and you would get all the travel search, they would aggregate travel demand and blah blah blah. And then Google killed them. Yes.
+
+And they all filed a bunch of lawsuits, but mostly Google killed them. Right? And, like, general search won. Yes. And I I think you're...
+
+We're just gonna see that happen again here, right, where you're gonna get a bunch of, like, agents for plumbing or whatever it is. Yeah. Or your specific agent versus Muse's agent versus Walmart shopping agent. Like, you can't even look at Amazon right now without it being like, Alexa, would you like Alexa that could do price comparisons for you? Like, it it is unclear which one of those will win, but I think whichever one wins, the losers are gonna fight back somehow.
+
+Yeah. And and that is just... I think we're just in such early stages. And whether or not consumers even want this stuff to happen, to your point, remains unclear, but it it won't... It will not be a linear progression.
+
+There will be a big start and a stop when someone's like, actually, we're getting screwed here. Yeah. We're we're pulling the plug. Somebody will find really interesting product market fit, and immediately, the whole industry will freak out about it. Yep.
+
+In a way that's gonna be really fascinating. Alright. You get one more before we get out of here. What's your last one? And we have to talk about Snap specs.
+
+Yeah. Just do it for a minute. Snap specs, a bunch of people got reviewing it. I believe there's one on its way to you, my friend. There is.
+
+So fun little inside baseball backstory here. A lot of people got review units for the Snap specs. We did not. I I don't have confirmed reason, but I think if you've listened to the Vergecast whenever we have talked about Snap specs, I think you you can maybe reasonably guess why Snap was not excited to send us a pair. Can I can I?
+
+Whatever. Like, companies can do whatever they want. I don't really care. Like Yeah. Our reviews are our reviews.
+
+You can't touch them. They had to know they were gonna get bad reviews, and then they only got bad reviews. So this is the deep irony of it. Right? Is I think, like, I I...
+
+We, I think, actually would have given it more of a shot than a lot of the reviewers who who used it did. Pretty universally... What's what's very funny about this to me is I got a one word text from one of the reviewers today, and it just said bad. Oof. I mean, the funniest part about this to me is, like, that first time they revealed it, and you and I talked about it, and we looked at that picture of Evan Spiegel wearing it.
+
+And Evan Spiegel is like an extraordinarily handsome man who just looked like a mess wearing those glasses. And it was like, oh, this... There's no shot that this works. And boy, did that immediately pan out in everybody's reviews. So John Higgins on our team, who lives in LA where there is one physical store where you can go buy these things, went to buy them.
+
+He was apparently the first person... There is a there is a chance. I can't prove this yet, but there is a chance that we, The Verge, were the first ever people to buy Snap specs. You can slow us down, but you can't stop us. Yeah.
+
+We spent $2,200, again, in the service of good journalism. And then John saying that he has immediately put it in a box, and it is winging its way to me via FedEx right now. We will have lots more to talk about about the Snap specs very soon. Are you at all surprised by the tenor of these reviews? I would say overall, the vibe of the reviews is like some interesting fun tech in here, but this is a bad product.
+
+It was never gonna be a good product. Yeah. Look. The... This...
+
+The stack of things. Every time these glasses come up, you just go down the stack of technologies you have to invent. You have to invent displays that can overlay digital information on the real world. Right? Can overlay pixels on top of photons.
+
+Super duper hard to do. Very hard to do. They didn't do it. Like, the number one complaint is, like, the lenses have a, like, a rainbow shimmer to them Yeah. Because of waveguides.
+
+Then you need an operating system that can ingest data from the real world in real time from cameras in all kinds of lighting conditions. And their operating system is like a baby operating system for babies because they gotta solve... They... That is a huge amount of processing to do. Right.
+
+Like, the connectivity that works, and it's like, you just go down the list of enabling technologies for this product, and you're like, Snapchat's gonna do all of it. And to their credit, they did a whole lot of it. Yeah. They did more than anyone else has so far. They've done more than anyone else has so far, and this is the same Evan Spiegel making the same bet as everybody else.
+
+I need to own the platform of the future. Right. And instead of a weird little AI fuzzy guy, it's it's AR glasses because Tim Cook spent however long insisting that AR glasses would be the thing. Right. And it's like all of the problems of the Vision Pro with a less quality display.
+
+Like, that is my read of these reviews. Do you know what I mean? They're, like, less of an app ecosystem, and you can't use it a second to model. Like, it's just all the stuff. It's all the stuff we've talking about for ages.
+
+The fact that they executed the product does not mean that they solved any of the core... The truly core constraints. It's also $2,200, which feels important to say out loud. I can't wait for you to give it a seven. No.
+
+My... The thing I'm most curious about is is the sort of minute to minute functionality of it. Because, like, for a generation now, these things have given great demo. Right? Like, go all the way back to Magic Leap, and you can put it on.
+
+You can spend five minutes at it, and you can be like, oh my god. That was so cool. It is it is amazing that that happened. It's like people's first experience with AI. It doesn't have to be any good.
+
+It's like, oh my god. Talked to me like a person. That's incredible. The first VR headset that I ever wore at CES. Yeah.
+
+Lucky. Perfect example. And I think you get to, with something like this, maybe the sixty minute mark, and then it has to it has to do something for you. And especially for $2,200, if this is a I wear it for a few minutes and then put it down to charge for the rest of the day kind of device, you you failed spectacularly. And I think Snap in a really interesting way is set up to be a company that solves a lot of these problems.
+
+Like, we don't talk a lot about Snapchat. Snapchat, like, has almost a billion users, is as sticky as any piece of software in existence right now. They understand a lot of this stuff about how people wanna communicate and how people wanna experience content. Like, Snap's very good at that. They're not good at making money, but they're very good at that.
+
+Very bad at making money. And if they can instill some of that into the glasses, which it doesn't sound like they have, but if they can over time, there's something really interesting there, which is why I've been fascinated by specs much more than I am, like, whatever Google is doing, which will just be, like, large Google Maps arrows. Like, I don't... That does nothing for me. But it it is...
+
+It's a shame these aren't better, to be honest. I'm I'm excited to review them and see what my own experience is like, but pretty universally, the vibe is like meat tech, not a good product, and I'm not sure why I would wanna pay all this money or put them on my face. I'm so excited for you to give them a seven. I can't wait. And you're just gonna scream $2,200 at me over and over and over on the VergeCast?
+
+You you AI generate that episode of merch cast today. You don't need us. Yeah. There's a lot of smart glasses stuff coming. I think we're we're about to see some Google smart glasses stuff.
+
+Since specs are coming, I think smart glasses are going to be a huge thing at CES. Like, this is this is another swing at this from the whole industry coming, and I continue to be bearish on the entire idea. I do love the idea that they ice the cider reviews because they didn't want us to be negative, and they got just a tidal wave of negative reviews anyway. Yeah. It's very good.
+
+They had to know. They... You have to know. I don't man. Who knows why these companies do what they do?
+
+Anyway, you can't stop us. We're gonna show up at your store and buy them anyway. And John will FedEx it to my house. There's nothing you can do about it. It turns out what you what you what you pay to subscribe to is the ethics policy every time.
+
+Yeah. And when you pay, we get to buy dumb expensive gadgets. This is what we do. Alright. We should get out of here.
+
+Neil, who's on Decoder next week? We got a couple of good Decoders coming up. We have the sea of Odyssey, which makes world models for AI. And he explained to me in great detail how they ingest tons and tons of video. Actually, this is a little bit of inside baseball.
+
+He... We did this live on stage at AWS re:Invent. It was cool. Was fun to to do that in front of an audience. And he was like, yeah.
+
+Every day, I get more and more data vendors who are like, what do you need a video of? Do you need a video of old ladies knitting? I'll give you a video of anything you want. It was crazy. And we got off stage, and it's Oliver Cameron.
+
+He's like a verge nerd. We were just, like, talking about the first app that he ever pitched to us, the verge, like, fifteen years ago. Awesome. And as we were talking, a guy snuck backstage and started pitching him on data, if he could sell it. And I was...
+
+He was like, do you see... Like, it was like a like, like, a real time... Like, the guy was pitching him, and Oliver's looking at me, and he's like, do you see what's happening right now? Do do you, like, literally see that he's pitching me hours of video? And he looked back at the guy.
+
+He's like, how much per hour of video? And he looked back at me. He's like, watch. He's like, a $100. Like, too And I was like, what's happening?
+
+It's very good. So that episode is coming. Sadly, we did not capture that for the episode. It was a truly, like, out of body experience where, like, an AI data scraper appeared out of nowhere to be like, how much video do you want of what? Do you think it was a plant?
+
+Like, has it occurred to you once that he paid that person $10 to be there? I would just say based on everyone's response to this person, it was not a plant. Fair enough. Also coming up, version history, we are doing the story of the first iPad, and it is you and me and Walt Mossberg. We had a...
+
+Just a a time We had time. Talking about the first days of the iPad. I will tell you that episode is about half the length of the recording, and it's one of those where we could we could release the bloopers as a full length feature film, and it would be something pretty spectacular. We told Walt to just roll up with stories about the early days of of the iPad and his experience with Apple, and did he ever. It's a really funny story.
+
+It's it's a story about Steve Jobs. It's a story about the invention of the iPhone. It's a story... There's a lot of Apple lore built into the iPad. It's a really fun episode.
+
+I think you'll like it. Go check it out. Reminder before we go, go register for our thing at CES. It's free, but you do need to RSVP. And if history is any indication, it will fill up very fast.
+
+So go to theverge.com/vergecastlive. Come see us. Come see decoder. Come see billboard. Come hang out with us.
+
+I think there will be bowling. It's gonna be great. It was a lot of fun last year. It's... Was great to see all of you, and I think we'll do it again.
+
+And as always, subscribe to the verge. Theverge.com/subscribe. It gets you all of our podcast ad free, including this one. It gets you all of our newsletters, all of our coverage of everything. All the verge, theverge.com/subscribe.
+
+If you have thoughts and feelings, email us vergecast@theverge.com. Call the hotline 86611. We love hearing from you about anything and everything. We're actually getting back in the habit of doing hotline episodes. Yeah.
+
+So keep all the hotline questions coming. They're the best. The VergeCast is a Verge production and part of the Vox Media Podcast Network. This show is produced by Josh Cahas, Eric Gomez, Brandon Kiefer, and Travis Larchuk. We will see you next week, Eli.
+
+Back and all. This episode is brought to you by On Investing, an original podcast from Charles Schwab. Each week, hosts Liz Ann Saunders, Schwab's chief investment strategist, and Colin Martin, Head of Fixed Income Research and Strategy for the Schwab Center for Financial Research, bring you fresh insights on what's happening in the markets and why, and what the implications might be for your portfolio. Join Colin and Liz Ann as they explore questions like how do you evaluate corporate bonds that look interesting and what sectors are on the move right now? Download the latest episode and subscribe at schwab.com/oninvesting or wherever you get your podcasts.
+
+This episode is brought to you by On Investing, an original podcast from Charles Schwab. Each week, hosts Liz Ann Saunders, Schwab's Chief Investment Strategist, and Colin Martin, Head of Fixed Income Research and Strategy for the Schwab Center for Financial Research, bring you fresh insights on what's happening in the markets and why, and what the implications might be for your portfolio. Join Colin and Liz Ann as they explore questions like how do you evaluate corporate bonds that look interesting and what sectors are on the move right now? Download the latest episode and subscribe at schwab.com/oninvesting or wherever you get your podcasts. Hear that?
+
+That's me in Tokyo learning to make sushi from a master. How did I get here? I invested wisely. Now the only thing I worry about is using too much wasabi. Get where you're going with SPY, the world's most traded ETF.
+
+Getting there starts here with State Street Investment Management. Before investing, consider the funds investment objectives, risks, charges, and expenses. Visit statestreet.com/im for prospectus containing this and other information. Read it carefully. SPY is subject to risks similar to those of stocks.
+
+ETFs are subject to risk, including possible loss of principal. Alps distributors, Inc. Distributor.
