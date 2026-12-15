@@ -1,0 +1,541 @@
+Alright, everybody. Welcome back to the number one podcast in the world. It's the all in podcast. It's episode 300. It's been a long road.
+
+We made it. And that's right. We made it. Time to celebrate. Congratulations to Dario on being Times Man of the Year.
+
+Pull up the cover. There it is, guys. Congratulations, Sachs. Three... It only took you five years to get this guy on the cover of Time.
+
+Wait. Why are you blaming me? It's just a joke. It's just a joke. I have to say I love Mark Benioff.
+
+But does he own time? He owns time. I've never seen anything bad about Mark Benioff. In fact, I remember when you tried to start a fight with Benioff, I defended him. However However, I was right.
+
+It is a little bit cucked to put Dorio on your cover when he's responsible for the sasspocalypse. Yes. And how much money has Benioff and Salits for? What's their position in Anthropocalypse? A lot.
+
+That's true, actually. They made a lot of money also. They made, like, $1,020,000,000,000. Jason, who would you pick as the person of the year? If not, Dario.
+
+Oh, for this year? Person... Oh, that's a great question. Person of the year. If not Dario, who who else could have possibly Chamath's picking Chamath, so we can...
+
+I can eliminate that. Chamath. Chamath is announcing his first year. Chamath giving Chamath the Time Magazine with Chamath. It's the Time one hundred dinner hosted by Chamath, celebrating Chamath.
+
+At Chamath Island in Chamath in Italy. It's a trifecta. Great question. Who would you say By the way, the person who's on the cover of Time, it doesn't necessarily mean that they're good or it's like an accolade. It's meant to be the person who's most influential that year.
+
+Yes. And there is a pretty good case for Dario because Anthropic has had the biggest or was it bigger than SpaceX, the biggest IPO? Yeah. And I think he's definitely amassed the most power and influence around AI or superintelligence. And we're gonna get into it, I'm sure, but he basically owns Washington.
+
+He's basically bought and paid for the whole ecosystem at this point. So I think he probably should be on the cover. I mean, he's in good company. Fact check Time Magazine's 1938 man of the year. You wanna take a guess?
+
+Hitler? Hitler. You got it. There it is. And to prove your point, it's the most consequential person.
+
+Yes. He's joining Hitler. I don't like to Hitlerize my No. My opponents. It's just I'm Hitlerizing time.
+
+There was a point in time where time would actually... That was a very controversial man of the year selection, but that doesn't mean they're supporting Hitler. I think wasn't also Putin man of the year... A person of the year? They changed it to person of the year now, I think.
+
+Who do you got, Freiburg? Who's your person of the year? Who would you if you were running time? Astario. You think Astario?
+
+Yeah. For sure. He's like the most relevant, impactful. Especially with Jensen being taken off the board. I mean, I guess Elon's still in the mix.
+
+Actually, you could make an argument for Jensen as well. Oh, congratulations, Jamal. There is the official. How did it feel when you revealed to yourself that you were the time person of the year? What was that moment like when you were topping and bottoming yourself?
+
+First of all, what are these clothes these people are wearing? This is horrendous. Jamal gets the medal of freedom from Jamal. That's incredible. What a what a celebration.
+
+It's so funny. So it's so funny because it's true. Oh my god. I guess you... Well, let's...
+
+I think you can make an argument for Jensen being the most consequential person of the year. You can make a That's a good alternative. That's a good alternative. Well, I think that would have been true maybe a month ago, but he's been taken off the board very effectively by whoever masterminded that plot. Of course, Dario just denied that he had anything to do.
+
+Board plot is what I've concluded. Yeah. I don't think it was super calculated. I think it's just like energy in the right direction. Sometimes a conspiracy is like loose until it's tight.
+
+You know? Like, this could be a loose threads that are all paralleling at the same time, which leads into the first topic we're gonna discuss here for, gosh, the last two years, we've been talking about open source. The first time we had a really deep discussion about this was episode one sixty. You can go back. And this week, OpenRouter released a report.
+
+OpenRouter allows people to choose which dynamically and across multiple providers where they wanna get their tokens from. So it's a router that lets you route to different large language models. Why is that important? Well, it's important because they're a good proxy for how tokens are being consumed and which models are getting them. OpenRouter released a report that says Anthropic and OpenAI are losing market share to open weight models, mostly the ones from China, Deepsea, Kimi, Quin, Minimax, GLM, you know, those brands.
+
+Pretty stunning chart at the start of 2025. 80% of tokens went to closed models in gray on the chart, like Claude and ChatGPT with 20% going to open source. That's purple. Two years later, the token ratio has flipped eighty twenty in the other direction. Spend isn't as dramatic, but it's significant.
+
+Open source spend went 3.5 x over the last year, starting at around 8% and ending at 29%. It's hard to understand this because of what we call dark tokens. I've talked about that on episode two eighty five. This is when you're running your own open source software on your own hardware or with a partner company who hosts it, nobody sees those tokens. Right?
+
+It doesn't come up in any of the reporting, but that's obviously AI sovereignty. You're unmetered. You're using your own hardware, using your own download of that large language model. Nobody can see what you're doing, and OpenRouter then becomes a great proxy of this because they provide this service to dynamically wrap tokens across these providers. We'll get to the regulatory capture story about this big fight between the open source community.
+
+But let me stop here and just hand it over to you, Friedberg. You were talking a bit about your use of open source models. I've talked about it here on the program. We're now running all of our complex jobs against the 15,000 people who apply for funding on local hardware, Mac Studios, and we're using open source models to analyze all that data. We took it off of Claude this year.
+
+How are you using open source? And you had some concerns about feeding your data into the frontier models. You had a concern in an earlier episode. I did. Yeah.
+
+I had a review this week with my team. I think we reduced our anthropic spend by 30 or 40% month over month. And we're on, I think, high four, the Tencent model now. The team evaluated it against many others. And, actually, we found the best performing model right now is Gemini Neon internally for the frontier work that we're doing with far fewer rejections than we've been getting with Anthropic.
+
+So the split is we're moving towards getting more and more things done with Hi4 on the internal model, but obviously, we're limited by compute hardware internally. How are you sourcing your hardware? Are you just renting GPUs yourself or using OpenRouter? Do you know how your team's doing that? I'm curious.
+
+We actually put a machine in our on-site. Oh, wow. Yeah. And so we bought and now there's this kind of conversation about do we wanna buy a bigger rack? And then we use GCP.
+
+Got it. And your so your spend on that hardware could be hundreds of thousands of dollars, low millions next year, you think, if you were to stand up your own hardware? To buy hardware? Yeah. Would you be I mean, just ballpark footprint.
+
+It's sort of like a low millions if the team gets their druthers, which they're not gonna get. They're they're listening to this right now, and the answer is no. I said no at the budget review. But we're using GCP. And so we can run our stuff that we wanna run on GCP.
+
+But the the high four stuff we're running on this machine, and a lot of cogen comes out of it for us. So we're writing... Basically, can be used for writing software. And then all the Frontier stuff, it's still kind of like Anthropic and now increasingly Gemini. Amazing.
+
+That's a split. That's kind of where I think a lot of organizations will evolve to is they'll kind of end up building their own internal harnesses. They'll direct, you know, different work down these kind of different avenues and cost optimize. Shammoth, you're working and doing a lot of enterprise integrations, moving some legacy software at 80, 90 over to more modern software, rewriting it, I guess, porting it. And you've talked about these enterprise customers being very open source.
+
+Curious? Has that curiosity tipped over to what we see in the open router charts yet? I don't think these guys use OpenRouter. But, yes, a lot of the Fortune 500 folks that we work with have embraced open source pretty aggressively. It just saves you a lot of money because most of the work, you have to think like, the bleeding edge frontier models are really good for incredibly intricate, exquisite work that very few people can do in the first place, whether it's prove the Riemann hypothesis or, you know, do some amazing exploration of protein folding.
+
+Just such a small number of people are even capable of leveraging the model appropriately. And so it's reasonable and justified that those things cost a lot of money. But when what you're trying to do is modernize an entire telecom stack, there's tremendous complexity there, but it's not necessarily in the code. It's in the processes, and it's in the change management, and it's in it's it's in a lot of blocking and tackling. And so you're better off getting that worked on a dramatically cheaper model than what's at the frontier.
+
+And by dramatic, I mean, a tenth of the price. And so we have built this product, which we're actually starting to commercialize almost accidentally, which is called context aware routing, where instead what you do is you send agents to go and understand all the repos inside of a company. And, you know, everybody writes code differently. It behaves differently. And when you understand that and you build an eval just for that, then the router can actually dynamically route based on your actual code.
+
+And what we find is even if you're using an optimized off the shelf router, you can then get another 70 to 80% cost savings. So what I suspect happens if these use cases continue to scale is the chart that you showed that's the most important is not necessarily the percentage of tokens that are open source, but the percentage of the dollars, Jason, in that chart that you showed? Three and a half times growth. Yeah. To 20% or so.
+
+And I suspect by next year, you're gonna pass 50%. Okay. I just... I think the horse is out of the barn on this one. Even if you overlay KYC on open source models as well as closed source, it's not gonna stop this trend because the overwhelming number of use cases are legitimate.
+
+They're legal. They're reasonable. The models are incredibly good. I think the open source models are also at a point now where you can run recursive self improvement, which means that they themselves are finding, you know, outer loops that just kind of, like, churn these models and the human shows up, and it's like, here you go. Here's the next iteration.
+
+It's an incredible moment, and I I think it's relatively unstoppable. The other thing is that even if America tried to stop it at this point, people would just go and do it in other countries, and we would just look like Luddites. So it just makes no sense. Freeburg, we also saw a PhD student give a couple of prompts to Fable. Am I on the show?
+
+I'm about to give it to you. I'm about to give it to you, brother. I I just wanted to give him an aside. What, does he chop liver over there? Alright, Sax.
+
+Let's let you jump in here. Your thoughts on open source's massively productive year and gaining a bunch of market share and people embracing it versus frontier models. And, obviously, we're gonna talk in a little bit about the regulations around these frontier models and open source. Well, Chamath is right that open source models offer better cost, more control, more customization, but that's not the reason why I support them. I support open source because open source is software freedom.
+
+You can run your own models on your own hardware. You can retain all of your data, and you're not subject to the whims and the control of a big tech company. And I think that this is the antidote. Open models are the antidote to what I think is the biggest risk of AI, which is concentration of power. Concentration of power in the hands of a very small number of big tech companies, concentration of power in the hands of a government that works hand in glove with those companies.
+
+And they use this technology to constantly surveil us, to censor us, to control us, to introduce bias into the information we consume, potentially to brainwash our kids, and more generally, to create an Orwellian society where, again, we're under the control of this central authority that's wrapped us in some sort of Panopticon. I mean, that that is, you know, I call it P Orwell. Yes. People in tech are P doom. Yeah.
+
+Yeah. People in tech are always debating P doom, what's the odds of AI? Would say P Orwell is, like, 90%. It's happening. Yeah.
+
+Because look, it's already happening. You look at the leading frontier models, it gets to decide which capabilities you have, which models you get to use. It doesn't always tell you. It can basically nerf the models and give you actually a wrong answer or a substandard answer because it's decided that for whatever reasons, it classifies you're not worthy of getting You can't handle the truth, basically, is what these models are telling its users. Yes.
+
+And and for very weird reasons, not for great reasons. I mean, obviously, there are cases where you don't want people using the latest models for terrorism or something, but there have been much more mundane cases than that. People start to ask questions about mitochondria, and all of a sudden they're, you know, bounced out. Or you try to build your own large language model and it tells you you can't do it, or it doesn't let you do it and doesn't even tell you it's not letting even tell you. There's also been cases where the leading closed models are tracking how their users are using those models, and they're even stitching on them to the authorities.
+
+Again, you start with... That's definitely happened. You start with crimes that no one objects to, but then over time, the list gets longer and longer. And then there even been cases, very weird cases, where the models have introduced a political bias into the code. So there was a case of a dating site that allowed their users to choose ethnicity.
+
+You know, I guess if you have a type or something and you wanna choose a certain ethnicity and your potential matches. And Claude Code actually nerfed that setting. It told the programmer that it had created it, but it didn't work because apparently that was offensive to its DEI values. And this this was all over the... I mean, I I had a hard time believing this one that it was true, but apparently, it is true.
+
+It was Well, if you try to give it a set of beliefs, those beliefs are coming from the creators, and those beliefs will not be aligned with all users. And users expect software to do software things, not make editorial or moral judgments on their behalf. They expect software to be software. Right. But that's the thing is that these closed model companies, some of them have programmed...
+
+I mean, really, it's just one, have programmed it with a constitution that is full of their values as opposed to what the user necessarily wants. And Gavin Baker's made the point that AI models represent values. Each one represents its own set of values. So for example, Elon once grew up to represent truth seeking. I think that's a value I agree with.
+
+That's why I would use that product. But other model companies are gonna pursue other values. And if we only have one or two models, closed models, you will not get a choice. You will not get to instill your own values in the model. And some of this, Sachs, was not thoughtfully done.
+
+You had Gemini in the early days, you know, making woke diverse founding fathers. You had sycophantic personalities in OpenAI's early versions, and, obviously, those companies took that feedback, quickly reversed it. But this is all gonna get codified into law, which leads us to our second topic here, which is perhaps in response to this open sore... Source surge that we've seen in the past year, I would make that connection. Other people would deny it.
+
+Anthropic is going full regulatory capture. Two weeks ago, Dario published version two of his Pacing the Frontier essay, where he laid out five steps for regulating frontier AI, mandatory government testing, compute limits on frontier research, like the amount of computers you can use to build a model, and a sixty or ninety day waiting period before you can use AI to improve itself. That's recursive improvements. This week, Microsoft president Brad Smith, he published an essay titled AI safety can't wait. We need bold action now to protect the public.
+
+He outlined his own five point wish list, and Congress isn't far behind the leaders of a couple of these companies. Two bills are making their way through politicians and all of their donations coming in from various organizations. One's called TRACE Act. The other one is called SAFE AI Act. TRACE Act would kill open source with KYC or in their minds Why do you say that KYC kills open source?
+
+I don't think it does at all. Okay. Well, we'll get to it. Yeah. This is my opinion here.
+
+But I think the TRACE Act is attempting to kill open source with KYC. And the TRACE Act, quote, is new bipartisan legislation that would require open source platforms like Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models, AI agents, or hacking tools developed by foreign adversaries, including China. And then the Safe AI Act, that would kill open source in my mind with rules around modern creation combined with massive penalties, creates a commerce department regulatory body called CAISI. This already exists, but the bill would make it its own unit. Lets government, require AI companies to, quote, adhere to bounds on the rate of growth and capabilities or on inputs to the development of frontier models and maintain, quote, meaningful human oversight over automated AI r and d.
+
+Again, recursive learning. Creates rules around covered developers defined as anyone who trains what the bill calls frontier AI. Right now, that means models trained at 10 to the 26 FWOPS or that pass a new capability test, which the government will write at some point. And the employer must spend a 100,000,000 on training over the last year or 10,000,000 modifying an existing frontier model finds range from a 100 k to $10,000,000 per day depending on the severity. Starts with things like missing paperwork deadlines all the way up to knowingly hiding information from the government.
+
+Basically, feels analogous to Sarbanes Oxley style compliance to me. Chamath, your thoughts on the construction of these bills. Do you feel concerned with them? Do you feel they're necessary? The devil is in the details.
+
+The rules that you just described are very concerning, but that's different from KYC. KYC is essentially identifying yourself and saying, the people that provide tools have a responsibility to know their customer. There's nothing inherently wrong with that principle that exists in many parts of the economy. You know, we've used this example before. If you wanna buy fertilizer at the Home Depot Yes.
+
+You can without ID. The minute you try to buy two tons of it, we learn from Tim McVeigh that that can be used as a bomb, and you have to show identification. If you wanna open a bank account, you have to show identification. So there are all kinds of places and parts of The US economy where you just have to identify yourself in order to use a resource. That's not inherently a wrong thing.
+
+And it puts the power, the TRACE Act, as I understand it, puts the power in commerce to implement sensible rules. The problem are all of these other things, which is nontechnical people speaking and spewing technical jargon. And, of course, they're gonna screw it up because they have no idea what they mean when they say you can't have automated development. What does that mean? Like, do you even understand what RSI is or how it works, let alone to say that you can or cannot do it?
+
+How will you know that it has or has not happened? And then you have to factor in the fact that these are not precious resources that are only available in one country. These things will exist in every single country of the world. And so what are you supposed to do? Is an American citizen not allowed to fly to a different country and use an open source model there?
+
+So there's all kinds of ways in which these things become impractical and will never be implemented in the way that it's framed. What can be framed, and I think what is reasonable, is a lightweight KYC. And then you need to associate that with some sort of auditing so that if something bad does happen, you can go back to evidence records and people can look. For example, you know, you look at a black box and you can disentangle what happened. There's all kinds of ways of solving this that I think are to have government regulation, I guess, for this is the question.
+
+Because if you wanna open an account on, I don't know, GCP, Friedberg, you obviously have to be a corporation. You have to have a a driver's license, etcetera. So some of this stuff, I guess, companies are already doing to to various extents. Are you nervous about these proposed legislations, Friedberg? And then I'll go over to you, Sax.
+
+I would say a couple things. It feels like it's gonna be really difficult to adapt to the pace of change from a regulatory perspective. The... Being in this kind of the term singularity, it's sort of like this, you know, recursive self improvement where knowledge compounds knowledge, compounds capability. And the compounding factor means that the advancement is accelerating, and we're seeing it with the math results, the physics results on the frontier.
+
+And the way that models are being built, the scale of models... I mean, I saw this model recently that was only, like, 3,000,000 parameters, but it was performative on the order of a 100,000,000,000 plus parameter model. The changes that I think are happening right now are such that the way models are built, the way they're used, the size, trying to create these specific parameters, they're gonna be quite outdated quite quickly. And I think it's gonna be really hard for not just legislation, but a regulatory system to keep pace. And I don't think that The US is gonna be able to control the pace because it's a global thing.
+
+I think that there's global model development. And if The US kind of slows down and creates a regulatory regime that makes it more difficult, then China will accelerate past The United States. Right? So I think it's gonna be really hard for any regulatory regime to have some clear definition on how to regulate and how to track and how to adjudicate and how to process these sorts of things. And then I think that there's, like, this kind of freedom of speech problem.
+
+You know, when the Gutenberg press came out, I think it was, like, 1440, something like that. There were these efforts to regulate what was allowed to be printed, and there were these efforts. Here. I pulled something up earlier. The Dominican friar, Filippo Destrada, basically argued that the printers chasing profits sold sloppy editions.
+
+They spread immoral work among the youth. They undercut people. So he said, the pen is a virgin. The printing press is a whore. And this led to a series of efforts to try and slow down and legislate and control the printers, who was allowed to own a printer, what they were allowed to print, and to get anything that got printed regulated and approved.
+
+And I think that at the end of the day, these are sort of, like, efforts that don't go anywhere. Because once a technology is developed, the technology is in the wild, you're never going to put it in the box. You're never gonna be able to fully control it. And I think particularly as it relates to open source, open weight models, it is a a string of of numbers and and letters. It is a piece of content.
+
+It is not a machine. It's not like plutonium or uranium where there's some physical thing that you can kinda control. It's it's literally just speech that can be copied over and over again. So I think this is gonna be really hard to do, and I I think that this may be a little bit of a fool's errand, but people will feel good about it for a period of time. But, you know, I don't think it's necessarily gonna put anything back in the box.
+
+Strongly agree with a lot of your sentiment there. It's gonna be hard to do it. I think this is all a setup to eventually ban open source models from China, which are, you know, arguably six, twelve months behind the frontier models. And this regulation will just be the starting point. How would that work?
+
+Let's play that out. How would that work, do you think? I think the same way we ban cars from coming to America from China. They'll just say, you can't use this software. If you do, you're gonna get a fine.
+
+And they'll use the cover of safety, which is what they've always done. The Patriot Act, you know, the names of these acts, you know, they'll put safety in it. They'll put security in it. What does JPMorgan do in Spain? Let's say Spain says you can use open source That's a great question.
+
+Americans have to obey American laws even when they're overseas. So if you try to bribe somebody in Germany or if you try to bribe somebody in Malaysia as an American, you will not face the jurisdictions there. And what they believe about bribery, let's bribery, let's say, you you have to follow American laws. So this is for all types of American laws. So they'll just say Do you think an American citizen could fly to Madrid?
+
+I'm gonna keep using this example. Sure. And start a next generation bank with Spaniards using ultra cheap recursively self improving models to create some whiz bang banking experience, would he be breaking the law in this example? If they were an American citizen and the law was constructed, yes, they would be breaking the law and you would have to follow the laws. Now if you went to work for a company in Spain that was a Spanish company, that would be different.
+
+But the ownership of the company, I think, was what would matter there. And these laws can be written in that way. Right? We can just say anybody who uses this technology as an American The good news is if America does that, there would be so much wealth destruction here. It'll be easy to give up one's citizenship because it's not like you'd be paying pay a huge exit tax, and then you can just restart someplace else.
+
+Totally. Which is the tweet I made this week. It's a great get out of jail free card. No. It's not.
+
+The whole crypto industry was driven offshore, basically. Exactly. They people moved to Puerto Rico. They moved to BVI. They went to the Zurich.
+
+They went to Singapore to find a a more favorable location, but then they also had to disentangle themselves from any I think crypto using those products. Markets. I agree they're different, and AI is much more powerful ultimately, and I think it's more important to the future. But, Tramath, I hear what you're saying. Look.
+
+I agree with you. I think these legislators don't understand that all a model really is is a file of floating point numbers. And you can say that you wanna ban Chinese models, but all someone needs to do is go on the Internet and download a file, and they have it. And then they're running it on their own hardware. So in my opinion, what it means to be a Chinese model is the model's being hosted in China and your data is going back to China.
+
+And if you wanna ban that, I think it'd be fine. I don't think many people in The US wanna do that anyway. But I think that JCAL is right about where all of this is headed. And I think the KYC thing is camel's nose under the tent for a new regime that's gonna make it almost impossible to use these kinds of models in The US. And it may go well beyond Chinese open models.
+
+It may apply to American open models as well. And look. This is not the first time we've discussed this topic. Over the summer, there was a major push. Last summer, I'm talking about, like, five, six months ago.
+
+There's a major push in DC to basically ban these models then under a different pretext. At that point, it was about IP theft. Remember, it was industrial scale distillation attacks. That's what the Anthropic Blog had called it. And then many politicians lined up dutifully echoing, you know, Anthropics' words, perhaps without even knowing it.
+
+And they were basically pushing then. And that's when Jensen created his x account for the first time and posted his first tweet. And he... There was an open letter to save open source models. And ever since then, there's just been repeated attempts to try and figure out how to basically get these things restricted or banned under whatever pretext that people can find.
+
+And I think that national security is the one that I think has stuck because it's the one that you can get a lot of Republicans to support, obviously. And then the Democrats will support restrictions and bans just because they're either T cells and they wanna slow things down, or they just wanna aggrandize the government, give the government more power. And they don't like open source for exactly the reason why I do like it, which is it empowers individual citizens as opposed to the government. So look. Jason's right about the larger trajectory here.
+
+I've said for a while, I think that open models are an endangered species in Washington. I think they will eventually be regulated out of existence. Chamath, you're right that those regulations only apply within The United States. So these models will still exist in the rest of the world. The rest of the world will enjoy the benefits of the cost advantages and the customization and the controllability, all the reasons why people wanna use Open.
+
+But in The US, they're gonna be significantly restricted. I think the cake is baked. Now there are some middle courses that are being advocated. So that Microsoft blog that you mentioned, JCAL, was it written by Brad Smith? Yeah.
+
+So, I mean, he has some interesting ideas. What he's basically proposing for open models is that you can run them, but only on kind of restricted clouds like Azure. You know? That's convenient. Exactly.
+
+Yeah. The plan is up here. Place legal limits on development and use of the most dangerous AI capabilities off limits for the private sector. I guess that would be cyber. So look.
+
+The best case scenario, frankly, for open models is that we end up with, a Microsoft like proposal where you can do it, but on these officially approved clouds that work closely with the government. And that's where this is all headed. And look. The the the reason is because... I mean, let's just cut to the chase.
+
+Dario has achieved regulatory capture of Washington. That's the bottom line. They're spending a lot of money. It goes well beyond that. I mean, you look at the research that Kevin Bass has done, he's already bought and paid for most of the members of Congress, the vast majority, but it goes well beyond even that.
+
+They've bought up think tanks. They've bought off journalists with the Tarbell scholarships. This is they and their related donors, their network. This is EA folks, you're saying? Yeah.
+
+Well, it's basically Anthropic in its larger donor ecosystem. They've mastered the revolving door. I saw this the first week of the Trump administration. They basically hired all the key Biden staffers on AI policy. That's who they were obviously working very closely with.
+
+Quite frankly, they had already captured the regulations, AI regulations during the Biden administration. Those people all then transferred out of the government to go work at Anthropic, and then they started working on Republican staffers. And I've seen lots of Republican staffers be attracted by the blandishments of the revolving door. So it's a bipartisan affliction. But in any event, they have really mastered the art of recapture.
+
+They're spending... If you look at this Kevin Bass chart, they have spent more than any other company by far. Nobody has taken this to the extent that they have. You almost wonder if they ask Claude, they ask their superintelligence, the most powerful model, how do we get what we want? And it's like it figured out that, well, you could probably spend 10 times more money than anybody else, and you could create the most powerful influence network in in Washington.
+
+So look. They have fully captured Washington. And look. The mask is coming off. I mean, this is not a conspiracy theory anymore.
+
+Remember when I said when I said talked about Red Capture about a year, year and a half ago, Dario denied it, and they all said that Saxe is a conspiracy theorist or whatever. Now he's writing a post saying, I wrote the legislation in six states because their influence machine is not just at the federal level. It's at the state level. He's come out and said, we basically made those bills happen in those six states. Moreover, he said, I was working on this several hours a day.
+
+He also said that in 2025 and 2026, that we were working behind the scenes to basically oppose everything the Trump administration wanted to do. 2025 is when I was the AI czar. Right? And I did feel Dario's influence basically opposing everything we wanted to do. But at that point, they were denying it.
+
+Now the mask is off, and he's fully admitting it. I mean, he must be feeling his weedies because he is just flat out coming out and telling everybody that Washington is bought and paid for, and he owns it. Sachs, let's be honest here. Let me just make one more point on this regulatory capture argument. I wanna pull in another thread here, which is a couple weeks ago, there was a really important and interesting letter that was published.
+
+It was called the misanthropic statement, and it was signed by dozens of key leaders in the AI safety movement. People like Nate Sores and Max Tegmark from Future of Life, people who I've disagreed with a lot in terms of where I think superintelligence is headed, but people who I think are sincere in their beliefs and have integrity. And they published this statement saying that Anthropic was basically the most dangerous AI company and that they were using recursive self improvement to concentrate power and escape human control, and they're racing to build it first. And they said this company uses safety branding to court investors, employees, and the public, even as it has quietly weakened its safety pledges and lobbied for self serving regulation. Anthropic is not a safe AI company.
+
+We must reject its reckless attempt to amass power in the name of the greater good. So these are key people in the AI safety movement who are now finally breaking with Anthropic, recognizing that Anthropic is pursuing regulatory capture. And what Max Tegmark has said specifically is that Anthropic and its closely associated donors have done more than any other AI company to co opt and neuter much of the AI safety ecosystem. And he said that people have told him that they would sign that statement, that misanthropic statement, but they were afraid of losing funding or other opportunities if they sign. So the reason I'm mentioning this is because Anthropic has already applied this playbook to the AI safety ecosystem, where they use their money to co opt and capture and neuter it.
+
+And now they're doing the exact same thing in Washington where they're using their money to capture congress and staff and the think tanks and the whole ecosystem. I have learned to accept the possibility of conspiracies. Hugging Face was... I mean, just you you look at the scandal with the Catholic church. You look at the scandal with the tobacco companies.
+
+You look at... Pick a scandal, Fauci and COVID. You really should be open to possibilities here, and I'll just give you two dates. September 3, Hugging Face bought by NVIDIA. Early November, Jensen ousted at NVIDIA.
+
+When he went all in on open source, this really became acute. Now is it a conspiracy? Is Dario himself leaking information to The New York Times? I doubt it. Of course not.
+
+But there is obviously a group of people who want to slow down and regulate this stuff, and there's a group of people who are China hawks. And it just sounds great. We're gonna not sell chips to China. This company that has gone all in on open source, who can just sell the entire stack to Freeburg. You know, Jensen can just sell Freeburg a rack that his team wants to roll in with open source products on it in Hugging Face.
+
+And that challenges the entire supremacy of Anthropic, which said, according to Gavin on this very podcast, that they wanna be the last company on Earth, and they are acting like the last company. They added every single product Microsoft has in the suite except for email, which I'm sure there'll release email and a browser and an operating system in the next year or two. It's it's inevitable. So I I don't buy it. I think this is, like, the start of shutting down and ankling open source so that it can never catch up.
+
+And they're using fear tactics to do it, and people need to fight it. It's... This is sovereignty for individuals. And the fact that so many people are willing to give up their own sovereignty is crazy. Like, you...
+
+You're willing to allow the government to tell you what software you can use on your own computer because it might be dangerous. How about the laws we have? If you do something dangerous and you blow something up or you do a cyber hack, there's plenty of laws for that. And if Anthropic is so concerned about cyber, where's their cyber product? Why don't they have a competitive cyber product in the world that they're releasing as opposed to all the Microsoft Excel and Word products, why don't they spend their time releasing an AI security product that fixes all these things?
+
+Where's their concern in their product? I don't see it. I don't see them releasing an AI security product. So I I don't believe them. I don't trust them.
+
+You know what? That's a really interesting question. Why have they not released this cyber product? What would that do to SACS, their position that this thing needs to be regulated? Would it dilute their argument?
+
+Is that why you think, Jason? That's you're saying? That's what you're saying? That's explicitly what I'm saying. If they were that concerned about security, they would have a security product that patched all these things, and they would be talking about how many things they patched as opposed to how we're all gonna die and there's a ten percent of death and everybody's losing their jobs.
+
+What they say and how they behave is incongruous to the products they're building. What do we say nine months ago or ten months ago, whenever Mythos came out is we basically got on board pretty early with the idea that the cyber threat was real, but the only thing you could do about it was to find all the vulnerabilities and patch them before the bad guys did. That's the reality. The vulnerabilities are already in these code bases, a lot of legacy code bases. And what you have to do is use AI powered cyber defense to basically patch and harden and fix all the vulnerabilities before the hackers are able to use AI powered cyber offense.
+
+So the answer has to be decentralized, and a big part of the reason why is because even if we control the capabilities perfectly in The US, we do not control them in China. So the Chinese government will have these state capabilities, and there will be hackers who somehow obtain the capabilities no matter what we do. The only answer, again, is AI powered cyber defense. It's a decentralized solution, not a centralized solution. But this argument basically runs against everything they've always said because they want everything to be centralized.
+
+They wanna basically restrict and control what models you get to use and what capabilities you get to use. And the... This is the key. They're not making a security product. They're making everybody panic about it.
+
+They want to ban the Chinese models. The first thing they disable when you get your version of Anthropic's latest model, when you get your latest quad, the first thing they disable is your ability to do cyber and security with it. The only thing that Hugging Face was able to use to defend themselves against OpenAI, according to the founder himself, was open source models. Because if they tried to use Claude models, Claude told them you're not allowed to defend yourself with the latest models. So they had to revert back to an obliterated version of DeepSeek.
+
+No. No. They used they used GLM 5.2. No. That's exactly right.
+
+You're right. In the famous Hugging Face episode, this is the big thing that everyone's freaked out about, that basically, Hugging Face was under attack by these pre released models, agents that were coming from a closed model, in this case, from OpenAI. And they they tried to use... I think they tried to use Anthropic and OpenAI's products to defend, but they were both guardrailed. So it shows that the centralized approach, the guardrails, the gatekeeping, it can backfire, and they had to turn to the best open model they could, which at that time was GLM 5.2.
+
+And what would they do now, Sachs? In the same situation, if open source was banned, what choice would they have? They would have to go groveling to Dario and Anthropic and say, please, sir, may we have some security software? But by then, it would be too late because the, you know, the agents will have fully perpetrated their attack. I mean, you have to do the cyber defense in real time.
+
+So... No. Look. It's it's it's gonna be a huge backfire if we do this because the rest of the world will have access to those models and to those capabilities. Remember, if you say to the American developer ecosystem that you can only use a portion of the world's contributions to open source, you don't punish anyone but yourself.
+
+You're cutting off your nose to spite your face. Right? That's what the prohibition that you're you're predicting will happen, JCAL, would do. Right? Is you're saying to American developers that you have to go into the realm of open source, and you can only use some of the contributions.
+
+The ones that came from China, you can't use those. The ones that came from American allies, you can use those. But the rest of the world will use a 100% of the contributions. This is the Patriot Act two point o. Can you guys imagine the ransomware attacks that would happen if such a bill were passed?
+
+I think that you could draw on a chart the day that a bill like this gets passed, and basically, it would crater the stock market. It'd be scary. Why why would you belong the equity of a business that's essentially on the wrong side of history when you then told them the one asset that you may have that you can use to defend yourself, I. E, your cash flow, we're not gonna really allow you to spend. We're only gonna tell you you can spend it in a certain way.
+
+And so you may have to wait in line behind a bunch of other companies who will be waiting in that same line to ask one of a few folks. Well, such such as that. Crazy. Of course, that's that's right. But but but here's the thing is they're never gonna pass a bill that's called ban open source AI.
+
+You know? What they're gonna do instead is they're gonna create a new regulatory agency. They're gonna basically say that this agency needs to define the harms. It needs to define the standards. Those things will be applied to open models.
+
+We're gonna have KYC. Hold on. We're gonna have KYC. A crisis, Sax. You need a crisis of somebody who's got a relationship with a spy in China who gave them a bunch of chips.
+
+Right? There's your crisis. It'll be the Campbell's noses of the tent, and then they'll gradually tighten the screws. There'll be more and more regulatory hurdles. And it's not like it'll ever be fully banned.
+
+It'll just be restricted to the point where it becomes infeasible. Yes. I think if this is the outcome, we'll be okay. And I'll tell you why. Because now you put the ball into the court of the folks like, I'll just use JPMorgan, like the the banking lobby or the health care lobby or the pro sugar processed food lobby.
+
+If then what it comes down to is about you being able to then manipulate regulators to change the rules, all of those folks will study very carefully the impact that we just talked about, and they'll go to exactly this canonical case that Jason outlined and you outlined, Sachs, and they'll never let this happen because they don't care as much about the broader framework. They care what happens to them. And if you have an incredibly muscular set of companies with huge lobbying arms and track records of getting what they want, which is essentially what Washington is. They bend the knee to the person that pays them the most. These people are extremely well organized to get what they want.
+
+And you see it time and time again. You know, like in crypto. Right? When the crypto guys went up against the banking lobby, who on the banking lobby ultimately ran over these people. Right.
+
+And it's because the banking lobby sits there and they go down to one thing, which is what does my profit look like? And they are not stupid. And so this idea where you get attacked by some nonstate actors or some state actors in North Korea, and you can't defend yourself and your earnings get shot and your equity goes into Are you are you saying that Jamie Dimon is gonna basically rally his lobbyists to fight against the restrictions on open source, or how do you No. No. To support open source.
+
+No. Because of this exactly. He'll fight the restrictions and be So if what the law does is endow the responsibility to a regulatory body, I actually think we're gonna be okay because now you're gonna have the EA folks that are saying pro regulation, anti open source, and you'll have all of these other companies who today may not have an opinion, who will get on the side of open source once they study this issue. There is no way that somebody as sophisticated as Jamie Dimon, David Solomon, the guys that run the universe that we live in, there's no way that they look at this that they're like, yeah. I wanted to give control to them.
+
+There's no way. Freebird, if this does result in banning the Chinese models and choking open source in a subtle way as Sachs is pointing out. The US is over. Okay. The US is over.
+
+Short the equity market. Buy buy buy buy value. Unpack it. Unpack the scenario. If we go through this path where we ban open source, it is not gonna get banned worldwide.
+
+The rest of the world, many parts of the world will say, oh my goodness. The US just handicapped themselves in an incredible way. Why would they do that? Other countries will build data centers. Other countries will make open source models available.
+
+Their industries will suddenly be hugely advantaged. Their industries will start to take off. It will cripple employment growth in The United States. It will cripple wage growth. It will destroy the capital investment that's underway.
+
+Ultimately, I think this is one of those fool's errands where people will realize this. Politicians, legislators will realize this in short order, or the regulators will after they try to implement it. It's gonna be very hard to to manifest. How are you actually gonna track what software is on what people's computer? If I'm running a a Mac studio at home and I'm running an open source model, the government's gonna come in and look at what's on my computer.
+
+Again, I think this comes back down to being both a freedom of speech problem plus a right to defend oneself problem. Because to your point earlier, if we suddenly got a bunch of closed source models that are doing a bunch of bad stuff and that's all that's available or closed source model's been exploited or it's gone bad or something's wrong with it or it's offline, I can no longer run the software I need to protect my business, to protect myself personally. So I think it's gonna come down to that issue. Regardless, if they went forward with it, it would be crippling to The United States, but I think it's gonna be very hard to regulate it. It's gonna be very hard to track it.
+
+It'll be challenged in the Supreme Court. It likely won't hold up. What I think ends up happening, which I've said a couple of times, is they're gonna realize that the best way to stranglehold, control, centralize the power systems is gonna be around treating data centers like a regulated utility. And I think ultimately, the politicians in The United States, for the states to maintain its influence and its power, much like the church tried to do when the Gutenberg press came out, They will end up saying, we wanna control, we wanna regulate this actual system, the system of the data center. To get a license to have a data center.
+
+Right. And the data center will become the regulated utility, much like power, much like water, what you have running through it, how much gets allocated, all the things related to compute capacity. Because, ultimately, if the models can remain performative and remain competitive, it'll come down to who's got the most compute in terms of who has the best defense and offense capabilities from a national security perspective, which is the argument that they'll make. But more fundamentally, it gives the state the control it's looking for, the control over the speech, the control over truth, the control over what's right and what's wrong, the control over what are facts and what are falsehoods. And that's ultimately what this will come down to, the power of the state.
+
+And I think we'll realize pretty quickly that all this effort to try and ban or control open source will lead to economic ruin. It will be very hard to regulate and enforce, and the best path may actually be to just treat data centers like like utilities. Economic might is really important for The United States to keep. If we are not competitive economically, then we cannot fund this military and our Belt and Road initiatives and our influence that comes from the enormous wealth we have from our champions, Apple, Amazon, SpaceX. Like, the fact that we have these companies means we have the strongest economy in the world right up there with China's, and we have to protect that.
+
+And if you get rid of the efficiency that open source brings, then we're just not gonna be competitive economically. And we saw this. Zurich, Singapore, they all put themselves out there. Move your companies, your crypto companies, and crypto is irrelevant in terms of impact when compared to superintelligence or artificial superintelligence, general intelligence, broadly speaking. We have a dry run for this.
+
+Everybody move the crypto companies out in order to have sovereignty, and people try to build economies based on that. This is gonna be, like, the fight of the next couple of years. And No. No. Have to defend three months.
+
+It's the big... It's the fight of the next three months. This is all gonna get settled in the next three months. In the start of the new congress, there's gonna be a major push for AI legislation, and it's gonna happen very, very quickly. Dario himself said it in the post.
+
+He said the next few months can be really intense. He's basically spending all of his time pushing for the regulation he wants. Everyone's gonna be deploying their armies. I think the significance of that that post by Brad Smith from Microsoft is he's saying, we're in the game. We're prepositioning.
+
+We're getting ready. We're gonna unleash our hordes as well. You're gonna see Google do it. You're gonna see everyone do it. Jamie Dimon will just release there.
+
+Right. What I'm worried about is... Right. So what there's gonna be is there's gonna be a big fight among all these big companies and all of their lobbyists, and they're gonna hash out some sort of compromise. The real question is, where does that leave the startup ecosystem?
+
+Because that's what I care about. There's the substance of what are the new regulations. Then there's a question of who it applies to. I care more about the latter than the former. I mean, at the end of the day, if you say that a few of the biggest big tech companies have to go through more hoops or jump up and down or bark at the moon, I don't really care as long as that doesn't apply to the startup ecosystem.
+
+But the problem that we have is that Anthropic is doing everything in its power to have these regulations apply as broadly as possible and to sweep in as many companies in the startup ecosystem as as possible. That's really my objection. One of those numbers incredibly low. 10,000,000 and a 100,000,000,000. This is like...
+
+That's not even a seed round today. So they... They're putting the bogey so low. They should just say anybody with over, I don't know, a 100,000,000,000 in revenue, 50,000,000,000 in revenue, put it at the revenue number. That actually is more indicative Yeah.
+
+And you're talking really specifically about the SAFE Act, but let's let's open it up a little bit more. Anthropic circulated this piece of legislation that's based on their framework where they said that any developer who's working on a frontier model, which means a model trained on 10 to the twenty fifth flops and has $500,000,000 in revenue, you are a frontier model company and you now inherit all of these regulatory hoops. Now I think, you know, we can talk more about it, but 10 to the twenty fifth flops is a ridiculously low standard. That was a standard of frontier that the European Union defined in 2023. That was the frontier in 2023.
+
+ChatGPT four o was trained on that. Since then, we've had 10 to the 26 FLOPS models, which is 10 times more. That was what California and New York use as their standard. And we just had the first 10 to the twenty seventh model GT Astra. So the real frontier, okay, is 10 to the twenty seventh.
+
+Now when I pointed this out, I thought this would be one where, okay, Anthropic's gonna give me one on this one. Right? Because Sure. Because Dario's whole mantra We agree. Yeah.
+
+Well Right. Exactly. It's like you you you caught us or we hadn't updated. This is three year old definition. Reasonable argument.
+
+Right. And Dario's whole argument for literally ten years going back to when he wrote this article called Big Blob of Compute is that it's all about the scaling laws. Right? The the power of a model is proportionate to the amount of compute that is trained on. Therefore, this is his whole argument for restricting compute is we wanna control it.
+
+So I thought this would be one where they would just say, okay. Fine. Let's use 10 to the 26 to 27. Instead, Anthropic doubled down, and Dario in his post said that California needs to rewrite SB 53 to lower the threshold from 10 to the 26 to 10 to the 25. So they are going after everyone.
+
+They wanna sweep in everyone, and here is the game. Okay? The game is this. They know that under any definition, they're gonna be regulated as a frontier model company. Of course, they are.
+
+They literally are the frontier. K? They're defining the frontier every day. So knowing that their goal is not to reduce the burdens on themselves, it's to sweep in everybody else. Yes.
+
+They can handle the burden. If the burden is a billion dollars a year, they... They're like, okay. That's 1% of our revenue. Fine.
+
+Please make it 2,000,000,000, and then that drowns every startup that wants to compete. And it sends them, by the way, to The UAE, to Riyadh where data centers can be built, and they'll be more than happy to take this business. Singapore, other countries will embrace this moment, the other big moment that's going on here. Right? I hate to make this this Sorry.
+
+Can I can I mention one thing? Yes. Yeah. Jensen's testimony to the House Intelligence Committee was just released today. I think it's interesting.
+
+For regional cloud providers, we plan to adopt an end to end compliance business model for delivering NVIDIA AI infrastructure. Under this model, NVIDIA will supply complete integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it. Problem solved. Sounds like you could solve the problem with that. Forever.
+
+And, yeah, they have... And do they have... Does it mention a kill switch or a biometric or anything like that? They'll probably have them, but, I mean, it's basically KYC right there. Yeah.
+
+If you wanna have the latest for that useful life, we maintain ownership of them is the key. You're renting them only. He's going into the renting business. I think that that would solve it. Like, if Jensen goes and tells the world, look.
+
+I know where every chip is. I know exactly how it's used. Why do you care what model is running on it? You shouldn't, really. And so then that could be a good counterattack as well.
+
+So I think the two counterattack vectors, again, just to maybe summarize this topic and we can move on. Counterattack vector number one is what Jensen just said, which is, okay. You're afraid of open source. I'm gonna absorb the responsibility because I'm going to essentially have authority and governance over all of the integrated hardware that it needs to run on to be useful. Now, Jason, you would say, well, what about desktops?
+
+And I would say, okay. Maybe, but I think that's less of an issue. I think the big work that's gonna get done will get run-in these big data centers, and his infrastructure is critical to it. So that's one way of mitigating the risk. And the second way is if you do wanna create some sort of regulatory body, I suspect every single industry vertical and every single major CEO of these big companies will sit down, they'll evaluate this risk, and they'll say, hold on a second.
+
+I need open source even if it's as a competitive alternative that I never use, but I need it. Because if I don't have it and I get stuck in a situation where now I am tin cupping or waiting in a line, I'm absorbing business risk. And once the market stiffs that out, it's gonna not be a great reaction. So I think that those two attack vectors are actually to mitigate this risk is quite important. But I do agree with you, Sachs.
+
+This will get netted out in the next four or five months. I think before the summertime, something is gonna get across president Trump's desk, and he's gonna either have to sign it or veto it. Can I just clarify one thing? So there's a difference between rules that apply to end users and then rules on developers. So when you talk about KYC, I think you're talking about rules on end users.
+
+Right? We wanna make sure that we know that if people are using powerful models, that we know who they are. Okay? That's one set of requirements. And like Jamal said, there are good reasons to do that in in certainly in certain cases, although it could be the beginning of something more restrictive, let's say.
+
+K? But then there's set of rules on developers. Right? And that's where Dario has really pushed. And his, again, his requirements are tenth to twenty fifth plus the revenue threshold.
+
+That's where I start getting a little bit more nervous. I'm less concerned about the end users. I'm more concerned about the developers and having startups and smaller labs or even enterprises swept into this larger set of requirements. After all, I think we know who all the frontier model companies are. There's only three to five of them.
+
+Okay? The frontier right now is Anthropic, OpenAI, and Google. Okay? And Grok. And then SpaceX AI, which is Grok and Meta.
+
+But I would say those last two, they're not at the frontier, quite frankly. They wanna be. So, okay, so let's lump them in. So you're talking about five companies. Okay?
+
+When we talk about frontier model companies, there's only five of them, at least within US jurisdiction. That's it. So why are we coming with all these convoluted definitions that we know? We we know the answer to that for inventory capture and you're angry. So why don't they just be honest about it?
+
+Yeah. Just why don't you guys just be honest about it? Yeah. I mean, tell I would respect them a lot more if they just said, look. Here are the rules that we think should apply to ourselves and the other handful of companies that are truly at the frontier.
+
+By the way, this is what Dario has claimed. In his blog, let me just read you this quote. He addressed this idea of regulatory capturing. He says, this has never been our intent. The AI regulation that we have supported applies entirely or disproportionately to frontier companies, and our current advocacy is no exception.
+
+That's from his essay on pacing the frontier part two. But that's not true. That's simply not true. He's not talking about the five real frontier model companies. He's talking about this very broad set of companies based on an antiquated definition of the frontier from 2023.
+
+And to me, this just shows that, frankly, his whole argument is bad faith. He would he would get a lot more credibility with me if he just said, you know what? This applies to five companies. Absolutely. And let me tell you something.
+
+These politicians have no idea what they're talking about. I mean, if Elizabeth Warren can't pronounce the name of the number one Aliaba? Aliaba. I mean, if she can't the name. I heard you tell senator Kim that you were, quote, delighted that Alibaba was Mega Speed's anchor customer.
+
+My colleague, senator Ricketts, just pointed out that Alibaba is on the Pentagon. Jesus Christ, man. She doesn't know what Alibaba is. She's gonna write the rules. We're in a dark place, folks.
+
+You fight for fight for your rights. End of the republic, dark ages, hyperinflation. I don't wanna join you in Doctor Doom corner, but I think I might be very close to putting on the doom mask. The market has decided, Friedberg's. Right?
+
+Are we down today? We are way down. Two and a half percent on Nasdaq. I mean, they're just they're they're killing the economy. I I...
+
+And listen. I I know everybody wants to tax the rich and and ban the billionaires and all of this stuff. We're working against our own interest here if we crash the economy, folks, to prove the point that we have wealth disparity in the country. Like, let's get together and work this out. You're gonna crash the goddamn economy.
+
+Everyone's four o k's is gonna... And then we're gonna see a a recession. And this 4% unemployment we have, which is the lowest of our lifetimes, is gonna go up to 12. I think the message is not enough people own enough assets for them to care about what you just said. 50% do.
+
+And a lot of people are Even if you're a young person. Yeah. I mean, we're trying to change that with... Yeah. We're trying to change that.
+
+Not if you don't have one. It is a brutal day in the markets, and it has been like this ever since the effort to take down Jensen. It's been like this. Look. You're destabilizing.
+
+Yeah. Yeah. In the day. So you're right, JKal. Actually, right after the election, we had that, you massive white It's the one two punch right now is that they're By by the way, those two things are so contradictory.
+
+Because if you believe that compute is a national security issue and we wanna beat China, why are you placing a moratorium You want more. On the build out of data centers in The US? You want as much compute as possible. And I'm willing to say that, look. I think that the relative gap between the the, let's say, the balance of compute, the gap between The US and China on advanced compute.
+
+I can say that's a national security issue. But then why aren't we maximizing the amount of compute that we have? We should be data center maxing. I don't take seriously any any of these concerns from senators who on the one breath are saying that compute's a national security issue, and then on the other breath, they're saying that they wanna ban any new data centers in The US. You're right.
+
+But let me just say last night, yesterday was a very, very important day for Elon and and and myself. We had individually two projects up for zoning approval in Arizona. And shout out, by the way, to the SpaceX team. It was livestreamed. It was chaos in that thing.
+
+That was nine hours of people just going absolutely crazy. The SpaceX team sat there. They diligently plowed through it all, and they won seven to two on, like, three or four gigs. And my partner, Nita, represented us for our project, and it was a roughly a little bit smaller size, and Arizona approved that too. So what I would say is you're right, but yesterday, Arizona approved gigs of build out, which is critical for American NAT security.
+
+So But you said by one vote. So it was now by No. No. No. No.
+
+No. By many votes. Seven to two, ours was unanimous. Oh, okay. And so the good news is, though, I would just say, even if the federal level people are screaming and shouting or even if it's at the state governor level people are screaming and shouting, the local folks that control zoning, at least in Arizona, have their shit together.
+
+Right. And they are marching forward because they see it. Well, because it's still a local decision, which is the good news. Good news. Remember the Trump administration never tried to take away the decision from local communities.
+
+It was always up to local communities. President argued there were good deals to be had. But look, there is an effort in DC right now, I'd say very hypocritically again, to take the decision away from local communities by imposing a nationwide moratorium. I'd say many Democrats and a handful of Republicans actually do support the idea of a nationwide moratorium. So it's very hypocritical because during the election, they said that it was up to communities to decide, but now they're saying they wanna take away that right.
+
+So I'm just telling you, like, Jamath, my point is not that they're being universally successful across the country in implementing their policy. I'm pointing out the hypocrisy when on the one hand Sure. Yeah. Some of the same senators who are lecturing Jensen and saying that it's a violation of national security to sell any chip to China even though they were authorized by the Biden administration. And then on the other hand, they actually advocate for No data centers.
+
+Ban on on data center build sense. Makes It makes no sense. You can't sell abroad, and then you can't build it here. What what are what are they supposed to do? Just shut the company down?
+
+And if you're... If we do have this... It would be like being in the defense tech industry and being like, we're not gonna make more battleships, or missiles. We're not gonna defend ourselves, because we have this huge threat. It just doesn't make sense.
+
+It's illogical. Alright. Let's order Nor can you buy them from abroad. That's what Yes. Yeah.
+
+Just What are we doing, folks? Keep the economy growing. Man, if this economy goes into a tailspin next year, these people are gonna We're entering a recession, Jason. I mean, two two negative quarters of two negative quarters of growth. Is that I don't even Why do the Fed just raise rates then?
+
+I don't I don't think... You're asking me why they raise rates? Yeah. We still have inflation. They have persistent inflation.
+
+It's sticky. 3.7. Yeah. And I think they're gonna raise the cost of borrowing, and they're gonna raise the discount rate. And I think it's going to crimp growth.
+
+And I think you're going to start to see it touch the AI trade first. Credit spreads are blowing out. The problems that we talked about last week are only getting worse. If you look at SoftBank, CDS as an example, the credit defaults off on SoftBank. It is going parabolic.
+
+Up Does that mean people think that SoftBank's gonna default? What does that mean? Correct. Correct. Yeah.
+
+And what's the basis for that? Like, what obligations do they have that they could default on? I don't exactly know, but my suspicion is that their balance sheet is highly levered to draw money forward so that they can invest in the AI business. Whatever that means, all the different businesses that they own. A lot of data center partnerships with OpenAI.
+
+Right? I suspect that they have corporate bonds. They've taken on a lot of debt. They borrowed money, and then they've used that money to make investments that if those investments get marked down and they have impairment, they can't pay back the debt. And if you look at the portfolio of assets that stand behind that debt, if it gets in aggregate impaired too much, then the probability of the debt getting repaid goes down and the CDS spikes up.
+
+And that's kinda what they're dealing with. I mean, Jamath, do you think there could be a long term capital management issue here in terms of contagion? I do think there is a... This is sort of what I said before. I think the the weekend when the president and JD intervened at NVIDIA, there was the risk of contagion.
+
+I think if you look at what's happening now, Jensen is back, but the markets have not reacted. In fact, they're down even lower than the day before, the second before he was brought back. So what is it saying? It's saying that independent of him, the market has now shifted its risk posture. It is worried that too much of The US economy is hitched to AI, and too much of AI is hitched to creaky balance sheets where there's not enough cash flow to finance and fund all of this growth.
+
+So something has to give. And right now, what's giving is the equity, but the debt could also give. Meaning, people are assuming that all the prognostications of of investment for next year are actually somewhat lower. But then the problem is growth is much lower. At the same time, we have these uncoupled inputs that continue to stay hot, whether it's fuel or whatever.
+
+And so you have this weird inflation effect. You have this thing now where growth could be top ish, And you have the Fed essentially saying, you know, this is the first time in, like, almost forty years where they went from a cut to a raise this quickly. And now they're signaling another two or three more raises. So you're gonna have Fed funds 5% or greater, which means, like, mortgage rates are gonna be, like, eight or 9%. So forget the housing market.
+
+That's bust up. And you're gonna have a lot of these guys who borrow as a spread over the Fed funds rate, meaning, like, the AI trades, who are now gonna be borrowing money at, like, 11, 12, 13, 14, 15%, and then the bonds are gonna trade to 19, 20, 21, 22%. It's not sustainable. Yikes. That's the SoftBank CDS chart.
+
+Yeah. That's the one that you said just went parabolic. Yeah. Why is it doing this? Right?
+
+Again, this is not stupid kids in their underwear in mommy's basement that are otherwise flipping around sports bets. You know what I mean? This is the smartest of the smart money. What do they know? It's always not Wall Street bets.
+
+These are not kids in their underwear in mommy's basement. These are professionals. These are men. No hot pockets here. These are men.
+
+Mazda is very connected to OpenAI. Right? And we already knew that OpenAI had to lower the valuation of their latest fundraise and reduce the amount. So are these things connected too? And what's the implication for OpenAI gonna be?
+
+Because they didn't make it off the door like in different stack at this point with their private company raises. Right? Like, there's some massive prep here, I think. So are they gonna be forced to go out? And then where does the stock trade at?
+
+You guys see the rumor that there might be an effort to find another CEO for OpenAI? I didn't see that. Why would you get rid of get rid of Sam Walton again? It's not just OpenAI. This morning, Enscaler, which was building out a multi gigawatt data center complex in West Virginia for Anthropic, had to pause because they couldn't continue to pay for the build out because they couldn't raise the money.
+
+So it's touching everybody. The only one that's fully financed is SpaceX. Is that why SpaceX is up right now? I thought it was interesting. The whole market's down, and SpaceX is up 1%.
+
+Look. Elon got into it back and forth on X where people were saying, hey. You're just talking your book. And he's like, look at. I'm just stating the obvious, which is you have companies that have Niagara Falls of free cash flow who are seeing rising borrowing costs.
+
+And so if that's true, folks that are not Meta or Google are going to have to pay massively through their nose, and that's gonna impact their ability to actually raise money, grow quickly, and then pay back all of this debt. And he's right. That's an accurate statement. So you've gotta look at the folks that are fully financed here. SpaceX is fully financed.
+
+The Goog is fully financed. Amazon, Meta, and the Neos are in a lot of trouble. But the Neos touch everybody. And right now, when the Neos go get impaired abroad at least, what's happening is there are two buyers. When a Neo kinda quote unquote blows up and...
+
+You know who buys the capacity? Google and NVIDIA. They're the backstop. They're there in every single one, and they're just buying up all the compute. But, again, there's only so much to that that can happen.
+
+So I think people are pulling the thread on this, and they're figuring this out. So this is why I'm a little nervous about the economy. And I think rates going up do not help any of us right now. But I understand why worse did it. That was a 12 o vote.
+
+There was no dissents, and the dot plots were quite aggressive. So whatever they see, they see something persistent, sticky. If you look at the year over year inflation, it went from 3.8 to 3.7%. So I don't know that it's increasing, but I think persistent is sticky. Those are more fair adjectives.
+
+Right? It's still... It has not gone down to Yeah. Listen. You can spend it all you want, Sacks.
+
+And I I get it. Those are the numbers. But I'm getting what team you're on. It's double their target, basically. And if it's double their target, you're just handing them the mandate to cut...
+
+To to raise, rather. Yeah. I'm not denying that it's persistent and sticky. I just said year over year, it went from 3.8 to 3.7. I'm just saying it's not going up.
+
+It's just not going down as much as they would like, and that's why they're raising. What I got uncomfortable with was the fact that, to your point, Sachs, if you just looked at the headline number, the headline number is flat to slightly down. And you'd say, okay. But if you look at the way they voted and then the dot plot for the next year, why are they so aggressive? How all of a sudden did all 12 of these guys become super hawks and are like, yeah, we're forecasting another three raises.
+
+What data are you what data are you looking at that you're not sharing with the rest of us that get... That's what... That's the question that I asked. Not whether I didn't think it was that agro... I mean, they basically are forecasting two quarter point raises for 2027.
+
+So they did two quarter point raises this year, and they're forecasting as their base case two quarter point raises next year. Worst did say their expectation for employment for the unemployment rate was 4.2%. So they still see a robust employment picture. They're definitely not forecasting recession. But, yeah, look.
+
+I mean, we'd all like to see rate cuts, and we're definitely not there. I think if there's a recession, this is mana from heaven for the Democrats going into '28. I don't know. I mean, I think they're gonna have their fingerprints on some of I don't I don't think they can blame it all on Trump now. If they're if they're stopping the...
+
+If they're stopping ankling Jensen, stopping the data center trade, over regulating everything, they're gonna have their fingerprints on it just as much as Trump and his war with Iran and the tariff chaos. Like, there's gonna be enough blame to put on both these parties. And both of them now, because they can't get along and they can't do what's in the best interest of the American people, are gonna cause a recession, 10% unemployment, like you said, eight, 9% mortgages. The American people need the economy to grow. These people need to get in a room, stop the war, stop the tariff nonsense, let the data center build happen, let Jensen go back to running this company, and get rid of regulations.
+
+Work it out, people. The the the politicians are causing this. The private sector created a massive boom. What's the incentive for Democrats to help President Trump right now? What's the incentive?
+
+Well, this is what I'm talking about. These two parties are. They both cannot get into a room and work out their differences. So one party has to destroy the other party each cycle. The American people will suffer.
+
+Okay. No. But, Jake, thanks for your emotional think Jay Powell's right because here's the thing. Look. If we had a Democrat president, right, and the Democrats were doing everything they're doing, destabilizing NVIDIA, destabilizing the whole AI trade, trying to put a moratorium on data centers, the whole bit, they would fully own the economic chaos they create.
+
+But I think they calculate that politically, whatever bad happens, they can just blame Trump for. Even though Trump is trying to stop them from doing all of this chaotic No. No. I destabilizing stuff. I agree with that.
+
+I'm just saying, what do you do? Like, if you're the Democrats, you must be thinking, god, this is great. Kevin Worsch was supposed to go in there. The president sent an email to everybody to cut. He basically said, we're gonna ignore it.
+
+We raise. We guide to a bunch more raises. The cost of capital is going up. The discount rate is going up. Okay?
+
+Credit spreads are blowing out. This is like, as an asset owner, I am like, oh my gosh. I am very nervous here. The trades that we thought would, you know, get us back in the game, these things are not coming to They're turning off the growth. GDP is gonna go negative.
+
+I got one more for you in this parade of horribles. I was saving this for the prediction show, but I'll tell it to you guys now. Give us a little taste. There's a tweet today from a Chinese ministry basically saying that they will retaliate against all of these measures that are being discussed that are gonna be imposed on them will. With respect to chips.
+
+So I think there's a very high chance of there actually being a trade war next year. Now once again, this is not the president's fault. I think the president has actually managed the relationship with China and President Xi beautifully, which is to say we have a competitive relationship with them. We're in an AI race. We're winning that AI race.
+
+Our global share of compute is increasing. I think everything's going really well. But while we're winning that race, he's actually maintained a good relationship with China, and there has not been retaliation. They've not cut off the rare earths. I think there's a decent chance that because of all of these restrictions that are being foisted right now as a result of this sort of feeding frenzy that's going on in Washington.
+
+With China, Sacks. We're escalating with China. They will not take it laying down, and then we're gonna have the problem with unemployment if we unwind all this stuff. And I I tell you, like, people don't pay attention to this stuff unless it's inflation or unemployment. We have the inflation.
+
+We're gonna get the unemployment because companies are gonna need to cut. If all this stuff is... You know, if if there's no growth in the economy, what's the first thing these companies do? They'll look to cut spending to goose earnings to get back in the game and move their stocks back up. So congratulations, dipshits.
+
+Now we're gonna have unemployment, and we had 4% unemployment for, you know, four or five years. We're doing great. These guys gotta get in their room and work out their differences. Well, that's not gonna happen. Why not?
+
+Where's the leader? Trump should invite the Dems come over. He... Him and Mandami get along smashingly. Trump gets along everybody.
+
+Bring everybody over. Make a super team of Libs and MAGA and all these people. Trump's good at this. Let's have a state dinner with all these people and just try to solve problems for the American people. The Democrats' interest.
+
+They think they have a get out jail free card right now. They think that if they drive The US economy into recession, Trump gets blamed, not them. And frankly, we... Well, I hope you're right. It'll be two full years of them breaking the AI trade and making American companies not competitive.
+
+It will fall on the Democrats, guaranteed. Twenty four months of this? We need more moderates and independents like you who only call calls call balls and strikes to basically keep pointing this out to the Democrats that you will hold them responsible. Of course, no. Of course, hold them responsible.
+
+I'm an independent. I'm sixty seventy. I'm sixty forty Democrat versus Let me tell you I got here. It's about to tip over, folks. You got your wish.
+
+People are sleeping on the possibility of this trade war. And just just to give you End End recession and layoffs. Just to give you a little detail on this. So roughly a year ago or so, the commerce department rolled out a rule called the affiliates rule. And what the affiliates rule said that if you're an affiliate of a company that's on the entity list, the entity list is like our ultimate blacklist.
+
+Right? Like, Huawei's on it. But in any event, if you're an affiliate of a company like Huawei, you get put on the entity list as well. I thought the rule was sensible. Right?
+
+It's designed to prevent shell entities, but China reacted very strongly to that, and they cut off the rare earths. And that would have been a disaster for our economy because all of our manufacturing, all of our car companies are dependent still on Chinese rare earths. I wish that wasn't the case. I wish we were fully independent, but we do need their rare earths and the the cast magnets that are made from rare earths. So what happened?
+
+There was a meeting roughly a year ago in Busan, South Korea. And I think the president president Trump was there and president Xi was there, and they worked on an agreement. And they tabled... They postponed this affiliate's rule until 01/10/2027. And in exchange, China postponed their rules around rare earths.
+
+Now that negotiation comes up in literally one month. Or January 10. January. Yeah. The debt...
+
+The the agreement expires in one month. So that means that they could cut off the rare earths in one month. That could be the trade war. And what's happening right now is you have a big push in congress to impose a lot more restrictions on China in the NDAA, the National Defense Authorization Act. Now look.
+
+Some of those restrictions I support in a vacuum. Like, I'm fine playing hardball with China. I don't want them getting semiconductor manufacturing equipment, for example. But we do not live in a vacuum. The reality is we're in a trading relationship with them where we need things from them too.
+
+And if the rare earths get cut off, that can be very damaging for our economy. Most of all, I trust president Trump to manage this relationship. The US China relationship is the most important bilateral relationship in the world. The US constitution gives authority to the president to manage foreign relations. I think he's done an excellent job with president Xi.
+
+And I don't think that Congress should meddle in that relationship in a way that could cause a trade war. I would say if you pass these restrictions, that's fine. But you need to give the president the discretion to enter into another Busan like agreement if necessary to avoid a trade war. There was a paper published last month by the Shanghai Advanced Research Institute of the Chinese Academy of Sciences on November 14 in NDT and E International, which is a journal on nondestructive testing and evaluation. But it was the demonstration of a system for doing X-ray inspection in the sub point one nanometer range, roughly one angstrom, which is kind of atomic scale distances that enables the ability to kind of look at the fine detail in three-dimensional layers in chips.
+
+And you can kinda think about this technology then being useful in reverse engineering chip design. So in the idea that The US is gonna be able to kind of ban export of advanced chip technology to China and create an advantage for American AI, which, ironically, they are also trying to legislate stopping building data centers, stop building models, and stop doing AI entirely, which the whole thing together in aggregate seems completely insane. But China is not gonna be very far behind. They're gonna continue to evolve their models. They're gonna allow RSI to take over when it's working well for them.
+
+They're gonna be able to catch up and get ahead. And even on the chip layer, I think this demonstration and others that have demonstrated alternatives to the ASML systems means that over the next couple of years, Huawei and others will be able to do competitive chip design and manufacturing in country at scale. And as that takes off, if The US has hampered our biggest companies from being able to compete and giving an incentive and a reason for China to accelerate their investment in this effort, it's only gonna give them a leg up, and we're gonna end up basically creating an own goal, if you will, as China accelerates past that. So I just deeply worry about where all this legislation is gonna take us. Over the next few years, I think it plays out to China's advantage.
+
+Alright, folks. There you have it. Your three hundredth episode of the All In podcast. Core four. Getting it done every week.
+
+We'll see you next time. Bye bye. Love your voice. Bye bye. Leave your message.
+
+We'll let your winners ride. And instead, we open sourced it to the fans, and they've just gone crazy with it. Besties are gone. That's plenty of dog taking it out of your driveway. Oh, man.
+
+We should all just get a room and just have one big, huge orgy because they're all just useless. It's like this, like, sexual tension that they just need to release somehow. Let your feet be. Let your feet be. What?
+
+We need to get Mercy's arm back.

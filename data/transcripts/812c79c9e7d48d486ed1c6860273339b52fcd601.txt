@@ -1,0 +1,477 @@
+If you have fast algorithms for literally everything, then presumably you have fast algorithms for, like, breaking cryptosystems. All of us were like, wow. AI is really good at these algorithm breakthroughs. But, like, p versus NP is safe because AI, like, never does anything interesting on the lower bound side. And then there was this announced proof that an analog of p not equal to np, so vp not equal to vnp, is actually proved now unconditionally.
+
+It's not p equals np or p doesn't equal np. Here's your wild and optimistic idea. Could you get the best of both worlds? In practice, it means computers can do everything you want them to do, and they can't do all the things you don't want them to do. But if you just look at, like, where technology stands right now, all of the things we wanted from Algorithmic and Aristica, we've got.
+
+On the other hand, we do have public key encryption right now. Ideally, we want our systems to be secure, not because no human had ever figured out, like, the bugs, but because the bugs literally don't exist. You are saying that you will see AIs break PNP in a reasonable amount of time. If you ask me the over under, then Today's episode comes from our recommended listening series, where we feature stand up conversations from people across our broader network. This one comes from the a sixteen z Frontier show, where Somal sits down with a sixteen z Frontier head of research Tim Ruffgarden to unpack p versus m p, one of the foundational open questions in computer science.
+
+Tim uses the five worlds of complexity theory to explain what different answers would mean for algorithms in cryptography and why recent AI advances have made him rethink whether p versus zp could be resolved in his lifetime. His most optimistic possibility is also the strangest, a computational world that feels like p equals NP when we want computers to solve hard problems, but not when we need things like encryption to remain hard. Welcome to the A6 and Z Frontier Show. I'm Sonal, and I'm really excited today because we have a very cool episode. And our special guest today is actually our head of research, Tim Ruffgarden.
+
+He's the head of researcher at A6 and Z Frontier. We're here today because a big thing that we like to do on our show besides going deep with experts is also try to tease apart the signal versus noise on hot topics in the current thing, in the current discourse. And one of them, believe it or not, which I kind of am having a hard time believing, Tim, is the PNP problem. And for those that don't know at a very high level, I'm actually gonna really let Tim explain this. But it's considered one of the most important problems in computer science, but it actually cuts across many fields.
+
+Computational complexity theory, cartography, math, philosophy, economics, game theory, which obviously Tim is an expert in, AI. All of those fields collide. And then practically, it has implications for our secrets and the security from banking to encryption to everything. And there's a lot of current news events too, which we'll talk about. And we'll also go into decades old work for context as well, which will be a big focus of the episode.
+
+The other quick context I wanna share is that many people may know this, but PNP is also one of seven millennium prize problems from the Clay Institute twenty five plus years ago, which they had defined then as among the hardest problems at the turn of the century. And I feel like right now, we're living in a time where we're experiencing centuries playing out in weeks and even days, given advances in AI. For context, two of the Millennium Prize problems, specifically Navier Stokes and the Riemann hypothesis, are now listed on their site as active problems being solved versus unsolved problems like PNP. By the way, Tim, I also heard this funny joke on Twitter from this guy, Zach Boll, that PNP is just Y2K for millennials. I don't I don't know what you think about that because I think people are freaking out.
+
+They are. Yeah. No. It's, you know, it's it feels a little more significant than y two k to me. But Oh, good.
+
+Because y two k ended up being a nothing burger. Yeah. A little bit. A little bit. What's happening now that suddenly this, you know, thing is becoming a bigger deal.
+
+So maybe you can take that and including starting with actually defining PNP, and then we can go into some of the deeper complexity theory and more. Absolutely. And, yeah, it's funny. Like, you know, I I taught this, algorithm... This MOOC on algorithms maybe fifteen years ago.
+
+And as part of that, I talk about NP completeness and the P versus NP problem. And and I remember, like, when I recorded that video, I said, you know, we don't we don't know the answer to P versus NP. It's gonna be a while. Like, you know, for sure years, you know, probably decades, possibly centuries. Right?
+
+So that's what I said. And, like, that's what I said in 2011 because it's really what it it felt like. It felt like my whole life had just been receding further into the distance. And and, yeah, so for the... Maybe we'll talk about this a little bit later, but there's sort of algebraic analog of p versus NP that was actually resolved, which is like...
+
+It's... So we're recording this on 12/02/2026. So it's maybe two weeks ago or something like this. I mean, analog of p versus NP for a different computational model arithmetic circuits was established. And that's a really big deal because AI so far has been really good at coming up with new algorithms.
+
+It wasn't so good at coming up with new lower bounds, meaning mathematical proofs, the good algorithms don't exist. Yeah. But now for the first time as of a couple weeks ago, it seems like that is also getting good at these lower bound arguments, which is exactly what we'd need to resolve, p versus NP or at p not equal to NP. So Interesting. So before you go that actually...
+
+Because I do wanna talk about the upper bound lower bound as well. Before you go into that, maybe you can just start by just even defining PNP just because it feels obvious to those in the world in the know, but I actually think even that explainer would be so valuable. So let's start with p. So p refers to easy computational problems. So problems that you can just knock out with a computer.
+
+No problem. So there's an algorithm, meaning sort of a piece of computer code, and it just, you know, it just solves the problem quickly. You know, always. You don't have to worry about it. So it can be correct.
+
+It's gonna be fast always. So in some sense, algorithmically, it's like exactly what you want. You just feed in the problem of the computer, and it just sort of tells you the answer very quickly and never makes mistakes. So that's easily solved problems. Now especially these days, right, with AI being so powerful, you might think like, well, isn't this kind of like every problem?
+
+It doesn't seem like anything you feed to a computer, it just kinda solves for you. But we've actually known literally since the very... Since sort of like the the birth of computer science as a intellectual discipline. So Turing's 1936 paper. We've known since then.
+
+So even before we actually had computers per se, we had a theory of computing, initiated by Turing, and he already showed then that there are problems that are unsolvable by computers, so called undecidable problems with the the halting problem being a famous example. So halting problem just says, like, I show you a piece of code. You know, I show you a thousand lines of Python or whatever. And I just wanna know. I was like, is this gonna be guaranteed to halt eventually, or is it gonna just be in an infinite loop?
+
+Yeah. So that's the halting problem. And and Turing showed, like, not only is there no fast algorithm to determine always if a thousand lines of Python code will terminate or not, there's not even a finite algorithm. There's not even a slow algorithm to do it. There's just no algorithm at all.
+
+So we've always known that there are problems that are not efficiently solvable. And so that brings us to NP, which is now like a a subclass of problems where at least these are problems where it's if someone cracks them, it's easy to check it. Yeah. A layman to check it. So, like, think about think about a Sudoku puzzle.
+
+Right? Someone may toil away for, like, hour... Like, think about an extremely difficult one. Like, they toil away. They're they're on their beach vacation.
+
+What they love to do at the beach is Sudoku puzzles. They spend four hours. They finally figure it out. You know, they hand it over to you, and they're like, check my work. And you're like, oh, yeah.
+
+Sure. It takes thirty seconds. Right? So just make sure that their solution indeed conforms to all the rules of Sudoku. Right?
+
+So so Sudoku is an example of an NP problem. It's something where you know it when you you know a solution when you see it. That's not the problem. The problem, if any, is coming up with a solution in the first place. Yeah.
+
+To to sort of tie it into... You know, later, we'll talk about cryptography, I assume. So, you know, an example of an n... Of a NP problem coming in cryptography would be finding sort of a preimage of a cryptographic hash function, which is a form of kind of inverting a one way function. So if you've heard of something like, I don't know, SHA two fifty six.
+
+These are these cryptographic hash functions, which are kinda used in blockchain protocols and lots of other technologies. And, you know, I could ask, you know, find me something where when you feed it in to SHA two fifty six, at the other end, you get out a whole bunch of zeros. Yep. So that's an example of an NP problem. Because if you actually showed me the input, where then I would just evaluate SHA two fifty six on that input, and I would just verify that indeed the output is all zeros.
+
+Mhmm. So that's another... It's not... It's, you know, it's not like a NP problem that arises in nature. Right?
+
+But it's an NP problem that has been invented for the purposes of technology, for the purposes of Yeah. Having cryptographic hash function. So that's another important example of an NP problem. So the p versus NP question just asks is is it that easy... Easily checked solutions automatically implies easy discovery of solutions?
+
+Yeah. So so by virtue of Sudoku solutions being easily checked, does that also mean that they're also easy to come up with? Yeah. Doesn't feel like it. It sure doesn't feel like it.
+
+It just seems like you have to work a lot harder to solve a very difficult Sudoku puzzle than just to check the solution. But we we literally do not know mathematically whether or not that's true. So p not equal to NP would be the analog of our intuition that checking something feels quite a bit easier than coming up with something from scratch. Yep. P equal NP would be the contrary to that intuition that, in fact, whenever you can easily verify solutions, there is in fact some automated way of discovering them quickly yourself.
+
+Interesting. I love how you just framed that. So just to quickly summarize, I mean, I can't distill it, but just very simply, p is easy to find. NP is easy to check. And the essence of the question is if it's easy to check that a solution to a problem is correct, is it also easy to solve the problem?
+
+Bingo. And that's the essence of p versus NP. And you gave examples like the halting problem, sudoku. The other note I just wanna note too really quickly, and I know we'll go into more detail later when we talk about implications. The word efficiently is the other thing that I just wanna pull up for a minute because we all use efficiency in so many different ways.
+
+Efficiency in work, efficiency in getting things done, things happening fast. But in this context, we're also talking about efficiency kind of sometimes being a bad thing when it comes to keeping secrets. You actually want to be hiding secrets with a little inefficiency. Yeah. No.
+
+That's the... I mean, that's a lot of what I wanna talk about today, actually. So so in particular, there's sort of... There's kind of an existing narrative, which, you know, we'll we'll talk about these sort of five worlds that were defined by Impagliazzo, which, you know, are almost couched as this kind of zero sum game between algorithmic progress and cryptographic progress. Mhmm.
+
+And intuitively, the tension comes in because, like, if you have fast algorithms for literally everything, then presumably you have fast algorithms for, like, breaking cryptosystems. Yeah. Right? So the... So that's sort of where that intuition comes from.
+
+But, you know, toward the... You know, I wanna sort of give you enough context where I can try to make a case that maybe it's not so zero sum. And, you know, maybe, you know, the universe is benevolent, and we actually, in some sense, get the... All of the algorithmic ambitions that we really care about and all of the cryptographic ambitions that we really care about. I love that optimistic take, and we definitely need to go into that more.
+
+So, Tim, you also just mentioned five worlds, which is like a famous complexity theorist paper, Russell Impagliazo. What's the relevance of that here? Like, do you wanna... I mean, we we know PNP has... We talked earlier about how it crosses across multiple fields.
+
+But why do computer scientists care about this paper, and why do you care about it? Yeah. So this so this is a famous paper by Russell Pagliazzo, who's a professor at UC San Diego, published it in 1995. And he was basically laying out... I already talked about sort of this idea of two worlds, p equal NP versus p not equal to NP.
+
+So in Pagliazzo sort of refines that. Okay? So p equals NP is one of his five worlds. There's a second world, which is sort of morally similar to p equals NP. And then there's three worlds in which p is not equal to NP, but he further sort of refines that world depending on what degree of cryptography is possible.
+
+And so so this is, like, yet another reason. So in addition to sort of, you know, advances in AI, we're asking kind of, like, what implications does that have for p versus NP, both which world... You know, what evidence is it giving us about which world we might live in and, you know, how can it help us maybe, you know, prove one way or another. Now, also, both AI and quantum computing, those are two different technologies. And, you know, this sort of...
+
+Again, I talked about this lens on the computational universe and something like these five worlds help us understand, you know, what changes and what doesn't, you know, with these AI advances and with quantum computing for, for example, for what kind of cryptography, is possible. Two of the five worlds... Yeah. And and Bach Basil has these very cute names for all of them, which I'll tell you about. So two of them, one's called Algorithmica, one's called Heuristica, are both kind of roughly...
+
+You know, they're not technically exactly the same, but they're basically like a p equals NP type world. So an algorithmic... And Pat Glasso says, suppose really all NP problems are efficiently solvable. Right? Which would be p equal NP.
+
+And Pat Glasso says, you know what? If they're randomized... So p is for deterministic algorithms, right, that don't flip coins that always sort of behave in exactly the same way. Yep. The goes, you know, if it's a randomized algorithm, whatever.
+
+In practice, that's, like, perfectly good too. So let's go throw that in. So so the technical term would be suppose BPP includes all of all NP problems, all fast randomized algorithms for everything in NP. That's what he calls algorithmica. Mhmm.
+
+And then heuristica is sort of a world where, technically, this is not true. Like, p is not equal to NP. But... So there are hard... So sometimes NP hard problems can be hard in practice.
+
+But in practice, you never actually see those hard instances. Kind of a technical point. But it's possible that p not equal to NP in theory. But in practice, it's as if they were the same because nature never exhibits any of the instances that would sort of evade your your sort of best... Your state of the art algorithms.
+
+Yep. K. So that's Algorithmica. That's Heuristica. Basically, it says, in practice, any NP problems you could solve you could solve efficiently.
+
+Okay. And what's cool here... Right? And so in Paul Gagazo, as he goes through his five worlds, he talks about the implications. And so, again, these are all...
+
+These are five mathematical possibilities. Okay? One of these and only one of these is true. And just like we don't know whether p equals NP or p naught equal NP, we don't know which of these five worlds is kind of the the mathematically true one. So as Impa Gajsa goes through them, he's like, okay.
+
+This is a logical possibility. What would be the consequences if this is actually the true world out of the out of the five? Mhmm. And so, like, I saw... I I reread...
+
+You know, I hadn't read the paper in a long time. It's from 1995. But I reread it maybe ten days ago, two weeks ago, something like that. And I saw something that kinda shocked me, that kind of, like, really blew me away, actually, which was exactly when he's he's introducing Algorithmic and Heuristica, and he's saying, like, what a wild world it would be if this is what were true, if we actually had... If we actually solve kind of NP problems, you know, in practice on the instances that we're ever going to see.
+
+Right? So let me actually give you... There's there's a few quotes when he's talking about, like, how amazing this world would be. And it's it's... I think it's just fun to to hear that.
+
+Right? So quote number one, programming languages would not need to involve instructions on exactly how the computation is performed. Basically, you could just write down a spec, and the rest would take care of itself. Isn't that kind of what's already happening? Holy moly.
+
+Yeah. Exactly. Like, circa Thanksgiving twenty twenty five or so, this started becoming, like, reality. Right? This paper was 1995 years old.
+
+Years or thirty years ago. Over thirty years ago. Right. So so the first thing he says is, like, no one's gonna need to do, like, you know, coding as we are as as we are familiar with it. Right?
+
+And, anyway, it's not saying no one's going to ever do that again, but you know what I mean. Like Yeah. For... To a large extent, this has happened. The second one, inductive learning systems, which is kinda, you know, the style of machine learning that that we do now, would replace our feeble attempts at expert systems.
+
+Hopefully, most of the peep... You know what expert systems are, Sono, but hopefully, most of the people on this podcast either have forgotten about or never learned about the feeble attempts of expert systems in, like, the eighties and nineties. Okay? And so this this is just flat out true. Right?
+
+This this this sort of consequence, this this proposed consequence of of algorithm... Algorithmica or heuristica. Then he says computer assisted mathematics would be a redundant phrase since computers could find proofs of any theorem in time roughly in the length of the proof. Now we don't exactly have that yet right now in December 2026. Right?
+
+It's not that, like, every single mathematical statement, we're guaranteed a quick proof of it. But we do, as of a couple weeks ago, have a proof of the Riemann hypothesis. Yeah. So there's a sense in which I think we're 90 some odd percent of the way to this consequence as well. Okay.
+
+So computer assisted math. Got it. Computer assisted math. And then he he says, like, the capacity of computers will become that currently depicted in science fiction. So 1995 science fiction from Pagliazzo is literally kind of like reality in late twenty twenty six.
+
+Yes. So the upshot being is that there's this sense in which it would seem that we actually... Maybe we don't know mathematically that we live in algorithmic heuristica or the p equals NP. But at least for the consequences that Impagliazzo singles out is as if we do live in one of those two worlds. Yep.
+
+And and those two worlds, like, high level again before you break down the other three worlds, are basically these worlds, two worlds, algorithmic and heuristica, where NP problems are efficiently solvable, but then there's three more that are not? That's right. So so the first thing I might say is, like, your first thought might be like, why even talk about the other three worlds? Like, apparently, like, setting the math aside for all practical purposes, it kinda seems like we're in one of these these sort of first two worlds. Yeah.
+
+But, actually, that's not... I sort of stopped the story a little bit early. Right? So, you know, if if you sort of go through one by one Impagliago's predicted consequences of p equal NP are are related. He then moves on to the things that he doesn't like about living in that world, which is the absence of, you know, large...
+
+You know, many categories of cryptography. So he says, for example, that if we're an algorithmic or heuristica, any code that could be developed, like code for encryption, could be broken just as easily. Yeah. K? So that's the way he phrases it.
+
+And, you know, in... Here in late twenty twenty six, there's definitely been some very interesting stress testing of crypt... Different types of cryptography over the last couple weeks. It's been sort of a wild few weeks. But, you know, as of today, 12/02/2026, like, you can actually do public key encryption.
+
+Right? You can do, you know, RSA encryption or the still protected. Encryption is not broken in this market. Exactly. It's not broken.
+
+Right? So that consequence of being in heuristic algorithmica has not come to pass. And so for all we know, it would seem that at least as as best as we know now, cryptography in fairly strong forms is indeed possible. And so Impagliago's final three worlds are meant to kinda really sort of tease out exactly how much cryptography can we do. K?
+
+So that's that's gonna be the the last three. Okay. But before I get to those sort of three other worlds, like, there's a couple of sides I should prob... I should probably say. So you often hear people kinda glibly say, like, oh, if p equals NP, then cryptography is dead.
+
+Yes. And there's a couple caveats to that that are sort of important to note. Right. So the first one is is, you know, it's possible that in principle, in theory, p equals NP, while somehow, like, in practice, that's not quite right. The mathematical definition of p is really quite generous to algorithms.
+
+It says, you know, you you actually call an algorithm to be efficient if its running time can be bounded above by some polynomial function of the input length. Right? So, like, if you, you know, if you feed in, you know, a Sudoku puzzle of a given size, then you would talk about the length of time to either check a solution or come up with the solution as a function of how big the Sudoku puzzle is. And mathematically, again, the definition of p is super generous. Even if you have an algorithm which runs in time n to the 100, k, 100 in the exponent.
+
+K? So not squared, not cubed, but, like, to the one hundredth power. Yep. Right? Where n is the sort of size of the input, that actually qualifies as a polynomial time algorithm and is sufficient to place a problem in p.
+
+So to... For it to qualify as efficiently solvable. Yeah. But, know, n to the 100, even if n is, like, 10 or something, this is too many operations than you could do with even, like, an astronomical number of computers for a very long time. So technically technically polynomial, but practically slower.
+
+Exactly. Exactly. But practically still way too inefficient to actually be implemented. So if you believe that sort of like God has a very sick sense of humor, you might speculate that in fact p equals n p mathematically, but only due to these galactic algorithms, which while technically polynomial time requires so many operations, you can't actually run it in the real world. Yeah.
+
+So that need, like, an actual quantum computer potentially to pull Nothing would help you. Like, it it could be that the galactic. Got it. Yeah. Could be more than the number of atoms in the known universe, for example.
+
+Yeah. Right? And so so that would be this... Yeah. So if God has a sixth sense of humor, that could be true.
+
+And then cryptography... Practical cryptography could still be possible. Right? So if it's the case that, you know, technically, you know, the cryptosystem can be broken by a polynomial time algorithm, but it's only one that runs an n to the 100 time. Well, given that an attacker can't actually run that algorithm, then for all practical purposes, the cryptosystem isn't actually Yeah.
+
+Broken. So that's one caveat. So when people talk about p equal NP implying cryptography is dead, first of all, they really mean a concretely efficient version of p equal NP. You mean you can actually solve NP problems with something you can run on a laptop or at least on Yeah. You know, on a on a server or a cluster or something like that.
+
+Feasible. Yep. Yep. Exactly. So that's caveat number one.
+
+Caveat number two is that even in that extreme case where you do have efficient algorithms, you know, real world practically efficient algorithms for all problems in NP, it's it's what's true is that certain categories of cryptography... Granted crypt... Categories of cryptography, we've kind of come to know and love that are kinda dear to our hearts, but not all cryptography. Certain categories will be dead. And in particular, there's always going to be what's known as information theoretic cryptography.
+
+So these are these are cryptographic systems where even an adversary with infinite computing power, can't break them. They basically just don't have the information that they would need to, for example, figure out what the what the plain text was from a from a ciphertext. And that's... Know, this is... This can be implemented practically and has been implemented practically.
+
+We're not rooting for this case. It would be a major change to have to go back to information theoretic cryptography to kinda do ecommerce over the web. But if we had to, we could. And it would probably require, you know, somewhat stronger trust assumptions to make it work. But even in the world where p equals NP with fast algorithms, we're still gonna be able to pay for stuff over the Internet with our credit cards.
+
+But it will be it'll be a major, major change to to online shop. Got it. Yeah. At least after, like, some massive changes in the infrastructure, which we can do. Right?
+
+You referenced Y2K earlier. I mean, you can you can do global big upgrades, but we we prefer to not to if if at all possible. And we prefer to not have the stronger trust assumptions you would need for information theoretic cryptography. We've grown to know and love things like public key encryption and and, you know, asymmetric cryptography. So we'd love to keep those if possible.
+
+Yes. Alright. So those are the two caveats before I wanna talk a little bit about the about the Remaining world. The three the three remaining worlds. So go...
+
+So now going forward, let's let's just assume that we're not in Algorithmic, we're not in Heuristica, and it is the case that at least for some NP problems, you are gonna not be able to solve them in practice. Okay? And now the question is, doesn't that mean that, like, cryptography should be should be possible? Right? If there's sort of hard problems out there, just base your cryptosystem on them, and you should be good.
+
+But it's more nuanced than that. And in Pagliago's remaining three worlds tease out kind of the different possibilities. And maybe one way to sort of start explaining this is just to talk about the idea of a one way function. Okay? So a one way function.
+
+We sort of talked about this when we were talking about cryptographic hash functions like SHA two fifty six. Yep. Very easy to go forward. It would seem to be difficult to go back. So that's that's a one way function.
+
+Easy to invert. If I give you an input, easy for you to tell me the output, but hard to go back. If I give you the output, hard to figure out, hard to reverse engineer. Yeah. You can't reverse engineer that secret or whatever information it was.
+
+Right. Exactly. Exactly. So that's that's the concept of a one way function. We do not know mathematically if these functions exist.
+
+For all we know, every function easily... Evaluated function can be easily inverted if it's just sort of reversible. Proving that they do exist would imply that p not equal to NP. So it's a stronger assumption than p not equal to NP. So if you have one way functions, you're definitely not in algorithmic or heuristic.
+
+You're definitely somewhere else. Mhmm. And to see to see another way that one way functions connect to cryptography, right, and why you really sort of want want one way functions, is for a lot of, let's say, signature schemes where you have both a public key and a private key, it's often the case that the public key is an easy to evaluate function of the private key. Mhmm. So the private key might just be like a bunch of random bits that you choose, and then you apply some easy to apply function, and then that gives you the public key that you've published to the to the whole world.
+
+Yep. Now if you think about it, if if that's your plan for your, like, your signature scheme, this mapping from the private key to the public key, that better be a one way function. Yes. Because if it's not, if it's, like, easily inverted, then once you post your public key, anybody can then invert it to reverse engineer Yeah. Your private key.
+
+Okay? Or, you know, some version of that of that statement. So it's another way to see that, like, it would seem that one way functions are very important for sort of building building cryptographic systems. And and, again, you can think of cryptographic hash functions like SHA two p six as also some of our, you know, some of our best attempts to to to to to construct things that we believe act like one way functions. Yeah.
+
+So one way functions are kind of the basis for almost all the cryptography that exists beyond the information theoretic cryptography that I mentioned earlier. So cryptography as we know it today, really at the very least would seem to need one way functions. Mhmm. And so that leads me to the world that Impagliazzo calls pestiland. Right?
+
+So the pest as in as in, like, pessimism Uh-huh. Or, you know, pessimistic and then pestiland. So this is clearly Empaglazzo's least favorite world. I think it's the least Got it. So the least favorite world of all theoretical scientists because it's the world in which you get neither any of the algorithmic implications that you really want, nor do you achieve any of the cryptographic ambitions that you really want.
+
+So it is a world where on the one hand, it's not heuristic or algorithmica. There's NP problems where you're just not gonna solve them reliably in practice. But, also, you do not have one way functions and thus do not really get cryptography beyond information theoretic. Yeah. That sounds like a very bleak world based on what you're deciding.
+
+Yeah. Yeah. So that'd be a bummer. You get neither the cool algorithms nor the cool cryptography. And, you know, one thing you might wonder is, like, it kind of feels like like, how is this even possible?
+
+Right? So how is it... Because it kinda feels like, alright. If anything is hard, shouldn't, like, inverting a one way function kinda be like the canonical hard puzzle? Right?
+
+Like, if I have a one way function, I can definitely, like, generate hard puzzles. Right? I pick a random input. I evaluate the output. I tell you the output.
+
+I don't tell you the input. I ask you to figure out the input. So I can just sort of give you... I I... Know, one way functions give you hard puzzles.
+
+Right? But the issue is that, actually, one way functions give you something a little bit stronger than just hard puzzles. They also give you hard puzzles where I know the solution. Okay? I pick the input myself.
+
+I keep it private. I show you the output, and now you have a puzzle, and I know the answer to the puzzle. You don't. Okay? So nobody else can solve it.
+
+But because I generated the puzzle, I actually do know the solution myself. So Pestiland is this, like, super weird world where on the one hand, you can generate hard puzzles. Okay? Like a hard Sudoku puzzle that nobody can solve Yep. Including yourself.
+
+You also can't solve it. You can generate a hard puzzle that you don't know the solution to either. But what you're not able to do is easily generate hard problems along with the solution. So that's the difference. So by virtue of knowing you're not an algorithmic or heuristica, all you know is that you can generate hard puzzles.
+
+To really get one way functions, you need to be able to generate hard puzzles along with solutions to those puzzles. Going back to the signature scheme. Right? So in Tesla Land, what you could kinda do is you could you could sort of figure out how to compute a public key where nobody could figure out the corresponding private key, but you couldn't either. You also are not gonna know the private key.
+
+Okay. So you're not able to sign anything. Right? So that's why Crazy time. Wow.
+
+Yeah. Okay. So that... So it's a really weird world. But, again, for all we know, this is this is true.
+
+So... But you can see, like, on the one hand, theoretical computer scientists don't like it because we don't have it sort of minimizes the number of applications, but it also seems like that can't possibly be right where somehow Yeah. You know, you can generate things without the solutions, but you can't generate things with the solutions. Like, I just Totally. This knife fetch.
+
+And by the way, you're right. These names are very cutesy. They're very memorable. Pestiland. Great.
+
+So so that's... So so three. Yeah. We're we're down to two remaining ones. And in the last two, there will be interesting cryptography beyond information theoretic cryptography.
+
+And in mini crypts, we will have some of the cryptography that we want. And in cryptomania The name of the world? Is number four. Yeah. Mini crypt's the fourth world.
+
+We'll have some, but not all of the cryptography that we want. And in world number five, cryptomania, as the name suggests, we'll get all of the cryptography that that we want. So so just to to drill down that distinction. So in minicrypt, you actually do have one way functions. Okay?
+
+So you're not in pestiland. You're also not in algorithmic or heuristica, so you don't have fast algorithms or anything, but there are there are hard NP problems that are useful for cryptography from which you can build cryptosystems. So one way functions against... So thinking about mini crypt, that means you have one way functions. And one way functions give us some, but not all of the cryptography Yeah.
+
+That we want. So for example, you can build digital signatures from one way functions. So, like, if you've heard of Lamport signatures, that's kind of the first step. Lamport. Yes.
+
+Yeah. Exactly. Previous podcast guest. Yes. Also a former editee of mine from Wired.
+
+Yeah. But yes. Very good. Yeah. From from from long from longer ago.
+
+Yeah. That's kind of the first step toward... That's one way to sort of start constructing signatures merely from the existence of one way functions. But to the best of our understanding, one way functions do not seem to give you public key encryption like you would get with, say, RSA encryption. Mhmm.
+
+And, you know, at first, that may seem... You know, depending on how much cryptography you studied, that may seem sort of strange because often it seems like you... Whenever you get signatures, get encryption and sort of vice versa, kinda ever since RSA. I I don't know. If you're not if you're not sort of deep into cryptography, it kinda feels like the two things go together.
+
+Yep. But they're a little bit they're a little bit different. So... Because with encryption, you need to be able to decrypt arbitrary messages that people encrypt for you to read. Yep.
+
+So you need to be able to solve a hard puzzle prepared by somebody else. So if you think back to, like, signatures and one way functions, the point is the hard puzzle that's being produced is trying to, like, you know, reverse engineer a private key from a signature or something like that. And that's a puzzle that, you know, if you sign the message, you yourself produced the puzzle. So you know the answer because you generated the puzzle. Yep.
+
+With encryption, other people are generating the puzzles for you. I was just thinking practically of an example, it would be like messaging apps. Like Yeah. Yeah. You know, encryption on both ends, and you're having the app solve it on the other end so you can receive the message.
+
+Exactly. And I don't know what message you're gonna send. So you say, hi, Tim. And that gets encrypted. And so now I have a puzzle I need to solve.
+
+I need to decrypt it, but I didn't actually prepare the puzzle. Right? You were the one who prepared the puzzle. Right. Right?
+
+And so that would seem... This isn't like a formal implication, but intuitively, it would seem like for decryption, I need something like a trapdoor one way function. Whereas as long as I have kind of a secret, like a private key, I can actually solve arbitrary hard puzzles, even those prepared for me by other people. Yep. So that's the intuition about why encryption...
+
+Public key encryption would seem to demand more, not just the existence of one way functions, but sort of one way functions with additional structure. Because you have to solve puzzles prepared by other people, not just know the answers to the puzzles that you generated yourself. One my functions alone, mini crypt, signatures, also symmetric key encryption, but it would seem no public key encryption. So Cryptomania is the world where public key encryption is also possible. So, technically, what you...
+
+The way it's defined is you assume that secure key exchange is possible. And if you have public key encryption, then you... It gives you an easy way to do secure key exchange. So if you believe we're not in... If so if we're not in Cryptomania and we don't even have...
+
+And we don't have secure key exchange, then we're certainly not gonna have public key encryption either, which would be which would be only stronger. And so intuitively, whereas in in Minicrypt with one way functions, it's easy to generate hard puzzles with a solution known only to you, only to you who generated it. Secure key exchange is really about sort of two parties being able to collaborate to generate... To jointly generate a hard puzzle where the two of them know the solution, and nobody else knows the solution, even eavesdroppers that were listening to everything that Alice and Bob called them were talking to each other. So that's what Secure Key Exchange is about.
+
+It's not just that one party can generate a puzzle where only they know the solution, but rather two parties can have a conversation to generate a kind of joint puzzle where no one else knows the solution, only they do. And that's true even if even if their conversation is is publicly is publicly observed. That's And that's cryptomania. Yeah. So, okay, I have a couple of quick questions on this.
+
+So I'm actually gonna ask a question you asked earlier. Now I get it. Now that you've outlined these five worlds, why do we care about these other three worlds if we are living in a world with AI and LLM advancements that the question is really p and p? Like, the first two worlds, you know, p equals NP or p doesn't equal NP, algorithmica and heuristica. So why do we care about these last three in this moment?
+
+I mean, one, it's clear it's a lens, for looking at general evaluating technology advancements, and it's, like, a really interesting framework. But why why do you care about these? I'm curious about that, actually. Yeah. So it does require optimism about cryptography ultimately being possible.
+
+I mean, beyond just information theoretic cryptography. You know, which I do still think is... I think most people... I think what people are arguing a lot about right now is, like, which forms of cryptography will survive long term. I don't hear that...
+
+I don't hear too many voices kind of saying, you know, all noninformation theoretic cryptography is dead. I'm not saying there's none, but I I think that's a minority view even with all this sort of new attacks on cryptosystems that we've seen over over the past few weeks. So then if if the question really is sort of how much cryptography is there, well, then these worlds are exactly the right language and exactly the right lens to think about what should... You know, both what functionality is possible and then also, you know, what kinds of constructions seem most likely to realize that functionality. So, Tim, practically, you know, one funny thing to me is that cryptographers clearly have their pet favorite thing they like and don't like.
+
+I hear this all the time in our internal discussions between Justin Thaler and Dan Benet and often you and many others. Like, it's, like, really funny, and sometimes they're, like, almost religious. We obviously... You know, we talked a lot on our podcast about implications, practical things. We've written a lot about different types of cryptography and and generally the need for crypto agility and having different types of cryptography for different purposes.
+
+Practically speaking, how does what you just described now that you've said that that's a really great lens to analyze, like, a lot of the cryptography and technologies, how does it translate to the things that we talk about, like lattice cryptography? And, actually, it's a hot topic in the discourse right now because of some recent claims that were put out. So where does that... Where does your worldview come in here? Speaking as kind of a non cryptographer, I also have struggled with, like, mental models of how to, you know, understand what the experts are saying.
+
+And I have found actually these five worlds and specifically these last two Minicrypt and Cryptomania that I mentioned as being pretty helpful or a lens through which to understand some of this discourse. So there's all... So it turns out there's a lot of different ways to build cryptosystems. Like, there's just many ways of doing it. The three categories that one's hearing the most about now, I think, would be curve based.
+
+This would be like Yeah. This would be... Yeah. Exactly. Elliptic curves.
+
+So this is... This would be like ECDSA or or Schnorr signatures, this kind of thing, or the most popular implementations of Schnorr signatures at least. You hear about lattice based. So, like, MLDSA would be one example, but there's a lot of other proposals for how to build signatures or or encryption or exchange. Lattice based is also very popular in NIST standards for quantum computing too, which is where that's...
+
+That was like a choice they made too. Right? Like, a number of That's right. That's right. So so let me...
+
+So right. So so there's there's a couple of parts to the story. So one is about the quantum side. Let me put that let me put that aside for a second. Mhmm.
+
+So just... I mean, even without quantum... I mean, it's interesting to have as many ways to build these things as possible. Right? So base...
+
+But, ultimately, you need sort of one way of doing cryptography to survive. Right? And then now now you mentioned sort of agility and defense and depth. So you can always sort of implement. If you have three different ways of doing it You can do them all.
+
+You really wanna be conservative, you do them all. Yeah. You're like, I... Like, I'm only gonna accept your message if I see three signatures. Yeah.
+
+Right? One from a curve based scheme, one from a lattice based scheme, and one from a hash based scheme, for example. Right? So in general, even independent of, I'd say, classical versus quantum, developments, I I think it's just good to know many different approaches to doing it. And so, anyway, so so the three that you hear a lot about now are the ones based on elliptic curves, one based on lattices, which is different algebraic structure.
+
+Yeah. And ones that are based are based on are based on hashing. Yeah. And you often... Let's let's talk about signatures specifically.
+
+So often you hear that sort of the most conservative approach is the hash based approach. Right? And so one question is like, well, what does that mean exactly? So the so so the mapping from that statement to what we've discussed is that suppose you're not confident that we're in cryptomania. Okay?
+
+Suppose suppose you suppose you feel pretty good that we're in minicrypt. Suppose you feel pretty good that there are one way functions, but you're not so sure that secure key exchange is is possible. Right? Well, then it makes sense. Then you then you sort of look at curve based, lattice based, hash based, and you're like, which of these would survive if we're in Minicrypt rather than Cryptomania?
+
+And and, basically, if you look at the typical, not all, but if you look at typical cryptographic systems that are curve based or lattice based, their security relies, on hardness assumptions, so on the belief that certain that certain problems are difficult. Where if those hardness assumptions were correct, they would actually lead not only to signatures, but also more generally to secure key exchange. Mhmm. So they're based on assumptions where if those assumptions were true, we basically would be in Cryptomania. Yep.
+
+So running that logic backward, if you believe we're not in Cryptomania, then, like, those hardness assumptions can't be right. And so those curve based and lattice based constructions can actually be can actually be secure. Right. Whereas hash based constructions, like we said, so, like, but, like, a nuance here is, like, it's one thing to believe, you know, that one way functions exist. It's another thing to believe that some concrete candidate like SHA two fifty six is a is a one way function.
+
+Right? That's that's actually a much stronger assumption. So Yeah. This is where some some stuff gets lost in translation. So, like, if you're advocating...
+
+So it's one thing if you're just advocating hash based in general. If you're like, if only we could find the magical one way function, then that's the cryptography we should use. That's one argument, which is easier to get behind. If you wanna say like, no. No.
+
+No. No. We really need to use hash based signatures with this specific hash function. Now you open the can of worms. Like, who's to say that that hash function can itself be broken?
+
+Like, maybe there's other, like, hard to invert hash functions, but maybe this isn't one of them. Right? So this is where the discussion gets sort of kinda nuanced. But, again, to summarize, for people who really are concerned that perhaps cryptomania is not the world we live in, that naturally pushes you toward, okay. What can we do using only one way functions?
+
+And once you're asking that question, you naturally start thinking about signatures specifically. Because, again, remember, we're not gonna have public key encryption in this world. So you're thinking about signatures and specifically ones based on one... Ones based on hash functions, which can be thought of as a practical approximation or an attempt of approximating one way functions. So if we live in mini crypt, you're advocating for hash based cryptography, you're saying?
+
+I... I'm I'm not advocating for anything per se. I'm talking about sort of... I'm just trying to sort of share how I understand Mhmm. What all the experts are are saying about this.
+
+Got it. So so... Yeah. So... And it's not...
+
+You know, it may not be... It's not quite fair to say, like, people advocating hash based cryptography believe in minicrypt. Right? That may not Yeah. But it may just be like...
+
+They may be like, yeah. Maybe we're in Cryptomania, but they just... They're not confident that we've found the correct constructions to realize the functionality possible in Cryptomania. Whereas they feel more confident that one way functions exist, and they feel confident that some of the, for example, cryptographic hash functions we've identified probably are one way in practice, and then then you feel more confident about those signatures. Got it.
+
+But then what happens to curve based and lattice based cryptography applying the five worlds... One of the five worlds? Where does that play out? Yeah. So, I mean, if if you...
+
+If you're advocating at least the the most common approaches to curve based or lattice based cryptography, you are typically then asserting that you believe we live in Cryptomania. Again, because even if your only intent was to build signature schemes, typically, the hardness assumptions you make will also allow you to build secure secure key exchange functionality, which, you know, by definition is possible only only in Minitrypt. So, you know, Tim, you've said a few times that there are some implications for quantum in this, but we're obviously not focusing on that in this podcast. We have another podcast we're recording with Justin Thaler and you about quantum and more. We've also recorded a lot on quantum computing here so people can check out our archives.
+
+But you have mentioned a few times now that there are some differences between classical and quantum computers when it comes to this... These mental models. And you've mentioned deterministic type of computing versus probabilistic. So very curious for how we should be thinking about quantum within this. Yeah.
+
+Absolutely. Let let me give one sort of broader answer and then one narrow answer. The broader answer is that, you know, what world we live in is like, that question is, to some extent, a function of the hardware we have available. So so, really, so what's remarkable about... Right?
+
+So we talk a lot about algorithms and stuff, and and that's really innovations at the software layer. So, like, given, you know, given a computer, computer technology, like, what do you do with it? Quantum computers is really changing their hardware. Right? It's it's actually giving us computers that have, like, in effect, like, just a richer set of operations.
+
+Right? And so in particular... So in Powell Gago's paper was in 1995. So, technically, there were quantum computers, like Peter Shore's factoring and discrete log algorithms in quantum polynomial time came out in '94. So that actually did exist at the time of the podcast paper, but it was still super, you know, niche, basically.
+
+Right? So didn't, you know, didn't seem to think it was important to comment on it at that early stage. Now if you wrote that paper in Algorithmic and Heuristica, you would allow, just like you said, I already mentioned randomized algorithms, but more generally, you would allow potentially quantum algorithms as well. So Algorithmic and Heuristica actually kinda in some sense become more likely with quantum computers sort of changing the hardware on which you can build algorithms. Yep.
+
+So that's quite nice. So that's quite interesting. And then the second thing, the more narrow comment is just, you know, we talked about sort of curve based, lattice based, hash based, and we talked about, like, hash based. And, again, there's a lot of caveats here, but you can roughly associate hash based with being in minicrypts, in that sense, more conservative. Curve based and lattice based, you can think of it more as being in Cryptomania and therefore giving you more functionality like Secure Key Exchange, but under sort of stronger assumptions, stronger stronger beliefs.
+
+And you may say like, well, what's the difference between, like, curve based and lattice based? Well, they're act... I mean, they're... One of the big the big differences is what happens if we have, you know, large scale quantum computers. Namely, that...
+
+You know, I mentioned Shor's algorithm, right, the discrete log algorithm, the efficient algorithm realizable on quantum computers. That breaks all of the common curve based cryptographic systems. Mhmm. Whereas things with lattices are, like, super interesting right now. Again, speaking 12/02/2026 is, like, a lot.
+
+Just, like, literally two days ago was the day that, like, sort of Anthropic released some new, you know, quasi polynomial time quantum attacks on certain thought to be post quantum secure lattice based cryptosystems. Yeah. But it's still, you know, the belief that there are... You know, maybe we haven't figured out the exact right way to do it, but I think most people believe that it is possible with lattices to build post quantum secure, you know, signatures and encryption. K.
+
+That's a pretty common belief. Yeah. So NIST itself believes that. Exactly. Yeah.
+
+Exactly. Yeah. But I... At least they did. I don't know if they still do, but they certainly did Right.
+
+You know, a few weeks ago, I think. Yeah. So, basically, you know, curve based or lattice based, you believe you believe you're in cryptomania either way. If you care about, you know, the the threat of quantum computers, then you would go with lattice based because curve based is not post quantum secure. If you're not so worried about the imminent threat of quantum computers, then you would go with curve based over lattice based because you're secure classically, and you would have Yeah.
+
+Better performance typically. And by the way, just to clarify this, you're talking... Because you talked about how Russell Impagliazzo, you know, wrote this paper in 1995. There was some early quantum computing, but we're still not talking about a cryptographically relevant quantum computer. Like, what are we talking about when you say quantum computer here?
+
+Curve based, for example, a curve based system is fine if the only quantum computers are not cryptographically relevant. Right? So it was sort of how it is now. I mean, we have quantum computers with a certain number of cubits, which is definitely already an impressive engineering feat, but it's not yet sufficient to break the commonly used cryptosystems. So, you know, at the time of Impagliago's paper, it was, like, purely theoretical.
+
+Right? So it was really just kind of an idea. It was like a conceit. And meanwhile, theoretical scientists... This is what this is what theoretical computer scientists do, though.
+
+They come up with, like, models for technology, which is still thirty years away from existing, right, which is kind of amazing. Mhmm. So, yeah, it was so it it was, like, a purely theoretical topic really at the time of 1995 paper. 2026 is definitely not a purely theoretical topic. Right?
+
+We have quantum computers. They're just not very big. So now it's just a question of, like, how long is it gonna take to scale them up to the point that they actually can, for example, break curve based cryptographic systems. It's funny because we've... We talk a lot we talked a lot on our podcast too about how we did this a podcast quite a few weeks ago, a couple months ago even with Dan Benet, Justin Thaler, Eddie, folks on our team because there was another drop that when was an OpenAI research drop, and people were freaking out about whether math advancements would break cryptography.
+
+And a big message in that podcast was there's actually a difference. They don't actually necessarily mean the same thing. However, even though there is a difference, where they do... Where they are similar is that a lot of the defense in-depth and strategies and and practical things you would do to prepare for post quantum are actually also very useful for AI and preparing for, like, AI attacks. And so I think now is a good time for us to go deep on all things AI and really just talk about where does this...
+
+Like you said, these theoretical quantum... These theoretical computer scientists are coming up with these things before computers can even do the things. I mean, look at that 1936 Turing paper you cited at the very beginning of the whole p n... Defining early PNP. Like, that's insane.
+
+The computer didn't even exist back then. So what what world are we living in now when it comes to AI? And this is a big question because there's so many tacks we can take on that. But take this where you wanna go. Like, how would you distill your worldview on this?
+
+Yeah. No. It's a good question. So I would say... I mean, let's start just with, like, p versus NP, just like the two worlds.
+
+Right? So so a couple of things. So the first point is that, you know, whether or not p equals NP or p not equal NP, I mean, that's just like... That's just math. Okay?
+
+That's not technology per se. Right? We have, like, the axioms of mathematics. Either there's gonna be a proof that p equals NP, or there's gonna be a proof that p not equal to NP. Mathematics is consistent, we believe.
+
+So there's not gonna be a proof of both. There's an outside shot. There's a proof of neither, but most people think that's unlikely. Most people think that one of them can be proved, exactly one of them. Yeah.
+
+And which one is true is a function only of the math and not of the tech. Okay? So no matter how good AI gets, it doesn't change which of those two worlds we're in mathematically. Now that said that said, first, as we discussed, sometimes the the model of computation, technology can change the model of computation, change the hardware, basically. Right?
+
+And so quantum computers are an example of that. And so if you re... You know, if you think more broadly about the p versus NP question about are there, you know, practically efficient algorithms for all NP problems, all of a sudden having a, you know, a a new type of computer with more of larger operation set, it's possible that now you can actually solve NP prop... NPR problems in practice. Mhmm.
+
+Whereas you couldn't with a classical computer. We don't actually think that's true. That's a related kind of, you know, BQP versus NPNP problem. But it is a different mathematical statement. Right?
+
+So as the... The technology can change the hardware, which then changes the mathematical statement that you care about. And it could be that the new mathematical statement has the opposite sort of practical implication of the previous one. So that's the first thing, how technology can actually change on... In some sense the the world that we live in.
+
+The other I'd say is that... So... Okay. But if you just think about AI, right, AI is not about quantum. Right?
+
+I mean, there's certainly progress in 2020 It's all sort of classical computers. Right? So these these are really software advances, I would say. So the computational model is exactly the same. It's just we're doing kind of ever more powerful things with it.
+
+But so for example, AI, no matter how powerful it gets, it's not gonna be able to solve the halting problem. Right? So this Turing proved, like, doesn't matter how good computers get, you will not solve you will not solve the halting problem. Now if you actually sort of fed in thousand lines of Python to your favorite, like, frontier model, would it often get the answer right? Yeah.
+
+I think it would often get the answer right. And that... Those are not contradictions. Right? So Turing just showed that there's not gonna be any software that always gets the answer right.
+
+Mhmm. But AI has the possibility of kind of learning the right answer on exactly the questions you're ever gonna ask it. Mhmm. Right? So you can imagine this world where, like, there are these hard instances, but the...
+
+You know, so in other words, here's another way to think about it. If if you wanted to train an AI to try to solve the halting problem, it would not always be correct. Right? Turing sort of showed that. But it could choose or learn, if you like, which instances to be correct on and which ones to be incorrect on.
+
+And suppose you could learn... Suppose the the the sort of AI could actually basically predict any instance of the halting problem that any human is ever gonna ask it. K? Then it would be as if, from our perspective, this AI had solved the halting problem. Because whenever we ask it a question, we get the right answer.
+
+But it hasn't. Right? There are these other instances that some alien could ask it, which it would get wrong. Okay? So the other thing that technology can change is, you know, sort of the illusion that we perceive as humans of how well the computer is solving this problem.
+
+By solving it well on exactly the ones that we happen to care about. And that's something I think actually the current AI generations of AI models have done really, really well. Like, if you think about that just with, like, even just with natural language, right, somehow it's learned exactly to be smart with the kinds of questions that we know to ask it. Yeah. And if you want...
+
+If you work really, really hard, you can come up with questions where it gives you answers which are which are not so good or or or incorrect. But just as a typical user, you don't see that because it's already anticipating which ones it needs to get right for you to be sort of happy happy with the experience. Right? You know, so strictly speaking, if you have a fixed math statement, like p equals NP or p not equal to NP, then, like, technology doesn't change it at all. That's just math.
+
+Okay? On the other hand, if the hardware changes, that can change the math question you care about, which could potentially change the sort of the the the answer in in a sort of spiritual sense. So, like, you know, maybe sort of classical algorithms can't do something. Like, classical algorithms can't break cryptography, but quantum algorithms can or at least can break certain types of cryptography. And then furthermore, technology can kind of mask from the...
+
+From human perception some of the difficulty, which is maybe, you know, cannot be removed, but can be somehow hidden from typical sort of human perception by knowing exactly when to make their mistakes. And to make their mistakes on exactly sort of the inputs where we don't we don't care or we don't we just don't ask them. Now let me... So that's all kinda more on the philosophical side. Let me now talk sort of concretely the different ways AI can help us, both for algorithms and for cryptography and understanding the limitations of each.
+
+Okay? Because here, there's several things they can do. Yeah. So first of all, right, they're obviously, like, speaking out at the end of twenty twenty six. They've gotten very good at proving stuff.
+
+Okay? They have not resolved p versus MP at least as of 12/02/2026. Yeah. They've not resolved p versus MP, but they may soon. Okay?
+
+They may resolve exactly which of Impagliazo's five worlds that we're in, for example. Right? These are these are these are math questions. And AI has gotten really good at math, and it may answer these questions for us. So just first one is just as far as what we know, what we know to be true.
+
+Right? We may just understand much better, like, you know, just what what world we're living in. That's the first thing. And the second thing is within whatever world we are living in, we can use AI to build the best technology possible. Okay?
+
+And so on the algorithm... On the algorithmic side, this is sort of related to what I was saying earlier. Right? It could be that there are problems that they're sort of hard, and there's no algorithm that's always fast and always correct. We can use AI to build algorithms that are correct as often as possible for the kind of questions that we ask.
+
+Or in cryptography, right, AI can help us build, you know, better cryptosystems. Right? It can sort of rule out those constructions, which maybe initially we think look secure. It can quickly tell us that they're insecure, and it can perhaps suggest constructions that no human has yet thought of Yeah. And provide evidence that that's secure.
+
+And by the way, these two things are kind of already happening. They are. Absolutely. Absolutely. Yeah.
+
+Absolutely. So so right now, lots of people are using AI to build better algorithms. Lots of lots... That's that's happened a lot already. And we're now starting to see significant progress using them to build better cryptosystems.
+
+Like, so either more secure or more efficient more efficient cryptosystems. And so that's all kind of in the in the in the sort of design stage. But then even after that, there's also the... You know, especially on the cryptography side, you can have bugs already in the design. Right?
+
+You can have just a fatally flawed idea where there's actually some very clever attack that breaks breaks the system. Mhmm. But very common in practice is actually sort of the underlying ideas are all sound, but there's bugs in the implementation. This is a huge problem in practice. And so, obviously, you know, AI can help tremendously with sort of the implementations.
+
+Right? And if you start having sort of formally verified implementations of sort of formally verified, you know, cryptographic protocols, Right now, that's that's starting to look like a more... Much more secure world than we lived in in the in the pre AI days. Right? So, ideally, we want our systems to be secure not because no human had ever figured out, like, the bugs, but because the bugs literally don't exist.
+
+Right? That's that's kind of the that's kind of the holy grail we're trying to get to where it's, you know, we want cryptographic, you know, we want cryptographic protocols where they're literally unbreakable in a mathematical sense. Right? And so AI can help proving that there... That those even exist.
+
+Right? That in particular, you have to prove p not equal to n p to show that. So they can help us sort of establish uncondition... So called unconditional hardness results, on which we could base cryptography. They can help us, you know, debug at the sort of, you know, construction level, and then they can also help us make sure that the implementation is completely sound.
+
+Yep. Fantastic. So what I like about what you're saying just at a high level is that the very things that freak us out on some level are also the solution. Because, like, you're using AI, which is scaring a lot of people, like, giving them FUD and whatnot right now, fear, uncertainty, doubt, to actually also better design the technology to be its very best Mhmm. Which is, like, the theme of what you're saying.
+
+So, you know, you've said a few times throughout this that this is a very... You have an optimistic view, and it's actually not pestilandish or pessimistic. Where where do you stand on the optimistic... Where does your optimism come from specifically? Yeah.
+
+So I guess I guess if pestiland is the world where we get neither the algorithmic ambitions or the cryptographic ambitions fulfilled that we want, the opposite would be where you get both of them, which strictly speaking is kind of a mathematical impossibility. It's sort of a contradiction. And and like I said, like, it's... You know, in the original Five Worlds paper, it's almost framed as like a zero sum game between algorithmic progress and cryptographic progress. But if you just look at, like, where technology stands right now...
+
+And, again, I don't have a crystal ball. I don't know if it's gonna stay this way forever. But if you look at where it stands right now, it's kind of as if, you know, all of the things we wanted from Algorithmic and Aristica, we've got or almost all of them. Right? We talked about sort of, you know you know, the...
+
+We talked about the feeble expert systems of the eighties and nineties and how they've been sort of, you know, blown away. We talked about sort of not needing to do low level programming anymore. So on the one hand, we've got the positive consequences of Algorandika and Heuristica. On the other hand, we do have public key encryption right now, which would be sort of the one of the classic positive consequences of living in in cryptomania. So, you know, could it be that, you know, p equals NP when we want it to, and p does not equal to NP when we want it to?
+
+Exactly. So the competition you put Utopia is not always being in p equal NP, but always p equal NP, except when we really need p and NP to be different, like for like for cryptography as we know it. Yes. I... So by the way, you tweeted about this, and I love the framing because it's basically not...
+
+Just to summarize what you just said, like, in your own lines, it's not p equals NP or p doesn't equal NP. Here's your wild and optimistic idea. Could you get the best of both worlds? And what you're basically saying is that quoting what you just said, that the computational utopia we should hope for isn't p equals NP. It's a world that feels like p equals NP everywhere, but where we desperately need it not to equal NP.
+
+That's fabulous. I love that. And tell me now concretely what that means, like, practically. Like, what does that actually mean, like, in practice? Like, how would that play out?
+
+In practice, it means computers can do everything you want them to do, and they can't do all the things you don't want them to do. But it sounds like the bottom line based on what you've been saying so far throughout this is you are surprised by certain things, not by other things. You did mention at the beginning of this episode this concept of the upper bound and the lower bound, which I know is important. And what I've read on PNP, it sounds like the big that's happening these days in AI is like, oh my god. We knew AI was good at one thing, but woah.
+
+We didn't expect it to do this other thing. Could you kind of say more about that and kind of, bring that one home? An upper bound just means, like, a better algorithm than we had before. Right? So, like, a a faster algorithm, for example.
+
+And a lower bound just means a mathematical proof that you can't have better algorithms. So Yeah. Turing's results showing there's no algorithm for the halting problem, that would be an example of a lower bound, showing that algorithms can't do something. And AI's, big splashes in theoretical computer science for a number of months had all been on the upper bound side. So the most famous example of this was this was maybe, I don't know, six six weeks ago.
+
+Hard to keep track of time these days. But there was a refutation of something known as the exponential time hypothesis. Yeah. Which which is a conjecture that's a strengthening of p not equal to NP, which says that not only there's a certain NP problem called satisfiability, three satisfiability. It's not really important you know the details, but, basically, p not equal to NP would would imply that it requires more than polynomial time, and the exponential time hypothesis would sort of assert that it actually requires way more than polynomial time.
+
+In fact, a full exponential amount of time. Yeah. And most people, including me, sort of believe that was true, probably. It was just gonna be some time before people proved it. And so AI came up with, I believe both Anthropic and OpenAI, separately came up with proofs, showing a sub exponential time algorithm for the the three satisfiability problem, which was, quite surprising.
+
+So that was an algorithmic breakthrough, and all of us were like, wow. AI is really good at these algorithmic breakthroughs. AI is really good at these at these upper bounds. And we assume... You know, we all kind of assume they're like, okay.
+
+But, like, p versus NP is safe because AI, like, never does anything interesting on the lower bound side, and it just feels like humans probably haven't even come up with the the... With the tools that you need to build those lower bound arguments. So there's not not not even anything you could train an AI on that would make it good at lower bounds. That was kinda a lot of people's belief, including mine. And then, I don't know, maybe a week ago, week and a half ago, there was this announced proof that an analog of p not equal to NP, so VP not equal to VNP is actually proved now unconditionally.
+
+So this is the analog of p versus NP if you replace Turing machines, which is the usual model of computation that we talk about for p versus NP with something known as arithmetic circuits. But what's wild is, you know, what seems to make lower bounds hard is it's just so hard to get a handle on, like, you know, like, arbitrary Turing machines can just be so weird. Like, how would you ever, like, prove that they can't do something given, like, all the myriad possibilities that they could behave? And some of that intuition was still there for, like, VP versus VNP. Like, it's just kinda like, if all I know about an arithmetic circuit is that it has, you know, like, at most end of the 100 gates, like, how am I supposed to get any control over what it's not able to do?
+
+And so what... But AI sort of figured out actually how to show, like, limitations on polynomial size arithmetic circuits. Now does that mean a proof for Turing machines is around the corner, or maybe actually arithmetic circuits are somehow much more structured and special than we realized? I don't know. That's that's I think now the question.
+
+But this is why it feels... You know, it... You know, I... I've definitely flipped from thinking I would not see the resolution of P versus MP in my lifetime to now I sort of believe that Wow. You know, God willing, I will.
+
+Yeah. That's amazing. I mean, another thing that's funny is, I mean, like, the... What people have always said was that... Like, my my...
+
+Literally, my whole lifetime, the story was always like, if you told me that p versus NP was resolved soon, then you didn't immediately jump to the conclusion that p equals NP for the reason I just discussed. It seemed like we had literally zero ideas about how to prove kind of separations or or lower bounds. Right? And, again, now that AI seems to be exhibiting really strong progress on the lower bound side. Also, I don't know that you can say that either.
+
+So I think now you can more decouple the questions, which way do you think it's gonna go, and when do you think it's gonna be proved. Right? But that doesn't necessarily mean that you're gonna get all these amazing algorithms on the upper bound. Or So, yeah, that's a good that's a good point. So this...
+
+The the separate question is... So I will say I I I will be sort of shocked if there's truly guaranteed practically fast algorithms for all NP problems. Mhmm. So the full version of p equal NP with concrete efficiency, that would really shock me. I still don't think that's gonna be true.
+
+Got it. The the world with the, you know, God with the six sense six sense of sick sense of humor where p equal n p, but only via galactic algorithms. Yeah. It's still not my strongest. It's still on my top belief, but it feels a little less crazy than it did for most of my career just given some of the things that are happening, some of the galactic algorithms that AI is coming up with.
+
+Well, this is an exciting time. I love your take. It's both, grounded in theory and practice and, actually quite optimistic. Thank you so much, Tim, for joining today. Thanks all.
+
+Thanks for listening to this episode of the a 16 z podcast. If you like this episode, be sure to like, comment, subscribe, leave us a rating or review, and share it with your friends and family. For more episodes, go to YouTube, Apple Podcast, and Spotify. Follow us on X at a sixteen z, and subscribe to our Substack at a16z.substack.com. Thanks again for listening, and I'll see you in the next episode.
+
+As a reminder, the content here is for informational purposes only, should not be taken as legal, business, tax, or investment advice, or be used to evaluate any investment or security and is not directed at any investors or potential investors in any a sixteen z fund. Please note that a sixteen z and its affiliates may also maintain investments in the companies discussed in this podcast. For more details, including a link to our investments, please see a16z.com/disclosures.

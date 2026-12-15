@@ -1,0 +1,693 @@
+Support for the show comes from AWS AI. AWS AI is helping the world's leading organizations transform their industries in production, at scale, right now. From bringing fans inside every swing at the PGA Tour to helping small businesses grow online with GoDaddy to taking vehicles from concept to customer with Audi, AWS AI is how businesses innovate, lead, and revolutionize. AWS AI is how. Hello, and welcome to the Vergecast, the flagship podcast of being post quantum.
+
+I'm your friend David Pierce. Neil, are you are you post quantum? What does being post quantum mean to you? How many times do I have to look at a picture of the coldest spot in the universe and be told that the foundation of all modern banking is at risk? This is an experience you can have.
+
+If you're a tech reporter, the quantum computing people are so desperate for your attention. They'll bring you to their labs, and they'll show you, like, a series of gold cylinders hanging from the ceiling. It's that, and it's the anechoic chambers. Yep. If you ever want to go stand in a room that someone will tell you is the quietest room in the world, just start a blog.
+
+Give it an hour, and someone will invite you to come to their chamber. I once had to very sternly tell a very big tech company that we were done doing stories in the anechoic chamber... Chambers, and we were done looking at Styrofoam models of the crappy version of the product that didn't ship. I was like, I get it, man. You you carved a bunch of the squares, and then you're like, this is the best square.
+
+I I I am 100% sure I know what company. I was like, we're done. I have lived through this. I can't do this with you anymore. It's good stuff.
+
+Alright. We have a lot to talk about this week. There's more... I was gonna say there's more news about the end of encryption, but that both is and isn't true. But we should get into quantum ways.
+
+Superposition. Exactly. It's like Rorschach's quantum encryption. Yeah. There's there's a lot of kerfuffle going on.
+
+No. It's Schrodinger's quantum encryption. It's Schrodinger's quant... Yeah. Yeah.
+
+Sorry, buddy. That's whatever. There... There's a lot of questions about whether Bitcoin is over. There's a lot of questions about whether encryption is over.
+
+There's just a lot of noise, and we should talk about the noise because it's all really interesting. Brendan Carr remains up to stuff. We are we are running towards the holidays, and Brendan Carr just has not lost steam. Kudos to to Brendan. But first, I wanna talk about kinda the the week in what we like to call here on this show, where is the computer news?
+
+Because it is... It's such a good, like, organizing principle around Where is it gonna be? Many gadget questions right now. And just to throw out a bunch of things that happened this week. V Song on our team spent some time with Google's new AI glasses and had a really sort of fascinating reaction.
+
+Muse Charm is out. People are starting to use it. Allison Johnson on our team has one. Her story about that is gonna be up by the time everyone is hearing and seeing this. Amazon told...
+
+Is starting to tell people that it has its own agentic stuff coming next year. Mark Gurman has a lot of thoughts about what's happening with Apple. We're in a full Gurman news cycle. We kind of are. His his column was Apple's behind.
+
+They need to rearchitect iOS for the agent era. This is sort of based on... He, you know, he had exclusive with the the Muse charm, and he's like, this is the future. Mark Mark is a friend. He's been on our shows.
+
+We talked to Mark. Yeah. Congratulations to Mark for making everyone have a full existential crisis. Usually, that's that's us. Mark Mark really owned this one.
+
+Yeah. So I... Let's start with the Muse charm, because I think this is the kind of newest gadget on the block right now, and you and I have not really talked about it. Neither of us have one. Mhmm.
+
+But we know a bunch of people who do. We've both seen the videos. Our friend Joanna Stern made a very funny video about it that leads with her turning it into a whoopee cushion, which is the most Joanna Stern outcome I could possibly imagine for this device. What what do you make of the Muse Charm? Like, is this is this a thing you think has any real potential to it?
+
+I... Just having talked to the people who have it. And again, the Joanna video is very good. And props to Joanna for always doing the most disrespectful thing you can do with a gadget. Yes.
+
+Just, like, zeroing in on it immediately. It's a it's a special skill, and I'm envious of it. I thought her video got at the heart of the idea better than anyone else, which is it's... You can you can make it and write software for itself that turns it into any kind of gadget you want. And that for one kind of person is the most powerful idea that has ever existed in the history of the world.
+
+And I'm confident many of our listeners are exactly that kind of person. Yeah. Right? I'm that kind of person. Joanna is that kind of person.
+
+You're that kind of person. The idea that you're like, oh my god. What I need right now is a a timer that shows a penguin and barks like a dog at the end. Just make it for me, and it will just do it is, like, very cool. Right?
+
+And, like, there's a million things you can have what amounts to a pretty low end cell phone just turn itself into. Right? With motion sensors and connectivity and all that. I think most normal people have no interest in that thing whatsoever. Yeah.
+
+I think that's right. I mean, I I think the the piece of this that is so interesting to me is the whole idea of basically applying vibe coding principles to hardware. And in the in the same way that we've spent this whole year sort of wondering and discussing as a as a industry, will vibe coding in the advent of things like Claude Code turn everyone on earth into developers? The answer is no. But what it does do is it expands the number of people who can be developers.
+
+Right? It doesn't it doesn't expand that window to everyone, but it makes it sort of a, like, one standard deviation more people will start to engage with code and making software from scratch. And I think that's been really interesting. It has caused all kinds of problems. Yeah.
+
+But it's really interesting. And I think the the hardware thing is very much exactly the same to me. Like, we've talked a little bit on the show about the the people who are hacking their TVs to get all of the the, like, ads and stuff off of them. I talked to the guy a couple weeks ago who started this thing called Clean Your TV for a story I I wrote for the site. And he, like, he described the experience that he had of just sort of wondering out loud, well, my TV runs Android.
+
+I can just turn on USB debugging on Android and, in theory, do anything I want. And he just, like, goes to Claude Code, and he's like, can you fix my TV? And Claude Code is kinda like, I think I can. Yeah. And it's just like this incredible sort of, like, the the blinders come off moment about what's possible.
+
+And now he he talked about now I'm like, I'm looking at all the other things in my life being, well, like, that just run Linux. That runs Android. I can probably do this too. Right. The thing that I'm getting at is if you are that person and you are aware that you are surrounded by Android tablets everywhere you go, you are suddenly the most empowered person in the world.
+
+Yes. Right? If you're like, there's 10,000 devices on my network, and ClaudeCode can bang around my network finding the APIs for all this stuff, or even in some cases, finding APIs that shouldn't find and doing stuff. You live in a world of Legos. Yes.
+
+And you can put them together however you want, and you can create new capabilities for yourself. And I I really do think that is insanely powerful. It is also a reversal of how technology has been going. Mhmm. Where everything was getting more prepackaged and more subscription oriented and, right, like, more dumb.
+
+Like, lot... So much technology has become appliances that treat you like you're stupid. And now you're like, I can do whatever I want. Yeah. Like, what are you gonna do about it?
+
+And we'll see if the industry responds this anyway. I'm just also of the opinion that most people do not want to constantly reconfigure all of the Android tablets in their lives to do exactly what they want. Do you know what I mean? Like, most people do not want to change the settings on their existing cell phone. Yeah.
+
+Of course not. And so there's some dance here where you're like, the whole future is the Muse Charm hardware device that can turn into anything you want it to turn into. And that, I think, requires not just technical capability, but culture change. Yeah. Like, the way people relate to computers has to fundamentally change in a way that might just cut against all of consumerism or laziness or the desire to mostly be entertained instead of configuring the world to your exact specification.
+
+I don't know where that balance is. Like, I don't think we've ever had a a paradigm shift in computing that demands everyone give up their iPhone and become system architects of Android tablets. Right. Well, and I think this this sort of leads me to why I think the Muse charm is so interesting, even though I don't think it's very good. It...
+
+People won't do that. Like, I... The answer to what you just described is people won't do that. Like, over and over and over, we have found that if you give people the choice between doing something and doing nothing, some people will do something. And that's cool and exciting and interesting, and most people still wanna do nothing.
+
+Most people are not interested in spending time thinking about their smartphone. Nevertheless, system admining their way to a worse smartphone. That's just... It's just not gonna happen. But what I think is interesting about the charm is, like, it's actually downstream of the big idea.
+
+Right? Like, Muse charm is not the big idea. The Muse charm is is a sort of instantiation of the big idea, which is how do we take this hacker hardware and give it to you in a prettier, more usable out of the box, slightly less messy package. Right? Because all it essentially is is one of these, like, ESP 32 Yeah.
+
+Devices out. It's like they took a Raspberry Pi and put it in a pretty shell is, like, essentially what happened. Sean Hollister built one out of an ESP 32 before the Muse Charm even shipped. Yeah. And Meta will actually give you the tools to do that for yourself with lots of different hardware, which I think is very cool.
+
+And the the pitch with the charm is, okay. Well, we're gonna give it a slightly nicer packaging. We're gonna give it a slightly better out of the box experience, and we're gonna give it something to do. And it's it's our guess and our obviously massively incentivized product decision what we wanted to do, which is just give you a way to talk to your AI assistant. That Tamagotchi AI, I think, is largely nothing.
+
+I... Nothing I've seen about the Muse charm convinces me that that is a standalone device that needs to exist yet. But this idea of what we're actually going to give you is a slightly prettier, slightly more accessible package on top of this very hackable new paradigm, I actually think is really exciting. And my guess is in 2027, we're gonna see a lot of that because it's it's not gonna be all that hard for companies to do. Like, this is a stupid analogy, but I remember a million years ago, I was at Jewel's office in San Francisco.
+
+The vape company. The vape company way back when. And we got to talking about drop shipping. And and he was like he was like, well, a thing you can do is you can just call one of these factories in China. You can say, I want that one, but I want want it to be an orange.
+
+And boom, you're in the vape business. And you chose to stay in digital media. I could have. I was this close, man. Their office was right next to the Burning Man office, which, first of all, is a thing that exists and makes me so happy.
+
+But it was it was really one of those moments of being like, this... None of this is the real world. This can't possibly be an actual thing. But at any rate, I I think we're gonna see that hardware pipeline show up in a lot of really interesting ways. And you're gonna start to see people, because you can, because it's not that complicated, start to do kind of the one more thing on top of that very simple hardware that's like, I'm gonna give it one job, and then I'm gonna sell it on Etsy.
+
+And it's like a thing you're gonna be able to do. And that that sort of hacker hardware universe of making it slightly more accessible, I think, is going to be a really big interesting trend. And I think charm is part of that, but it's not a sort of wholly new idea to me. I'm fascinated by the idea that you went to people will buy cheap hardware, use AI systems to write cheap local code for that hardware, and sell it on Etsy. And we'll have a renaissance of weird little gadgets.
+
+A 100%. You're you're an optimist. It's coming. I think the where is a computer question here is so much deeper and bigger. I think it's at the heart of why Gurman set off a news cycle saying Apple needed to rethink iOS, which is all of this implies that the computer lives in a data center somewhere running the AI agent in a little Linux computer for you and traversing the network of databases and systems and blah blah blah doing stuff for you.
+
+Yeah. And you don't need a phone and you don't need applications. You just need to talk to a little fuzzy guy, and it's gonna do stuff for you. That's the implication of the charm. That's the implication of the charm.
+
+It's the implication of the Google glasses. It's the implication of Meta's glasses once music is on there. It's Oh, all the big tech companies want want that to be the answer, to be super duper clear. Like, that is that is the thing they are all pushing at. It's the implication of Panos Panet saying we're for sure having agentic AI gadgets coming.
+
+That was the promise of Alexa over a decade ago. Yeah. And the reason they put microphones and speakers and everything from from microwaves to smoke detectors at that time was they thought they could build a cloud computing platform that rivaled Windows. And they just needed to give you input and output somewhere in your house, and you would talk to Alexa and would do stuff. And they could...
+
+Now they can build it. Or at least they can plausibly see a path to building a thing that works 80% of the time and catastrophically fails the other 20% of the time. Like, whatever that number is, it's improving on some cadence. And whether it whether it ever stops being brittle is, like, a excellent question. Yeah.
+
+But that's what disrupts the phone. Right? That... That's the argument at play here. Whether or not a bunch of other hardware can be programmed cheaply to do neat things and get sold on Etsy feels almost secondary to whether or not we have phones.
+
+Sure. Like, I I think the argument we're about to be in is what is your phone for? No. Yeah. The difference between our arguments is mine's gonna happen and your visit.
+
+Fair enough. Because you know what else is happening is Meta continues to bang the drum that they're gonna build something that looks an awful lot like a phone. Panos Panay to Mark Gurman refused to rule out the idea that Amazon might buy a phone. And in fact, there's been... Or might make a phone, and there's been a lot of rumors, in fact, that Amazon is gonna do that again.
+
+There's a lot of evidence that OpenAI is gonna ship something that looks like a phone. Like, we are gonna do the phone wars again. And then to circle all the way back to Mark Gurman, then there is the question of, like, is is AI enough of a change to your phone that you're gonna buy a new phone? I think the idea that is AI enough of a change that you're going to not buy a phone, almost everyone is now tacitly admitting the answer is no. You're gonna keep buying phones.
+
+What what are they, and what do they what do they do, and how is their operating system supposed to work? Maybe up in the air if you wanna really get squirrely with it. But I... There's nothing about the Muse charm that suggests to me we have gotten one tiny inch closer to the end of the smartphone era. So let me just ask you a question on Muse as it is expressed on a phone today.
+
+Sure. So you open the Muse app on on your iPhone. Your iPhone is very powerful local processor, very enormous amounts of storage, fast connectivity. And you're like, go book me a restaurant or whatever it is that these tech companies thinks you're gonna do with your agent. And Muse responds by opening a web browser on a Linux computer in the cloud and doing all that work somewhere else.
+
+And the actual computing power of your phone is almost secondary. Now there's a world in which Android just clicks around in a virtual machine of your existing apps on Android, which is how Android's agentic system currently works. Yeah. Right? They're just gonna virtualize the literal app on your phone.
+
+It's gonna run on that processor with that connectivity. Apple's version and to an extent Google's version, but I don't think any developers have really bought into this yet, are that your apps will have agentic hooks in them. You won't be running them virtually and clicking around them, but SiriIntense will let Siri agent platform do stuff for the app center front. This is where is the computer. And I feel like you don't even believe what you just said.
+
+I just here's a bunch of things that aren't true, but sound sort of convincing when you say them all in a row. Have shipped. Google Okay. Google's agentic frameworks have shipped. And Google's own executives are like, if the apps don't use our agentic frameworks, we will open them in a virtual container on your Android phone and use them on your behalf.
+
+I think Which is as brute force of a mechanism to use an app with... By an agent as exists. Absolutely true. I think the smartphone industry is going to have to find a way to weather losing the use case of booking restaurant reservations. They're gonna have to...
+
+Samsung is gonna have to figure out what to do when people no longer make restaurant reservations using their phone apps. I think Samsung's gonna be okay. Well, I I... I'm honestly wondering because where is the computer is actually the operative question here. Right?
+
+It's somewhere you need to run the boring old deterministic logic of there is a calendar. The calendar is aware of the number of chairs in the restaurant and the number of people who would like those chairs and will assign both fields in the database to each other. And then when you walk in the restaurant, the person standing at the host stand is like, yep. That's you. And then pushes a button and says you're there.
+
+Like, that logic has to go somewhere. Yeah. But that's never been on my device. But what I'm saying is you can't vibe code that anew every time. No.
+
+You can't. I agree with that. So that's gotta be somewhere. And right now, a lot of that's in the cloud. And then the front end for that runs on your phone, and you look at it and click on it.
+
+Yes. And there's a world in which you're like, that's gone. Dennis Hassabis thinks that that's gone. I've heard him literally say on a stage, why... What if these websites don't have interfaces anymore?
+
+Yep. It's gone. We're gonna we're gonna get rid of the front ends of all these databases, and Muse is gonna open a little Linux browser and, I don't know, talk in to Sure. Or whatever it's gonna be. That means all the logic's in the cloud.
+
+And the the computer you're holding can get smaller, thinner, cheaper, but the computer's up there. I think a lot of people are gonna react to that very poorly. They're gonna say, I want I want the computer. I think... I mean, a, that's probably right.
+
+I think the the two things the computer has going for it are that actually a lot of the UI of that process, even when it's AI, wants to run on your device. It's gonna get thinner, it's gonna get lighter, and it's gonna get slower. And people will notice slower very quickly. And the idea of like, oh, well, actually, what we can do is just run one teeny tiny local model to do the speech to text and then the natural language processing on your device before we send it anywhere. And all of a sudden, my computer just became much more important, not less important.
+
+Yeah. And that's how you solve privacy problems. That's how you solve inference cost problems. It's like, the more I talk to people, the more, like, nobody wants to admit that actually edge AI solves a lot of problems for everybody but the cloud providers, but that is what is happening. And so I think even if you've run all the way down that road of we're gonna do more and more things with this interface, having real compute power on your device actually becomes...
+
+It becomes sort of less important for a minute and then more important again. And so I think that's the part of me that is like, I... There was a long time ago. Do you remember this company? It was called Shadow, and they would just give you a Windows computer in the cloud.
+
+There's just a full on Windows computer. You just you just literally could access a virtual machine in the cloud, but they had some, like, pretty software around it. There was, like, one whole year. This is when was at The Wall Street Journal where I was like, this is the future of computing. And I, like, wrote a story about it, and I was like, this is...
+
+Of course, I should be able to access all of my files, all of my apps, all of my everything from my phone and from, like, my wife's phone and from your Chromebook and from my desktop. And, like, of course, this is the answer. The user experience of that is awful Yeah. And remains awful. And I think solving that problem as a user experience for every single one of these flows that you're talking about is going to take a long time.
+
+Yeah. And so, like, do I think restaurant reservations are probably going to be disrupted such that I say, get me a table at whatever fancy restaurant you want next Thursday, and it will just go do that and then say you've got a table. Great. It turns out almost every interaction you have with a database is more complicated than that. Res...
+
+Restaurant reservations are actually really simple. It's like a it's a yes, no switch. Yeah. There's more going on in the background. But, like, to me, I'm not I'm not picking a table.
+
+I'm not declaring anything about my... I'm not picking stuff from the menu. You're not telling everyone it's your birthday? Come on. Even even the idea of, like, grocery shopping Yeah.
+
+Is an order of magnitude more complicated than that because I need to be able to see stuff. I need to be able to comparison shop. It's just like we're gonna have to, one by one by one, pick off those things and figure out how to do them well with AI and with agents. And I think the the number of them that are vastly harder than anybody reckons for, I think, is just way higher than even I have realized for a long time. But the idea that to build those products, you need a new platform.
+
+That platform has natural language input as its starting point. Yep. And then it has the capability to go traverse the Internet or your network or whatever to build whatever code it needs needs to do, to do whatever it needs to do, still implies that there's a computer somewhere. Yes. So if if you're Google and you're like, we made the Google XR glasses with Gentle Monster, it's like our computer, it's Google.
+
+Yeah. It's the big cloud computer, and don't worry about it. And Meta is... It's Muse. And Mhmm.
+
+I'm I'm confident that Amazon will have the exact same idea. Yes. Right? You'd talk to Alexa, it'll just use a Don't you worry about where that computer is. And I I think this is...
+
+You know, the idea of natural language input driving the platform shift is very powerful. The idea that natural language input to some system that can use a computer on your behalf somewhere else is there's something there that's gonna happen. And I think I I agree with you that category by category, action by action, you will have to invent new kinds of interfaces. Yeah. And maybe just scrolling through the Instacart grocery list and picking what you want is still the best interface for that.
+
+And we're gonna go in circles until we land right back on it. Maybe. But if your entire business is taking 30% of every transaction on the App Store, you're at massive risk. Yeah. Well, which is why, I mean, again, to come back to Mark Gurman, another thing he said that caused a real kerfuffle is...
+
+And I think this is a little bit of reporting and and more sort of analysis from Mark. It didn't seem to be associated to any particular person at Apple. But is this idea that Apple needs to foundationally reinvent iOS for the AI age, which is a thing you hear a lot of people say without any real detail attached. It's like, what what does that what does that mean? What does that look like?
+
+What does that require? And I think to some extent, that's things like app intents where you let the system access the databases without you having to go do the work for yourself. Like, you can see bits and pieces of it, but but there is this idea that I think especially if you believe in voice input as a core, if not the number one, at least, like, first class citizen of input and output on your phone, there is a bunch of stuff you should do differently. And I think we're gonna see these companies start to run that down because I do think voice works. It's like that that is one bit of AI tech that is just demonstrably very good.
+
+Yeah. Particularly in English, but increasingly for lots of lots of languages and accents around the world. The the text to speech, natural language processing, and speech to text technologies that LLMs have brought us are very good and getting even better very fast. So, like, will that reinvent a bunch of user interfaces about how we use things? Sure.
+
+What does it mean to reboot iOS around that? I don't think anyone knows. And I think we're a long way away from anyone knowing. But you would start with a character on the screen. Right?
+
+You would build a muse charm. That... That's what it looks like. You think the answer to that is, like, when I boot my phone, instead of going to my home screen, it loads Siri, essentially. I get, like, the the full screen Yeah.
+
+Leave the fucking Siri avatar character aside. Yeah. You you There would be definitely... Whatever Apple does would have less ass. Like, I think we can agree on that.
+
+Right? And we can do an entire podcast on Alexander Wang doing just outright copy encouragement every time they launch a new news feature. There's a lot going on with how they're marketing, I think. Yes. I I think what what you are describing is when you say voice first interface, it's you just clear out the cruft.
+
+And you're like, you look at the phone, and it lights up, and it's, like, ready for you to talk to it. And you could get there now with, like, holding the button down. But Siri is nowhere close to good enough. Apple Intelligence is nowhere close to good enough. It cannot do these things.
+
+It's... I think Apple Intelligence is, like, twenty twenty four ChatGPT. Like, that's that's about where it is intelligence wise. That might be generous to Apple Intelligence. Sure.
+
+But, like, that's that's where it is. Like Yeah. If you you if Claude Co. Just, like, wrote me an address book that connects all the people that I know in different ways. It just wrote one for me.
+
+I I went one shot at a prompt, and I was like, I just need a map of all the people I know in different way. Like, I've... It's... I don't wanna use LinkedIn in this way. Just help me figure out how all these people know each other.
+
+And I just did it. There's... Apple Intelligence can't do that. And even if it did, it wouldn't let me run that code on my phone because you have to sign... You have to jump through 50 developer hoops to do it.
+
+And that's what it means to rearchitect iOS. The problem is Apple's entire business is to gatekeep the applications on your phone. Right. Like, literally, the technology is called gatekeeper. Mhmm.
+
+It's it's to keep you safe. Yep. But their business sits on top of that ability, and they say, if you want to put an app on these phones, you have to enter the App Store. And if any economic activity occurs in these apps, particularly digital economic activity, we want a piece of that. And not only do we want a piece of that, we wanna push you into making your app a subscription product so we can get a piece of it on a cadence.
+
+Yeah. Well, if you're like, I just wanna say whatever I want and build whatever software I want to do whatever I want at any time, That entire economic model is broken. Yeah. So Apple is And Apple will never allow it on the guise of privacy and security as it always does. Yeah.
+
+Right. What I want to do is launch a cyberattack against my friend David. Right. Which, you know what, is your right, honestly, Neil. And I think, I mean, this is why I'm actually really fascinated by Amazon and Meta and OpenAI and all of these companies that are going to somewhat sheepishly back their way into the phone business again.
+
+Because all of those companies have none of that baggage. Right? Like, there's a real kind of innovator's dilemma possibility here that if you believe there is a big paradigm shift, the idea of rather than throw away phone stuff and phones, let's just throw away the phone stuff, but keep the phones. You know what I mean? Like, I I don't need you to get an entirely new kind of device and get used to everything.
+
+I can just reshape the one you already have around these new better ideas. And if in fact they are new better ideas, it gives Meta and Amazon and all of these other companies who don't have giant App Store businesses to protect Yeah. A real shot to go do it because they... All their incentive is is to make the better thing. And if if...
+
+But, again, all of this is predicated on AI being good enough and versatile enough and ready enough to be the central factor. And I... It... I mean, it just isn't. Like, we we know that it isn't.
+
+But, like, so for for Meta, the Muse charm sort of makes sense in a way that it is not remotely trying to cannibalize your phone, but it is sort of poking at the idea that, actually, there's stuff you can do on here that makes more sense to do this way than it does to unlock your phone and open an app and do it that way. And there's like, if if they can make just enough of those little tiny inroads into how people do stuff, they'll have something. But I'm not I'm not convinced that's what's coming anytime soon. Okay. So here here in particular for Meta is the challenge.
+
+The the the app people want on their phone that uses the big screen and taxes the processor and requires the fast connection. And makes Meta a hell of a lot of money. Makes Meta a hell of a lot of money. Requires your your fancy camera. It's Instagram.
+
+Yeah. Like, I don't... I think the iPhone is safe as long as Instagram exists. And, you know, there's this big thaw between Apple and Meta and this very spiky relationship they've had Yeah. Where, you know, Tim Cook was like, I would never be in that position when it comes to privacy.
+
+And Meta has always been mad at them. Apple once... Remember they they revoked Meta's developer certificate? Oh, yeah. They broke all the, like, internal company apps that people use.
+
+These companies have hated each other, but they... They've been stuck together for a long time. Yeah. Because there's no iPhone without Instagram, and there's no Instagram with the the iPhone. Yep.
+
+Straightforward. Well, now they're stuck together even more. Right? Like, they are... The only thing keeping all these other products from disrupting them is Instagram.
+
+Right? I mean, that's a little strong, but it's not... You're not you're not that far off at all. Okay. I will add YouTube to the mix.
+
+Sure. You're not gonna watch YouTube on your Muse Charm. It... There's just, like, a handful of apps on these phones that demand fast processor, fast connectivity, big screen. Yes.
+
+And they are the most popular apps in the world. Yep. So And they are the ones both that everyone uses and that everyone assigns as the problem with smartphones. Like, everyone who wants to use their smartphone less tells you those apps are the problem, and it's because they use them so much. Right?
+
+Like, so you could look at all of this as, like, a swirl of reasons people are eager to leave the old smartphone paradigm behind. You could also look at it as a swirl of reasons the smartphone is completely unstoppable. And it's probably both of those things simultaneously. Alright. Let me give you this.
+
+The new Lite phone presented by David Pierce. Hell yeah. It's the Lite phone as it exists today with, like, a black and white Google Maps app and a weird cut down Uber app. Mhmm. But it also has a powerful agent on it.
+
+So you can use it for phone stuff. Mhmm. You gotta you gotta send a text message. You gotta book a car, and then everything else off to your agent. Does that does that compel you?
+
+Because then you wouldn't get Instagram. By the way, you could make this product today. Like I was gonna say that the thing you just described exists. It's the it's the iPhone. It's the...
+
+I mean, it's the iPhone. But it's also a lot of things. Right? I I think we're gonna start to see products from companies big and small that are essentially saying offload most of the productive work to these apps. I mean, ChatGPT, it just came out, was the most downloaded app in the App Store this past year.
+
+Like, it is already a common behavior for people to do these things. We we keep talking to people who are like, I do all of my coding work in Claude Code while I'm on walks now through my phone. Like, you, again, you can look at this and be like, okay. Something is changing here. And that, actually, if you're just opening up your phone to go to ChatGPT, couldn't I build you a better experience if ChatGPT was already there when you pulled out your phone?
+
+Like, yeah. Maybe. But the other thing is also, like, you know what I need sometime is Ticketmaster. Yeah. You know what ChatGPT isn't gonna do is find my concert tickets and show them to me so that I can scan them at the venue.
+
+Sometimes you just wanna watch... Have you seen the videos of people putting a 100 sticky bombs on a truck in GTS six? Sometimes I just wanna watch that. Trying to blow up the train. Yeah.
+
+So that one's the best one. I'm just saying. So, like, your light phone can't do that for me. Yeah. But my frame TV can.
+
+Did you see this now, by the way? They... GTA can now stream natively on some Samsung smart TVs. This is if Microsoft had... They built an entire attempt to to do game streaming that died on the doorstep of the App Store because Apple wouldn't let them do it.
+
+And they're like, fine. You can stream GTA on the frame TV. We will win one overpriced Samsung television at a time. We are aware that PS fives are very expensive, and our solution is to reheat our streaming technology for this purpose. It works for me.
+
+I'm gonna hang up this podcast and go play it after we're done on my frame TV. So what controller are you using on your frame TV? I don't know, man. Whichever one works on Bluetooth, we'll find out. Alright.
+
+Here's wait. Here's a here's a big question. Okay. And everyone... You're...
+
+Everyone's gonna laugh. You are gonna laugh at me for the... This question because the answer is going to seem obvious. Okay. But I I assure you if you think about it for two minutes Okay.
+
+You will you will spiral out. The the AI interface that we're describing, the natural language interface where some robot takes some actions on some some database in the cloud. Is that Windows, or is that the multi touch screen? Oh. Right.
+
+Windows enabled a generation of computer makers to exist. The multi touch screen was a key technical enablement of the smartphone era. Right. Is it is it underlying technology, or is it user interface technology is the is the question. Write us emails.
+
+First cousins dot com. Eight six six first one one. Actually, I... It's it's a good question. My instinct is to go actually to multitouch.
+
+Yeah. Like, my my... The minute you said it, I said Windows. And then as I said, you're thinking, I go closer and closer to multi touch because I think Because it's a commodity. Right.
+
+The whole point is that it is actually removing the need for Windows at all. Yep. That that what is happening underneath becomes irrelevant. And and the only thing I need to worry about is is essentially, like, how I touch it and how it responds to me. This is the this is thing that's on my mind the most.
+
+And like I said, you can spiral out if you think about this. But if you think about Alexander Wang and Panos Penet and John Turnis and all the rest of these guys, they're gonna build you a product where you just talk to it, and then some stuff happens. Mhmm. Some of these products already exist. Mhmm.
+
+Then what is... What makes them different from each other? Right? You're not looking at a user interface. You're just receiving outcomes.
+
+I would like a car. One arrives. Who knows? Does it matter if I use Google's agent or Meta's agent to accomplish this goal? Probably not.
+
+If the voice recognition works the same. Like, there are multiple multitouch screen vendors in this world. Yeah. I I I would be astonished if anyone in the audience could any more tell the difference between that. I will say if if that happens that way, it will lead to the most exciting new era of hardware we've had in twenty years.
+
+It... Because it it blows the whole thing up, and it makes it a hardware race. We go back to the early days of computers where it's like, it actually... There are no questions about the thing that it does. It's all in the how you do it and the thing itself.
+
+And it will it will lead to just infinite new ideas and approaches to hardware in a way that, like, frankly, would be, as a product person, unbelievably fun to cover as everybody tries to figure this out. It would be the early computer revolution again. I I think that I think that's what we're staring at right now. Maybe. But it...
+
+I just... The software is a commodity in this case. It would just be replaceable. Yeah. It's interesting.
+
+Alright. For real, get at us. If you think it's Windows or you think it's multitouch, 86611 is the hotline. Firstcast@theVirgin.com is the email. We wanna hear all of your thoughts.
+
+Panos, just send us the email. I know you're listening, man. I know I know what your answer. Just send it to us. He's seriously typing one by one on his Alexa tablet right now.
+
+It's gonna take him a while, but he'll get there. We're gonna take a break, and then we're gonna come back. We gotta talk about encryption. Be right back. Support for the show comes from AWS AI.
+
+AWS AI is powering transformation across the world's leading organizations, moving AI from possibility to production at scale. Like how AWS AI helps Formula one turn race day data into real time insights that bring fans closer to the action, or how it helps booking.com personalize every trip for travelers around the world. AWS AI is even transforming how things get built, helping Siemens power the production of smarter cars. Across industries, AWS AI is helping businesses innovate faster, lead with confidence, and transform what's possible today. AWS AI is how.
+
+Alright. We're back. So, Neil, we talked last week about all of this news about anthropics research, about lattice encryption, and the the idea that maybe AI had cracked cryptography and that the world was ending. And I was kind of like, this actually is not a huge deal. We thought it was, but it's not.
+
+And you were like, no. It actually still is a huge deal. And you know what's really funny is a week later, I still have absolutely no idea which of us was correct. I was correct. Were you?
+
+I mean, a number of companies have raced forward to say they're they're accelerating their post quantum cryptography timelines. Yes. The United States government, which normally does not comport itself with organizational rigor. Is that a nice way of saying it? Yeah.
+
+Has has been unusually communicative with the companies in the industry and the plans. Yes. Because you cannot let the banking system fail in this specific way. The model companies have openly announced the progress they've made, and Anthropic in particular has said, we're gonna restrict Claude from working on cryptography in the open. I have some issue with the word openly announced, what you just...
+
+That you We can we can debate the fine points. Okay. In in the way that they do things. Sure. We've solved all math.
+
+We'll release the details later. Right? Like, that's what they've done. And then, like, the NSA is, like, absolutely gonna pass some regulation here around AI and cryptography, which is not a thing this government has wanted to do. True.
+
+Right? Trump too is full accelerationist, balls to the wall. Let's get it done. I I think that's enough smoke to believe that some of the weaker forms of cryptography that we all rely on. And I put, you know, the spectrum has moved.
+
+They were not the weaker forms before, but they are... They seem like the weaker forms now. Sure. But you can you can tell that at least some of the cryptography that we are relying on is at meaningful risk. Like, yes.
+
+But in only the most vague, unknowable way. Right? And I think the the thing that has been so frustrating for me this week has been that I I think you're right that it has been surprising to see how many people and companies and organizations have come out and said what amounts to something dangerous is going on. Like, let me just read you. This is the beginning of the joint statement from Anthropic and OpenAI.
+
+This is from last Saturday. It says, in recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the Internet. The weaknesses are in the underlying mathematics and have always existed. That's scary sounding. Seems bad, seems big, seems important, contains zero details, just not one.
+
+And and everywhere you look, everybody's statements are like this, that that we need to accelerate our move to post quantum encryption. We need to rearchitect some of the tools for how we protect people and their data on the Internet. People are worried that adversaries of all sorts are collecting encrypted data, betting that at some point in the relatively near future, they're gonna have the tools to decrypt it even though they don't have it now. The the, like, who, what, when, where, and whys of it all, total mystery to everybody. Oh, the best conspiracy theory inside of all this is that the NSA long ago cracked RSA.
+
+Like, long ago cracked this encryption and has held it tightly ever since. And is mad that that's about to go public, that everyone's gonna be able to do it now? Well, I think that's what people are reading into. The weaknesses are in the underlying mathematics and has always existed. Yeah.
+
+Right. The NSA just employs a bunch of human cryptographers and mathematicians, and their job is to break this stuff. That's the thing that they do. And so whether or not you could prompt Claude into finding some way to break it without needing a quantum computer poses a lot of challenges for the NSA, actually. But Sure.
+
+There is some notion that they they broke it long ago. Right? And there... There's some evidence that that is true. There are a lot of conspiracy theory around that.
+
+The... I think the vagueness that everyone is reacting to is is... It breaks along two lines. One is people like you being like, just tell me what's going on. I would just like to know what's going on.
+
+This is much of vague garbage, and I don't care that you're worried about state sponsored attackers also know what's going on. I need to know how much to panic. Sure. There's that. And I I think their answer would be yes.
+
+But we are actually worried about state sponsored attackers breaking the banking system. So we need everyone to be panicked, and the people who can do something about that panic, we will give them more information so they can go to their CEOs and say, you need to spend money on this. Because if there's not an amount of panic in the air, the CEOs will not spend the money on it. And I I think that that is, like, the dominant system at work here. Right?
+
+Like, we just need to create some panic so that a bunch of CEOs are like, what? Yes. I've been told I need to panic. And then their security departments can say, $5,000,000 upgrading the timeline to post quantum whatever that is. Yeah.
+
+That is the thing that makes the NSA's approach in particular make the most sense. That Yep. For the NSA to come out and be like, in its own sort of vague way, just point and say, this is a big problem. What you just said makes that make more sense than anything else I've seen. On the other side of it is a bunch of people who are furious because the encryption behind Bitcoin is also encrypted, and they are pissed that the value of Bitcoin has gone down.
+
+Everybody's really Matt... Matthew Prince, the CEO of Cloudflare. Cloudflare. Yeah. Who is a real character.
+
+Yeah. And he is prone to posting vaguely on on Twitter. Uh-huh. The everything app. Mhmm.
+
+But if you actually talk to Matt Prince, he's just been on... You can listen to him. He is as dead ahead as it gets. He is not afraid of his own opinions. Yeah.
+
+Just listen to that Dakota episode. He's like, I fired everybody. Yep. Like, that's... He's very confident in what he believes.
+
+And I... He... I think he emerged as a target for you're just trying to drive the price of Bitcoin down, which is very funny because I don't think that's actually what he was trying to do. But if you have some financial stake in whether or not encryption is cracked in this way, I think the vagueness of this all is driving you bananas. Yes.
+
+I think that's right. And the the third conclusion a lot of people have come to is the conclusion a lot of people always come to, which is this is all just marketing for the AI companies. And I I should just say on the record, I do not believe that is what's happening here. No. Do I think that there is a lot of marketing coming out of these AI companies?
+
+We're seeing a a swing over the last few weeks back to humans need to be in control of AI. There was a a Microsoft thing this week where Brad Smith, I think it was, the president of Microsoft, was like, we have lost control of AI, and we need to get it back. I think a lot of that is is politicking. That is a thing to say to a Democratic congress who is about to try and knife you for being so accelerationist. Microsoft is not accelerationist in that way.
+
+Like, Mustafa Silliman is like, we can't let the model speak in Eurowees. Have you have you have you seen what Copilot is doing? Like, Copilot launched on a new surface of Windows while you were saying that. Like, guaranteed. Yeah.
+
+I just... I I I think of all of them, Mustafa is like... Like, he gave an interview this week. He's like, we should not do a handoff to AI. Yes.
+
+Like, we should not hand off the fate of humanity to AI. He is not standing in the foothills of the Singularity. Yes. I... There's just some...
+
+Like, and it's because Microsoft is behind in some way. Like Yeah. There's a lot of that swirl, but we need regulatory oversight of AI before it starts doing really bad things is back in vogue. Ben Horowitz of Andreessen Horowitz, interview this week, said, well, it's it's starting to go a little fast. Yeah.
+
+We should we should probably find a way to pump the brakes before When you've lost Andreessen Horowitz, you have... You know you have gone too far. But all of this is to say, I think the the the idea that this is all just marketing to juice anthropic stock price, I think, is just flatly not correct in this case. Yeah. And what is what is clear, there's been a lot of good reporting.
+
+The NSA is famously not a particularly easy organization to get information from, but there's been some great reporting from Reuters and others about the way that the NSA is looking to give itself more control over what AI companies do, especially when it comes to cryptography and encryption and cybersecurity in general. Sam Altman was on the a 16 z podcast saying that the the government has exerted much more control in this particular way and that he thinks that's a good thing, that this is this is one way in which the government has decided that it is in charge and it is going to flex that authority. But the idea that the NSA is now playing a much more active role in deciding not just what these companies can and can't build, but whether they are allowed to ship their models or not. They, like, there there is some interesting Axios reporting that actually the NSA has shut down or basically sent back for more work models from some of these companies in recent times. Like I thought that Axios piece was like, did a national security agency write this?
+
+Agreed. But I think there there is something to the idea here that actually the the Trump administration has been all over the place in terms of what it wants from AI. But it seems like the NSA in particular may have found its version of an answer. And and, again, why did it decide that? What is it doing?
+
+Why is it doing it? What does it matter to me? All questions I would love answers to that no one seems to be willing to answer. Like, the the the thing that keeps going around is that these companies have discovered that they don't need quantum computers to break encryption. They just need enough compute with their existing models.
+
+Enough compute, also very vague. You know what I mean? Like, so... And and the question then is, like, can I, with a Claude Max subscription, break encryption and hack your laptop? Or does it require, like, a state level supercomputer?
+
+In either case, dangerous and problematic and has lots of downstream implications. Very different in terms of actual implications for day to day life of regular people. And so this is just happening in both an extremely private way and an extremely public way all at the same time. And the information vacuum of it, I think, is just starting to drive everybody insane and make people latch on to crazy theories. Or believe it's all marketing ad for these companies.
+
+Or believe it's all marketing. Do you do you have a running thesis of what's going on here? I think the only part of this where I'm like, yep. They're just doing marketing for themselves is the fact that Anthropic and OpenAI have teams of mathematicians being like, what if we broke stuff? Sure.
+
+Right? Like, there's something about that that I think is just, like, very funny. Like, why do they run these teams spending hundreds of millions of dollars of compute, like, in total across all the kind of big problems they're they're trying to solve. It is worth saying they could just not do this. They could just not do this.
+
+They could just not do it. There's something there's just something about that where it feels like you should just point at that and be like, why are you doing this? Yeah. Why? Like, you're the ones who think you can kill everyone.
+
+Why do you have a team called can we kill everyone? Right. Let's find out. That's that's... So there...
+
+There's something about that that I do think is part of part of the the ethos of this industry where, like, we have to see what the models are truly capable of. Yeah. And you don't think that's just good science? Not in this case. Okay.
+
+Right? I I agree. But that's that's their argument. Right? That this is pure research, and it is worth doing this from a purely academic research driven perspective.
+
+We should know if the models can kill you because China will find out. Right. That's the other piece of this puzzle. And it connects directly to why should we have export controls on NVIDIA GPUs? Why has Scott Besson, the treasury secretary of our country, been so furious this whole time?
+
+It's because the CEOs of the banks go on television every single day and say, what are you doing? Like, this is putting us at risk. Like, you you should not screw with this. Barack Obama was on the Ezra Klein show, and he was like, you know what's true? Chinese government officials have money in banks.
+
+They don't want this to happen either. Right. That's a good point. Yeah. Right?
+
+Like, there's just some swirl of this is all one story, and it... You know, cyberattacks are diffuse. The number of cyberattacks has gone up. The state of Illinois has ground to a halt this week. Mhmm.
+
+Like, the payroll system of the state of Illinois was just hacked this week. It's not working right now. And that story doesn't break through. But encryption is broken, and the entire Internet might come to a halt, and Bitcoin might not exist anymore. Seems to have gotten enough attention.
+
+Yeah. That would do it. And so, like... But I would connect that to this is also why you shouldn't let China have cutting edge compute. Sure.
+
+Right? This is the other argument inside this administration, and it's it's why Besson is at war with Howard Lutnick. Like, fundamentally, you can glue whatever your point of view is onto this because you're like, oh, this is the thing that will break everything. Yes. Until you get to post quantum cryptography.
+
+Which, you know, once we're post quantum, I'll be okay. You know what I mean? We'll all be okay once we're post quantum. Yeah. I mean...
+
+And I think I think you're probably right that if the goal is to cause just enough panic to spin up the people who need to get spun up about this. And I do believe... Again, I mean this in the vaguest possible way. I believe there are people who should care about this. Like, we...
+
+We've seen... We've talked a bunch about Y2K on this show recently, right, as a thing that, like, was it a real problem? No. Because we fixed it. And that is like, we we need some of that energy in this space right now.
+
+Exactly in what way and pointed towards what? We don't know. But, like, are there people who should be paying attention to this more aggressively than they have been? Do we have a lot of people at a lot of companies in a lot of parts of the economy who have not invested in security over the years that ought to have invested in a long time ago and are gonna need to play catch up? Like, yes.
+
+If everybody gets a little more nervous, that's probably a good thing, and that's probably what's happening. But barring any kind of new information, this is just going to continue to spiral out of control. Yeah. I think that's right. Look.
+
+I I saw fancy pants infrastructure master of the universe CEO this week. It was off the record. No no marketing stock price bump was in the offing, and they just openly said to me, this is what is keeping me up at night. It's cyberattacks, and it's breaking this stuff. Because it is it is happening at an increasing rate, and they can all see it, and they can all measure it.
+
+And the economics of it are you have to pay to fix it. And that money doesn't get you anything except a little bit of cushion until the next model release, and then you gotta do it again. And this is just not how they have thought about security. It's not how they've talked about hardening infrastructure. Those are cost centers for them, and they wanna deploy their capital at making more revenue.
+
+And this is why I think that we're putting out press releases. We're saying you have to take it seriously. We're we're getting pretty doomer about it is because all of those CEOs and all their boards of directors have to reallocate money in the budget. They have to open Excel and delete a row and put the money in another row. That's hard for them to do when it's not gonna generate money.
+
+It will only prevent disaster. Right. It's a it's a counterfactual problem. Like, well, they... We didn't get hacked, so it was worth it.
+
+It's a very hard thing to explain to Wall Street investors all the time. Yeah. And enough companies are going through this exercise that statistically, one or two of them are gonna choose not to do it, and then something really bad's gonna happen. Yeah. And I I I...
+
+You can just see those wheels turning. So regular people just trying to live their lives right now. Is the prognosis everything is fine? I mean, I think you should show up at your bank, your local bank branch, and demand post quantum cryptography. See, I'm gonna I'm gonna stand here, and I'm gonna take my money out $1 at a time until you demonstrate post quantum cryptography.
+
+It's like screaming at the camera in an ATM. Are you post quantum? No. I mean, I think for most consumers, this this is just gonna look like the transition to HTTPS or whatever. Right?
+
+Yeah. Like, a a number of annoying things will happen to you until the Internet is more secure. I I think we're going through this in another way with pass keys. Mhmm. It's amazing that people are resistant to pass keys, which are just vastly more convenient than any password I've ever had.
+
+Yep. But it's changed, and people hate it. So they're not doing it. And eventually, we're just gonna have to force everyone to, like, update their browser. Things are gonna stop working.
+
+Yep. Yeah. Meanwhile, there are people out there being like, do I need to buy a YubiKey because I can't trust any software anymore because one password is getting hacked? Yes. And it's like Walk into your local Chase with your YubiKey and be like, I demand you use this.
+
+Could work. Alright. I think I think that is right. And I'm at the point now where I think, like, I'm I'm reluctant to tell people not to panic in a moment where it feels like some catastrophic hack is happening every fifteen minutes. And there...
+
+The US government is deciding that actually China hackers were using AI when they were getting into some of the various intelligence agency databases. Like, stuff is bad. But the idea that, like, the bank is no longer safe for you to put money in is not yet the case. Yep. And I I think everybody can rest at least a little bit easy that, like, the Internet has not broken.
+
+Yeah. These timelines have gone from, like, 2032 to 2029. Yeah. Right. And that 2029 is not far away for the the scale of change we're describing here.
+
+Right. It's also not tomorrow. Right. Yeah. I think that's that's a that's a good place to land at.
+
+Alright. Let's take another break, and then we're gonna come back. It's lightning round time. We'll be right back. Support for the show comes from AWS AI.
+
+AWS AI is powering transformation across the world's leading organizations, moving AI from possibility to production at scale. Like how AWS AI helps Formula one turn race day data into real time insights that bring fans closer to the action, or how it helps booking.com personalize every trip for travelers around the world. AWS AI is even transforming how things get built, helping Siemens power the production of smarter cars. Across industries, AWS AI is helping businesses innovate faster, lead with confidence, and transform what's possible today. AWS AI is how.
+
+Alright. We're back. Neil, is it is it time? Oh, it's time, my friend. You and I only have, like, two more of these this year, so I'm actually counting on Brendan to keep it up until it is truly the holidays.
+
+Yeah. He will. It is once again time for America's favorite podcast within a podcast, Brendan Carr is a dummy. Twin What's happening? Oh, no.
+
+Quite a dummy. Yes. You are. What is happening? Twinkle Wow.
+
+Quite the dummy as you are. Incredible. Incredible. Listen. I love all of all of our children equally, but that's the best theme song we've ever had.
+
+I I had every feeling. Every emotional lot. Went through my body. That comes, quote, from France with love, and it was sent to us by Jonathan. Thank you, Jonathan.
+
+That was that was fabulous. I also I sing that song to at least one of my children every night as I'm putting them to sleep, and I wonder if I can sneak that in tonight and if they'll even notice. That's good. What do you do this week, Neil? Right.
+
+This one's short. There's there's there's stuff in the offing. Okay. The FCC launched a new six g working. I'm just letting you know that's happened.
+
+We're doing six g now? He's not reading it. His Olivia Trusty and other commissioner is leading it. But she's a she's a real car disciple. So What Wi Fi are we on now?
+
+Like, nine? I have I have Wi Fi seven. It rules. I upgraded. Good for you.
+
+I'm just saying. It's great. But, actually, this leads into what Brendan did do this week. Oh, no. So you will recall Brendan banned all the Wi Fi routers for fear of China.
+
+Oh, yeah. When we did this? And the and the Robovacs. The Robovacs, the drones. He's like, I banned them.
+
+I straight up fully forgot about that until this second. Wi Fi routers in particular, all the router companies were like, but we... People need routers? Yeah. And he was like, yeah.
+
+You're fine. Like, go ahead. Like, it's more or less what happened with all And he was like, if you already have a router, don't worry. Everything's fine. But if you buy a router in the future, China did it.
+
+Yeah. The the idea that we should make everything in United States, and we'll close our markets through some cunning application of commerce department blocklists, tariffs, and Brendan being like, you can't have one. Continues to be an animating part of the Trump administration experience. Yeah. So Brendan put a bunch of devices on lists saying they were national security risks.
+
+It's routers, robots, humanoid robots, power inverters, all this stuff. Sean Hollister has been doing an incredible series where he just keeps pointing out that you can ban DGR stuff any way you want, and people want it so much that they will find loopholes in the law to sell it to you on Amazon anyway. Oh, story after story this way. Mhmm. I'm gonna read you his latest headline, which he published just minutes before we went on air.
+
+Oh, fun. Okay. You just tell me how you feel about it. The FCC has failed to whack DJI's latest mole. I love Sean.
+
+Sean's my cofounder. I've worked with him for almost twenty years now. Uh-huh. A, gross. Does...
+
+See? Do you see the problem that I have? B, least surprising news ever, maybe? Yes. So he found a company called Extra.
+
+It sells barely disguised DJI hardware. They're just selling the camera here. So Sean just does this all the time. So you can do this thing. You can try to block this stuff.
+
+There's overwhelming consumer demand for a lot of these products in United States. And so the people find a way to service that demand because it turns out you can't just force the economy to produce drone factories. Right. You you can want that to happen, but it's still easier to import gray market DJI drones from China than it is to build a drone factory. Yeah.
+
+And it turns out what people want are DJI drones. They don't want nebulous fake America drones that don't exist. They want TJI drones. Anyway, based on the overwhelming success of router companies getting exemptions and gray market importers importing the stuff anyway, Brandon has decided that he's gonna ban more stuff. So he gave a talk at the American Enterprise Institute this week, and he said, I'm confident we will add more to the covered list, and we should stay tuned for him to ban more stuff on national security grounds.
+
+He claims that this will result on The United States ending its reliance on components from China within the next decade. No. No. Actually, be more aggressive than that. Five years, ten years from now, we will have this full stack done here in this country, says Brendan Carr.
+
+And he's gonna do that with the power of banning things. And six g. And six g. Look. I love...
+
+I I I love the ambition. Love it. I love the idea that you're gonna bring back a manufacturing renaissance in this country, and we're gonna we're gonna build all the chips and all the drones and all the cameras right here in The US Of A. I would just say that the evidence of that is illusory. Yeah.
+
+Is there any evidence that any of these bans have amounted to literally anything? There's a little... I mean, obviously, in the case of chip manufacturing, it was some combination of, like, Biden's chips and science act providing huge incentives. No. No.
+
+I mean I mean, Brendan's Brendan's bands. Like, it seems very clear that the router ban was just an invitation for router companies to say America out loud a bunch of times and then get a get a, you know, a waiver to get out of the the band, which they all did, as far as we can tell, essentially, immediately. The... Like, Sean keeps finding ways to buy DJI products. Yep.
+
+The the RoboVac one, I guess, hasn't even started, so who knows? But none of that makes any sense. Like, is this all just pure posturing nonsense to keep doing this? As far as I can tell, I mean, look. If you believe that there will be massive demand for humanoid robots Yeah.
+
+You can just say, we're never gonna have those here. And if you wanna have them here, you better build a humanoid robot factory. Sure. Sure. Like, right?
+
+This is like a a policy thing you could do. We don't want to destroy the American auto industry with cheap Chinese cars. We will not allow the Chinese cars. You better figure it out, Ford. Yeah.
+
+This is the sort of policy making you can do to shape the market. Like, on the timelines we're on, we just have not seen supply created in this country to meet the existing demand, and it's still more expensive to start the drone factory than it is to smuggle the drones. And so Adam Bree, the CEO of Skydio, was on Decoder, and he's like, I'm making drones for cops and firefighters in the military because they're the ones who will pay the outrageous rates for American drones, and they have government pressure to buy American drones. Right. And a bunch of firefighters wrote in after that episode.
+
+They're like, we don't care about this. We just need the cheap DJI drones to see where the fires are. Hard to argue with that. Right? And, like, we are spending taxpayer dollars.
+
+So you call your congressman. Yeah. Right? And Adam was like, I was like, are you gonna make another consumer drone? Like, everyone would like that.
+
+And he was like, no. No one would buy it. They'd buy the DJI one. And he was straightforwardly like, if people are telling you they're building a drone in America, no, they're not. Yeah.
+
+Like, that's a quote you can go listen to from him. So I just... Like, this idea that you're gonna crush the market and the market will respond by doing exactly what you want, very in character for this, the second Trump administration. Yes. Very in character for Brendan who thinks he can just tweet his way into reality.
+
+But, anyway, we'll see what happens. We'll see what other stuff he decides to ban. I I love that they've banned Robovax and humanoid robots in in one breath already. We'll see what else ends up on the list and what else people try to sneak through. Brendan, if you think you can defend these policies, as always, you're welcome to come talk to us here on the roadshaster on Decoder.
+
+If you wanna just wander out on the stage live at CES, we'd welcome you there. We'd love to have you. I I... I'm confident you'll be there. There's telecom executives to wine and dine in in Las Vegas in early January.
+
+But I'm I'm waiting. Brendan, I hope you have a good holiday, and I hope you come defend your your dumb, dumb policies on our show. That's been Brandon Carr's Dummy, America's favorite podcast within a podcast. Brandon Card is a dummy. I feel cleansed.
+
+This is a good time to mention, by the way, that we are going to be live in Vegas at CES Thursday, January 7. You're doing some decoder stuff. I'm doing some Vergecast stuff. Go to the website. I think it's the verge.com/vergecastlive.
+
+There's also stuff in the show notes. Come hang out with us in Vegas. These... The the RSVP spaces are free, but they go very fast. So come hang.
+
+That day is gonna be really fun. It's gonna be, like, towards the end of CES, but everybody else will be there. It's gonna be a fun day. Come hang. So all that is to say, it's lightning round time.
+
+Neil, I have I have two for you. Okay. But I wanna start with the single funniest thing that happened all, in my humble opinion, which is Ferrari CEO, Benedet Ovinia Great. You will you will remember recently presided over the launch of a car known as the Ferrari Luche, which everybody loved and had no problems with. No.
+
+Everybody hated this car. So it was the the worst Ferrari of all time. He kind of took an interesting measure of accountability for the way that it went wrong, but he blamed one very particular thing for why the luce went wrong. What would your guess have been as to what what Ferrari got wrong? If you were gonna pick one thing about the luce, what would it be?
+
+Shape. Is that a category? Car? He said it was the pale blue color that screwed up. Yeah.
+
+Yeah. Pinned it all on the pale blue. He wrote... This was to an Italian outlet. He wrote, we got that wrong, full stop.
+
+I would have chosen darker, more elegant shades. That light blue works in India, China, and California. But around here, how many people do you see dressed like that? First of all, hilarious that he's like, this will crush in California, China, and India. Yeah.
+
+But nowhere else. Also, that that pastel blue color is no longer in Ferrari's configurator. Like, they they are just they are just getting rid of the idea that the Ferrari Luche comes in this blue, and they think it's gonna solve their problems. And I will be honest with you, Neil. I find that very funny.
+
+Did they add red? Listen. I'm gonna configure That's actually a good question. Let's find out config. I I love configuring a car.
+
+It does come in red. The very first thing when you go to the configurator is Ferrari red. There you go. That's strange that it took them as long. You know what?
+
+It's very funny. Still ugly. Shape. Yeah. But, yeah, I I really got a kick out of this.
+
+I think you can tell Ferrari is still kinda going through it after this launch. Yeah. I think I think the company had a lot riding on the success of this driving them into the future of There are two schools on this. One is that they just let Johnnyev do it, and it's their way of making a compliance car for EU regular... Regulators.
+
+The other way is, like, you know, they keep claiming it's sold out everywhere. But they've made two, and they cost $600,000. So Yeah. It's it's that. I don't I don't know what else you need from me.
+
+He also said that, yeah, he said people need time to get used to it. That was his his note at the... Like, right as the launch was happening was you'll love it. Just give it time. I think he called the car challenging.
+
+That was that was the way he described the design. Now he's just saying we got it wrong, but the only thing we got wrong was the blue color. I mean, it does look better in every other color in this configurator. I'm not gonna be wrong. And I would...
+
+I actually think... Yeah. The default configuration is a Ferrari red now. Yeah. They have solved at least one problem.
+
+Clearly the right choice. I think the only color... I encourage everyone to go do this and send us your configurations. It's the the black on black on black is the is the only one of these that I look at, and I'm like, okay. That's, like, kind of a hot car.
+
+Because it's got that big black in the middle regardless. So just you you can, like, smooth out the coloring by having it just be black everywhere. But, anyway, I think in the in the long annals of CEOs picking insane ways to justify their bad decisions, the only thing we got wrong was the pale blue is is a good one. What's your first lightning round item? Fan, all of mine are gonna make you mad, but let's stick on cars for one second.
+
+Okay. Rivian unveiled the d two, which is a Rivian r two, but they've added some features to make it into a robotaxi that will run on Uber's network. They are also adding a bunch of apps into the infotainment. So now you have Claude, OpenAI Voice. You can put in Starbucks into your route, so you can stop to get Starbucks the way you could stop to charge.
+
+And they've got a new point to point driving assistant that competes with MSD. This is the... You know, Rivian saying, like, our future is robo taxis too. Right. The reason I'm saying it's gonna make you mad is because I I know you've you've off shopped for a car, and it seems like all the car companies are like, what if you had a car, but we own part of it intro for you?
+
+Well, yeah, this is like... And and Rivian has been doing this pivot for a while now where there was a time when Rivian was going to be the kind of great next thing in EVs. It was gonna be a it was gonna be a huge winner. People were gonna buy it because they didn't want Teslas. Like, Rivian was going to be the the sort of air parent in the EV market.
+
+And for... I think Andy Hawkins is on the show a while ago explaining this. And for for what amount to a bunch of reasonable business decisions about where things are going and the American appetite for EVs and the way that you can actually make money and convince investors to keep believing in you, like, a pivot to robo taxis makes some sense. But I look at this and I'm like, guys, do you remember when you showed off the R3 and everybody freaked out about how much they wanted? R3X.
+
+Make the R3. This is... I I knew we would get there. Get over this. Make the car.
+
+People keep telling you that they want. Yeah. I also feel like this is as soon as you say, we've agreed to deploy a bunch of these in Uber's network, I immediately assume it's lies. This is like like, how many companies have promised to make giant drops into Uber's network of various Famously, Tesla had a giant deal with Uber. It's all nonsense.
+
+Uber has committed to investing in 1,250,000,000 Rivian through 2031 tied to specific autonomy milestones. Sure. I will say, I do like the d two. It's nice looking. It's nice looking.
+
+It's got the the blue side mirrors. I'm kinda into them. I really want my next car to be an r three x. I've asked RJ many times, can you just ship the R3X? He's like, we gotta be successful with R2 first.
+
+No. Make the car if people want. How is this a complicate... Like, drives me nuts. Alright.
+
+What else? My next one, The New York Times bought Letterboxd this week. Paid $330,000,000 for it. And this caused some really interesting feelings that I just I just wanna kind of talk through. Yeah.
+
+So Letterbox, obviously, very successful social network for film nerds. Like, I don't think that's a rude way of putting it. It's very is relative to other For film nerds. Successful social network for film nerds. Yeah.
+
+Yeah. It is it is the it is, like, the the pinnacle social network for film nerds. How about that? Yep. It's a place to go to review movies and be seen reviewing movies.
+
+And that's all fine and good. I think Glitterbox has built a really cool niche for itself. $330,000,000 seems like an enormous price for what this thing is in the world. And I don't totally understand what the Times wants from it, but I also think the reaction from people, which is there are a bunch of people who are like, okay. The Times will be a good good steward of this.
+
+The Times has lots of, you know, good incentives to care for this and make it part of the bundle. And then a lot of people who are just like, they ruined Wordle. They're gonna do this too. I don't know. What did you make of the the reaction to this deal?
+
+I I think as for chat listeners know, I think most media companies are stupid. Mhmm. And The Times is the closest to being smart of any of them. I think that's right. If you talk to people at The Times, they're like, the Wordle forums are the most popular things we make at The Times.
+
+Like, The Times knows it has community. It knows it has things that are sticky that aren't the journalism. It it wisely bought The Athletic and put that over there. Yep. Right?
+
+To, like, let sports be different than its main product of the journalism. They've become a product and platform company Mhmm. That happens to then support reporters, which I think is important. And so it's a Letterbox to me is just is that thing. Right?
+
+They're gonna get... From all accounts, Letterbox is not monetized well. Like, they don't have good ads or enough ads or whatever. Yeah. Whatever things you would do to make more money on these pages.
+
+The Times has the ability to just light that up. Yeah. They just have ad sales. They can just do it. Like, do you ever listen to the podcast about Hollywood that only have ads that are, like, for your consideration?
+
+Yeah. Ads for various movies and TV shows? Like, that works to a point. That doesn't that doesn't get you where you need to go if you're letterboxed. Yeah.
+
+So, I mean, I think the Times basically just bought itself a little social network about fancy things, which is, like, the only social network they can have. Yeah. If they're smart, they will leave that community alone and just find ways to grow it, like, slowly by integrating it with the Times. But I think every media company is struggling against the fact that most of their distribution on Google has gone away. The rest of their distribution is, like, reporters making vertical videos on Instagram begging you to subscribe scoop by scoop, which is just up against an army of AI slop.
+
+And then all the text that you generate might just get ingested into people's agents, and the AI companies are stealing all your stuff anyway. So what's gonna be sticky? What will make you come directly is community and social products. Yeah. Of course, the Time Spot water box.
+
+It's the only one that... What are they gonna do? By Tumblr? Like, let's see. It's...
+
+This is the only kind of thing that fits their brand. Yeah. If the New York Times bought Tumblr and brought back porn, I think it would it would... The the stock price would just go through the roof. I would bet that the Venn diagram of the median Times reader and the median Tumblr porn connoisseur Bigger than you think.
+
+I That's everybody, buddy. I hate to tell you. No. I think that's right. I mean, I I look at this as the swing here is sort of fascinating.
+
+And to me, this is, like, for the New York Times, it's probably the most ancillary thing they've done yet. Right? Like, The Athletic is a different kind of the same thing that The Times already does. Wirecutter was a different kind of the same thing The Times already does. This is something kind of wholly new.
+
+And the one of the reasons this fascinates me is a thing that we have seen is when a nonsocial network company acquires a social network, it it is challenging. Like, there there were those years when all those companies were kicking the tires on Twitter trying to decide if they wanted to acquire Twitter. And, basically, every single one of them looked under the hood, spent one second thinking about content moderation policies, and went like, nah. Never mind. Yep.
+
+Don't wanna do It's too hard. And I think this probably avoids a lot of that just because Letterbox is sort of a self selecting group of people who are less likely to cause that specific kind of problem. But it is still going to be a new kind of universe and platform for The Times to reckon with. And trying to figure out how you integrate that into, like, the the sort of gray lady ethos of something like The New York Times is just gonna be really interesting. Like, it...
+
+This is the easiest version of that for the times, but I think it's still gonna be harder than anybody thinks. Oh, sure. I mean, look. Amazon is gonna make a sequel to the Melania documentary. Yes.
+
+Like, the people on Letterbox, they're gonna have opinions about that. Yes. And they will be ascribed to The New York Times just like people say, Twitter thinks this. Right. Or you blocked my opinion that the new Avengers movie is too woke.
+
+It's just a scandal waiting. God. I bet those blog posts, by the way, are just waiting in a chamber on some of this. Oh, is too woke. Question.
+
+It's just coming. Right? And it's like, you're gonna spam Letterbox with it, and now you can blame the New York Times for censoring you. Whoo. Off we go.
+
+Yeah. It's gonna be great. Wait. I have a really important question for you. Are you are you gonna go see Dune, or are you gonna go see Doomsday?
+
+Are you gonna do both? Are we doing a Doomsday thing? What's the It's a lot of time at the movies away from the the little ones. I gotta... Where do they go?
+
+That's that's... They'll be more than me. Where where do you put yours? I I will go to a movie theater to see Dune. Doomsday, I'm, like, really excited to watch on a plane at some point in early twenty twenty seven.
+
+Doomsday looks very bad. Every subsequent clip they released of that movie, I'm like, you should have AI generated this movie. Yes. But, like, Dune one, which I did not see in theaters, rocks. Dune two is probably the best movie theater experience I've had in the last five years.
+
+And by all accounts, Dune three is a is a masterpiece, and I'm I heard that it's a masterpiece. Yeah. I Well, I think the embargo's up. I think I I... Yeah.
+
+Yeah. Charles just told me it's masterpiece. His release Yeah. I cannot wait to see that movie. That is one that is like...
+
+I don't cash my I am going to leave my whole family at home for no good reason and just leave tips very often. I will cash that chip. I'm excited about it. Alright. You get one more landing ground item.
+
+What do you got? This one's gonna make you real mad. No. You're gonna love it. What now?
+
+Skydance, the company that is created out of AT and T's previous mistakes. Uh-huh. Warner Brothers Discovery and Paramount. Paramount. Skydance.
+
+Stan Belsk company. Yeah. Co CEO of Skydance, Inan Cries, believes that Skydance will compete with YouTube. I'm gonna read you the code. We believe we can compete with YouTube in terms of eyeballs.
+
+No. You can't. In terms of eyeballs is an incredible People use their eyeballs to look at us and at YouTube. We're the same. How many eyeballs you got?
+
+I'm in the business of counting eyeballs. God, this is so stupid. Like, no. You can't. I'm really I'm really so sorry to tell you.
+
+I think somebody posted this story or a version of it to both of us and was like, I keep thinking about the thing Eli likes to say, which is that you can't compete with an army of teenagers who will work for free. And like, sorry, David Ellison. All of Larry's Oracle money can't buy you an army of teenagers willing to work for free. You just can't do it. So you have to you have to count films, shows, linear TV channels across Paramount and Warner Brothers, and that that gets you to second to YouTube in terms of audience reach.
+
+But if you just count the streaming services, HBO Max, Discovery plus Paramount plus and Pluto, that's just 3.7% of total TV viewing, whereas YouTube is at 15.8. I love the idea that in the most generous, most outrageous, most, like, unbelievably illegitimate way to count this, if you, like, squint at it and hope and pray and and all hold hands, you're still in a distant second place. Well, no. It's it's in terms of eyeballs. If you're in Hollywood and you see Tom Cruise, that's an eyeball they've captured that YouTube didn't.
+
+I see. Interesting. So it's Sheridan, Man About Town. Yeah. It's all of it.
+
+You're in a movie theater. You're competing with YouTube. You're in a this is... You gotta you gotta think outside the the the box, the app icon. Mhmm.
+
+No. It's rough. It's rough. You recall, they also believe that they have a tech stack that will somehow make their their thing better. I'm now just...
+
+I'm reading this quote for the first time, and it's making me so angry. We're thinking beyond film and series. We're thinking news. We're thinking sport content. We're thinking short form content, and we look at different verticals that we are already a global leader.
+
+Would you like to name some? Give me give me one. Tom Cruise movies. They are the global leader in Tom Cruise movies. They certainly are.
+
+I will give them that. If they had made Tom Cruise... Like, do you remember when all the tech companies were making celebrities, like, their honorary creative director or whatever? Like, I think it was Lady Gaga was, Polaroid's creative director at one point. They should have done that with Tom Cruise.
+
+Like, actually, instead of two co CEOs, we now have three, and one of them is Tom Cruise. I mean, if they're right they're going, it's not wrong. I could be more bullish on quote is even better, by the way. Ugh. As a company, we reach customers, fans, and every entertainment vertical today already.
+
+The opportunity is to funnel that and bring it to our direct to consumer business. So if you see Tom Cruise, their opportunity is to get you to sign up for HBO Max. Tom Cruise, just walking around handing out promo codes to to Paramount plus? It's like, yeah, dude. This is every idea.
+
+It's the it's the whole it's the only idea anyone's ever had. This is so dumb. Just just try to beat Netflix. Just try to beat Netflix. Well, Netflix is going through its own Netflix is going through its own spasm so loud that this week, Comcast announced that NBC is not for sale.
+
+Because, you know, Comcast is spinning out NBC. Yeah. Because that that company is just, like, blowing up into pieces. Has assumed means it will immediately be for sale. Which assumes everyone thinks Netflix is gonna buy it.
+
+Right. By the way, just to to say it, there was once a time in which we would offer disclosure that Comcast through NBCU was an investor in Vox Media, our parent company. But Vox Media also split itself in two, and we don't work for them anymore. And Versant owns that stake. And so that's the thing that CNBC and MS know.
+
+But we we didn't talk about them, so you don't have to disclose it. You didn't hear that. You don't know about it. NBC, I got nothing nothing for you. That was so many words you just said.
+
+It's just like all these companies have just, like, remixed each other. Yeah. But the idea that Netflix would buy NBCUniversal has been at the forefront of so many rumors that Comcast had to say out loud, we are not selling this thing. We're still planning to spin it up. Yeah.
+
+I would also just point out that this is a company that is absolutely staggeringly in debt and is going to service that debt by laying off vast quantities of people. Skydance. Skydance. Yeah. It makes somewhere between some and most of its money by cable TV channels, which are slowly dying.
+
+It is going to attempt to combine two very successful subscription services into one subscription service somehow without losing money. I pay for both of those. I'm only gonna pay for one at the end of this. What's your plan, David Ellison? The hurdles to get from here to that...
+
+They're they're saying they're gonna release 30 movies a year. You think you can make 30 good movies a year if you're... It's got... Not a chance, my dude. This company is like, I...
+
+There... It would be good for Hollywood and for the entertainment business if this works. So I I am like, for all of my feelings about the Ellison family, I am actually rooting for this to go well. But, boy, are the decks stacked against this working. And just the...
+
+Like, just don't try to compete with YouTube. Go go win the game you're actually playing and worry about YouTube after that. I mean, I... Just the idea that they think that that's the... That's their competitor.
+
+Everybody does. This is what Disney is trying to do now. It's what Netflix is trying to do now, and they're all losing as a result. Like, everybody should be looking at Netflix, which expanded itself into everything except making good shows and movies and see that as a giant cautionary tale that actually let's go do what we do well, and we can build a giant successful business around it. And yet everybody is like, well, how do we build a destination app that you open every day?
+
+Like, that's what Josh Dormois Disney is saying all the time. He's like, we want Disney plus to be a habit for people to open, and they're gonna do it with vertical feeds of short form video. Like, no. You don't need to do that. Make better movies.
+
+If Hex was good, we wouldn't have this problem, Josh D'Morrow. Well, we should we should tell that to Josh's face. Well, we're gonna find him at CS. Yeah. Alright.
+
+We're gonna find him and Tom Cruise, and they'll both collect four eyeballs. Yep. Yep. The newest metric in all of Hollywood. I knew this would make you mad.
+
+I just think it's very funny that Skydance is talking a game this big, and they think they're a tech company. Yes. There's a reason they're talking about YouTube. There's a reason they're talking about a tech stack. There's the reason they're talking all these funnels and collect...
+
+Merging their platforms. We'll see. Yeah. Because they don't have the army of teenagers working for free. They have Tom Cruise who does not work for free.
+
+No. He works for so much money. Yeah. But he's he's very handsome, and he runs really fast. So it works for him.
+
+Alright. We should get out of here. We have gone way long as as we are want to do. Eli, who is on Decoder? What's coming up?
+
+I want everyone to listen to the episode we just did with Noah Feldman, who's a Harvard law professor who designed Anthropics corporate structure. Oh, fun. That's a thing people do? He designed the Facebook oversight board, the Supreme Court of Facebook moderation. That...
+
+It was just a mind Less impressive. Episode. I was like, how'd you get that job? And he's like, well, first, designed the Iraqi constitution. Just just one of those guys.
+
+What a cool thing to say out loud. Yeah. That rocks. Alright. Alright.
+
+We'll go listen to that. That was a good one. Also, on version history this weekend is the story of the laser pointer. It's a really fun episode. I should also say here that that we'll we'll we'll announce this more, but this is this is the the end of the run for version history.
+
+This has been a very fun podcast to make. This is the second to last episode. You are on the last run with me, but we are we are winding down the show that is version history. We'll talk more about that over time. But thank you to everybody who has watched and listened.
+
+I'm sad to see it go too. Go watch this one thirty or 40,000 times and make everybody feel really bad about history. Laser pointers this week. Also, register to come see us live at CES. We're doing decoder stuff.
+
+You're doing a really fun thing with our friends at Billboard. We're doing a live VergeCast. It's gonna be a a full day of really fun stuff going on at the Brooklyn Bowl in Las Vegas, Thursday, January 7. The VergeCast is at 06:30, but like I said, we're gonna be doing stuff kinda throughout the day. Go RSVP.
+
+That is... You don't have to buy tickets, but you do need to RSVP, and it's gonna fill up fast. So go do that. Coming out in Vegas. It's the the best part of the whole week is getting to, like, hang out with all of you.
+
+So please come see us. It's gonna be awesome. And as always, the best thing you can do is get in touch with us and subscribe to The Verge. You can get in touch with us over email, VergeCast@TheVerge.com or by calling the hotline 86611 and subscribing to The Verge. I don't think you have to be a subscriber to get in at CES, but just know that we'll like you better if you are.
+
+It's important. Verge.com/subscribe. It gets you all of our podcasts ad free, including this one, and decoder and version history for two more episodes. It gets you all of our newsletters, everything else. Verge.com/subscribe.
+
+Vergecast is Verge production and part of the Vox Media Podcast Network. The show is produced by Josh Cahas, Eric Gobez, Brandon Kiefer, Travis Larchuk. We have one more week to go before we take a holiday break. So until then, Eli. Rock and roll.
+
+Support for the show comes from AWS AI. AWS AI is helping the world's leading organizations transform their industries in production at scale right now. From bringing fans inside every swing at the PGA Tour to helping small businesses grow online with GoDaddy to taking vehicles from concept to customer with Audi, AWS AI is how businesses innovate, lead, and revolutionize. AWS AI is how.
